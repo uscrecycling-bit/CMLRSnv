@@ -38,6 +38,7 @@ CMLRS 必须拥有并只使用自己的：
 | 数据 | 不读取、不存放股票、期权、资金流等金融数据 |
 | 自动化 | GitHub Actions、定时任务各自独立，名称以「CMLRS」开头，不与 SQRC 任务共用 |
 | 密钥 | 不使用 SQRC 的 Secrets（`APCA_*`、`FINNHUB_API_KEY` 等）；CMLRS 需要的密钥单独申请、单独保管 |
+| 照片隐私 | 面相、手相照片只在用户本地电脑处理，不上云端、不进仓库（用户 2026-12-07 补充） |
 | 文档与记录 | 交接日志、研究成果、审查记录只写在 CMLRS 仓库 `docs/` 下 |
 | AI 协作 | AI 进入 CMLRS 工作时只读 CMLRS 的 `AGENTS.md`、`CLAUDE.md`；在 SQRC 的对话中收到易学任务，应转到 CMLRS 仓库处理 |
 

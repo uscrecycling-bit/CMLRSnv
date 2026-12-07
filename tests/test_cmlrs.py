@@ -70,3 +70,24 @@ def test_book_search():
     hits = search.search("七杀", "滴天髓", limit=3)
     assert hits and all(h[0] == "滴天髓" for h in hits)
     assert search.search("潛龍勿用", "周易")
+
+
+def test_case_library():
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parent.parent / "cases"
+    bz = [json.loads(x) for x in (root / "bazi_cases.jsonl").read_text(encoding="utf-8").splitlines()]
+    assert len(bz) >= 400 and all(len(r["bazi"].split()) == 4 for r in bz)
+    b = bazi.from_pillars(bz[0]["bazi"])
+    assert b.day_master == bz[0]["bazi"].split()[2][0]
+    ly = (root / "liuyao_cases.jsonl").read_text(encoding="utf-8").splitlines()
+    assert len(ly) >= 290
+
+
+def test_meihua_classic_cases():
+    # 观梅占：兑上离下，初爻动 → 革之咸
+    g = meihua.by_counts(34, 43, 43)
+    assert (g.ben["full_name"], g.hu["full_name"], g.bian["full_name"]) == ("泽火革", "天风姤", "泽山咸")
+    # 牡丹占：姤之鼎
+    g = meihua.by_counts(25, 29, 29)
+    assert (g.ben["full_name"], g.bian["full_name"], g.moving) == ("天风姤", "火风鼎", 5)

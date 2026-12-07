@@ -30,6 +30,32 @@ class Bazi:
         return " ".join(g + z for g, z in self.pillars)
 
 
+def wuxing_score(pillars) -> dict:
+    canon = {d["name"]: d["canggan"] for d in load("ganzhi")["dizhi"]}
+    score = {w: 0.0 for w in "木火土金水"}
+    for i, (g, z) in enumerate(pillars):
+        score[gan_wuxing(g)] += 1.0
+        hs = canon[z]
+        mult = 2.0 if i == 1 else 1.0          # 月令加倍（得令）
+        for h, w in zip(hs, HIDDEN_W[len(hs)]):
+            score[gan_wuxing(h)] += w * mult
+    return {k: round(v, 2) for k, v in score.items()}
+
+
+def from_pillars(text: str, gender: str = "男") -> "Bazi":
+    """只有四柱（古籍命例没有生日）时用：'癸卯 乙丑 庚申 丁丑'。"""
+    ps = text.split()
+    assert len(ps) == 4 and all(len(x) == 2 for x in ps), text
+    pillars = [(x[0], x[1]) for x in ps]
+    dm = pillars[2][0]
+    canon = {d["name"]: d["canggan"] for d in load("ganzhi")["dizhi"]}
+    return Bazi(solar="", lunar="", gender=gender, pillars=pillars, nayin=[],
+                day_master=dm,
+                shishen_gan=[shishen(dm, g) if i != 2 else "日主" for i, (g, _) in enumerate(pillars)],
+                canggan=[[(h, shishen(dm, h)) for h in canon[z]] for _, z in pillars],
+                wuxing_score=wuxing_score(pillars))
+
+
 def paipan(year, month, day, hour, minute=0, gender="男") -> Bazi:
     solar = Solar.fromYmdHms(year, month, day, hour, minute, 0)
     lunar = solar.getLunar()
@@ -42,14 +68,7 @@ def paipan(year, month, day, hour, minute=0, gender="男") -> Bazi:
     canggan = [[(h, shishen(dm, h)) for h in canon[z]] for _, z in pillars]
     nayin = [ec.getYearNaYin(), ec.getMonthNaYin(), ec.getDayNaYin(), ec.getTimeNaYin()]
 
-    score = {w: 0.0 for w in "木火土金水"}
-    for i, (g, z) in enumerate(pillars):
-        score[gan_wuxing(g)] += 1.0
-        hs = canon[z]
-        mult = 2.0 if i == 1 else 1.0          # 月令加倍（得令）
-        for h, w in zip(hs, HIDDEN_W[len(hs)]):
-            score[gan_wuxing(h)] += w * mult
-    score = {k: round(v, 2) for k, v in score.items()}
+    score = wuxing_score(pillars)
 
     yun = ec.getYun(1 if gender == "男" else 0)
     dayun = [(d.getStartAge(), d.getStartYear(), d.getGanZhi()) for d in yun.getDaYun()[1:9]]

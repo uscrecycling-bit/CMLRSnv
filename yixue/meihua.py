@@ -58,6 +58,11 @@ def by_time(year, month, day, hour, minute=0) -> Gua:
     return _build("时间起卦", detail, y + m + d, y + m + d + h, y + m + d + h)
 
 
+def by_counts(up: int, lo: int, mv: int, detail: str = "") -> Gua:
+    """直接给 上卦数、下卦数、动爻数（古籍占例核对用）。"""
+    return _build("按数起卦", detail or f"上{up} 下{lo} 动{mv}", up, lo, mv)
+
+
 def by_numbers(a: int, b: int, hour_zhi: int = 0) -> Gua:
     """数字起卦：第一个数取上卦，第二个数取下卦，(两数和+时支数)÷6 取动爻。"""
     detail = f"上数{a}，下数{b}" + (f"，加时支数{hour_zhi}" if hour_zhi else "")
