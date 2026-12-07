@@ -174,7 +174,9 @@ FETCH = {"wikisource": fetch_wikisource, "kanripo": fetch_kanripo}
 
 # ---------- 写入 ----------
 def safe_name(title: str) -> str:
-    return re.sub(r"[^\w一-鿿]+", "", title.split("（")[0]) or "untitled"
+    """《三命通会（四库本）》→ 三命通会-四库本：括号里的版本名保留，避免覆盖同名的另一个版本。"""
+    t = re.sub(r"[（(]([^）)]*)[）)]", r"-\1", title)
+    return re.sub(r"[^\w一-鿿-]+", "", t).strip("-") or "untitled"
 
 
 def write_book(title, category, author, origin, license_, text, index, sha1):

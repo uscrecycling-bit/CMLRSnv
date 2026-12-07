@@ -37,3 +37,8 @@ def test_registry_valid():
     assert len(ids) == len(set(ids))
     for s in reg["sources"]:
         assert s["type"] in ingest.FETCH and s["license"] in reg["allowed_licenses"]
+
+
+def test_safe_name_keeps_edition():
+    assert ingest.safe_name("三命通会（四库本）") == "三命通会-四库本"
+    assert ingest.safe_name("三命通会") == "三命通会"

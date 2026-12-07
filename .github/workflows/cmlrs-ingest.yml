@@ -40,8 +40,23 @@ jobs:
           python -m yixue.model.learn
           python -m yixue.model.learn_bazi
       - name: 测试
-        run: python -m pytest -q
+        id: tests
+        continue-on-error: true
+        run: python -m pytest -q 2>&1 | tee /tmp/pytest.txt; exit ${PIPESTATUS[0]}
+      - name: 测试没过：推到检查分支（不动 main）
+        if: steps.tests.outcome == 'failure'
+        run: |
+          git config user.name "CMLRS 自动入库"
+          git config user.email "cmlrs-bot@users.noreply.github.com"
+          mkdir -p docs && cp /tmp/pytest.txt docs/入库失败-测试输出.txt
+          b="cmlrs-ingest/failed-$(date -u +%Y%m%d-%H%M)"
+          git checkout -b "$b"
+          git add -A books sources inbox docs cases yixue/model
+          git commit -m "自动入库测试未过，待检查" || true
+          git push origin "$b"
+          exit 1
       - name: 提交
+        if: steps.tests.outcome == 'success'
         run: |
           git config user.name "CMLRS 自动入库"
           git config user.email "cmlrs-bot@users.noreply.github.com"
