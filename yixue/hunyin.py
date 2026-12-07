@@ -23,7 +23,9 @@ class YearSign:
     age: int
     romance: float = 0.0          # 感情机会：异性缘、有人示好（红鸾、天喜、桃花、合夫妻宫）
     why_r: list = field(default_factory=list)
-    marriage: float = 0.0         # 成婚：配偶星有力、夫妻宫动，再扣掉比劫夺财等阻力
+    marriage: float = 0.0         # 成婚信号（只加不减）：配偶星、夫妻宫动、三合成局、红鸾天喜
+    resist: float = 0.0           # 当年阻力（另列，不与信号相抵）：比劫运、比劫年
+    why_x: list = field(default_factory=list)
     child: float = 0.0
     why_m: list = field(default_factory=list)
     why_c: list = field(default_factory=list)
@@ -99,11 +101,11 @@ def analyze(pillars, dayun, birth_year, gender="男", ages=(18, 50)):
                 Y.marriage += 1.0
                 Y.why_m.append(f"大运{yun}与日支{dz}会成{e}局")
         if yun and relation(me_wx, gan_wuxing(yun[0])) == "同":
-            Y.marriage -= 2.0
-            Y.why_m.append(f"大运{yun}比劫当头，夺财阻婚〔渊海子平·论妻妾：比肩分夺；三命通会·六辛日辛卯时：妻子难为遇比肩〕")
+            Y.resist += 2.0
+            Y.why_x.append(f"大运{yun}比劫当头，夺财阻婚〔渊海子平·论妻妾：比肩分夺〕")
         if relation(me_wx, gan_wuxing(g)) == "同":
-            Y.marriage -= 1.0
-            Y.why_m.append(f"流年{g}比劫，分夺配偶星")
+            Y.resist += 1.0
+            Y.why_x.append(f"流年{g}比劫，分夺配偶星")
         # —— 子女 ——
         if gan_wuxing(g) == kid:
             Y.child += 2
@@ -144,6 +146,11 @@ def obstacles(pillars):
     return out
 
 
+def level(x: float) -> str:
+    """信号强度（不是校准过的概率）。"""
+    return "强" if x >= 4 else ("中" if x >= 2.5 else ("弱" if x > 0 else "无"))
+
+
 def report(rows, top=6, pillars=None) -> str:
     m = sorted(rows, key=lambda r: -r.marriage)[:top]
     rr = sorted(rows, key=lambda r: -r.romance)[:top]
@@ -153,14 +160,17 @@ def report(rows, top=6, pillars=None) -> str:
         ob = obstacles(pillars)
         if ob:
             lines += ["## 婚姻阻力（命局本身）", ""] + [f"- {x}" for x in ob] + [""]
-    lines += ["## 感情机会（有人靠近、异性缘到）", "", "| 年份 | 年龄（周岁） | 指数 | 依据 |", "|---|---|---|---|"]
+    lines += ["> 说明：以下是**信号强度**（强 / 中 / 弱），表示那一年可能性升高，不代表一定发生；",
+              "> 尚未用案例校准成真实概率。阻力单独列出，不与信号相抵。", "",
+              "## 感情机会（有人靠近、异性缘到）", "", "| 年份 | 周岁 | 信号 | 依据 |", "|---|---|---|---|"]
     for r in sorted(rr, key=lambda r: r.year):
-        lines.append(f"| {r.year} {r.gz} | {r.age} | {r.romance:.1f} | {'；'.join(r.why_r)} |")
-    lines += ["", "## 成婚（扣除阻力后的成婚指数，💭 传统应期法，未经案例检验）", "",
-             "| 年份 | 年龄（周岁） | 指数 | 依据 |", "|---|---|---|---|"]
+        lines.append(f"| {r.year} {r.gz} | {r.age} | {level(r.romance)}（{r.romance:.1f}） | {'；'.join(r.why_r)} |")
+    lines += ["", "## 成婚信号（💭 传统应期法，未经案例检验）", "",
+             "| 年份 | 周岁 | 成婚信号 | 依据 | 当年阻力 |", "|---|---|---|---|---|"]
     for r in sorted(m, key=lambda r: r.year):
-        lines.append(f"| {r.year} {r.gz} | {r.age} | {r.marriage:.1f} | {'；'.join(r.why_m)} |")
-    lines += ["", "## 子女（子女指数最高的年份）", "", "| 年份 | 年龄（周岁） | 指数 | 依据 |", "|---|---|---|---|"]
+        lines.append(f"| {r.year} {r.gz} | {r.age} | {level(r.marriage)}（{r.marriage:.1f}） | {'；'.join(r.why_m)} | "
+                     f"{'；'.join(r.why_x) or '—'} |")
+    lines += ["", "## 子女信号", "", "| 年份 | 周岁 | 信号 | 依据 |", "|---|---|---|---|"]
     for r in sorted(c, key=lambda r: r.year):
-        lines.append(f"| {r.year} {r.gz} | {r.age} | {r.child:.1f} | {'；'.join(r.why_c)} |")
+        lines.append(f"| {r.year} {r.gz} | {r.age} | {level(r.child)}（{r.child:.1f}） | {'；'.join(r.why_c)} |")
     return "\n".join(lines)

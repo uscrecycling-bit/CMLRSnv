@@ -249,5 +249,6 @@ def test_hunyin_romance_vs_marriage():
     rows = hunyin.analyze(pil, [(20, 2010, "庚戌")], 1990, "男", ages=(20, 25))
     y = {r.year: r for r in rows}
     assert y[2011].romance >= 2 and any("红鸾" in w for w in y[2011].why_r)
-    assert y[2011].marriage < y[2011].romance and any("比劫" in w for w in y[2011].why_m)
+    assert y[2011].resist >= 3 and any("比劫" in w for w in y[2011].why_x)     # 阻力另列
+    assert hunyin.level(4.5) == "强" and hunyin.level(0) == "无"
     assert any("比劫透干" in o for o in hunyin.obstacles(pil))
