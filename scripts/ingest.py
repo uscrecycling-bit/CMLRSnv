@@ -217,7 +217,7 @@ def parse_inbox_file(p: Path):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--only-inbox", action="store_true")
-    ap.add_argument("--limit", type=int, default=8, help="每次最多抓几本（别给维基文库太大压力）")
+    ap.add_argument("--limit", type=int, default=30, help="每次最多抓几本（别给维基文库太大压力）")
     a = ap.parse_args(argv)
     idx_path = BOOKS / "index.json"
     index = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}

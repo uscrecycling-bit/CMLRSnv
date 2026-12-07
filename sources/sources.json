@@ -408,7 +408,287 @@
    "repo": "KR1a0001",
    "license": "CC BY-SA 4.0",
    "status": "已入库"
+  },
+  {
+   "id": "kr3g0019",
+   "title": "宅经",
+   "category": "风水",
+   "author": "旧题黄帝",
+   "type": "kanripo",
+   "repo": "KR3g0019",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0020",
+   "title": "葬书",
+   "category": "风水",
+   "author": "晋·郭璞",
+   "type": "kanripo",
+   "repo": "KR3g0020",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0021",
+   "title": "撼龙经",
+   "category": "风水",
+   "author": "唐·杨筠松",
+   "type": "kanripo",
+   "repo": "KR3g0021",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0022",
+   "title": "青囊序",
+   "category": "风水",
+   "author": "唐·曾文辿",
+   "type": "kanripo",
+   "repo": "KR3g0022",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0023",
+   "title": "青囊奥语",
+   "category": "风水",
+   "author": "唐·杨筠松",
+   "type": "kanripo",
+   "repo": "KR3g0023",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0024",
+   "title": "天玉经",
+   "category": "风水",
+   "author": "唐·杨筠松",
+   "type": "kanripo",
+   "repo": "KR3g0024",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0025",
+   "title": "灵城精义",
+   "category": "风水",
+   "author": "南唐·何溥",
+   "type": "kanripo",
+   "repo": "KR3g0025",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0026",
+   "title": "催官篇",
+   "category": "风水",
+   "author": "宋·赖文俊",
+   "type": "kanripo",
+   "repo": "KR3g0026",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0027",
+   "title": "发微论",
+   "category": "风水",
+   "author": "宋·蔡元定",
+   "type": "kanripo",
+   "repo": "KR3g0027",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0048",
+   "title": "遁甲演义",
+   "category": "奇门遁甲",
+   "author": "明·程道生",
+   "type": "kanripo",
+   "repo": "KR3g0048",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0031",
+   "title": "六壬大全",
+   "category": "大六壬",
+   "author": "明·郭载騋",
+   "type": "kanripo",
+   "repo": "KR3g0031",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0047",
+   "title": "太乙金镜式经",
+   "category": "太乙",
+   "author": "唐·王希明",
+   "type": "kanripo",
+   "repo": "KR3g0047",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0032",
+   "title": "卜法详考",
+   "category": "占卜",
+   "author": "清·胡煦",
+   "type": "kanripo",
+   "repo": "KR3g0032",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0028",
+   "title": "灵棋经",
+   "category": "占卜",
+   "author": "旧题汉·东方朔",
+   "type": "kanripo",
+   "repo": "KR3g0028",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0029",
+   "title": "焦氏易林",
+   "category": "易经",
+   "author": "汉·焦延寿",
+   "type": "kanripo",
+   "repo": "KR3g0029",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0050",
+   "title": "御定星历考原",
+   "category": "择日神煞",
+   "author": "清·李光地等",
+   "type": "kanripo",
+   "repo": "KR3g0050",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0040",
+   "title": "演禽通纂",
+   "category": "星命",
+   "author": "不详",
+   "type": "kanripo",
+   "repo": "KR3g0040",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0049",
+   "title": "禽星易见",
+   "category": "星命",
+   "author": "明·池本理",
+   "type": "kanripo",
+   "repo": "KR3g0049",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0001",
+   "title": "太玄经",
+   "category": "易学",
+   "author": "汉·扬雄",
+   "type": "kanripo",
+   "repo": "KR3g0001",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0003",
+   "title": "元包经传",
+   "category": "易学",
+   "author": "北周·卫元嵩",
+   "type": "kanripo",
+   "repo": "KR3g0003",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0004",
+   "title": "潜虚",
+   "category": "易学",
+   "author": "宋·司马光",
+   "type": "kanripo",
+   "repo": "KR3g0004",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0007",
+   "title": "皇极经世观物外篇衍义",
+   "category": "梅花",
+   "author": "宋·张行成",
+   "type": "kanripo",
+   "repo": "KR3g0007",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0013",
+   "title": "天原发微",
+   "category": "易学",
+   "author": "宋·鲍云龙",
+   "type": "kanripo",
+   "repo": "KR3g0013",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0014",
+   "title": "大衍索隐",
+   "category": "易学",
+   "author": "宋·丁易东",
+   "type": "kanripo",
+   "repo": "KR3g0014",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0015",
+   "title": "易象图说",
+   "category": "易学",
+   "author": "元·张理",
+   "type": "kanripo",
+   "repo": "KR3g0015",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0016",
+   "title": "三易洞玑",
+   "category": "易学",
+   "author": "明·黄道周",
+   "type": "kanripo",
+   "repo": "KR3g0016",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0017",
+   "title": "灵台秘苑",
+   "category": "天文占",
+   "author": "北周·庾季才",
+   "type": "kanripo",
+   "repo": "KR3g0017",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr3g0018",
+   "title": "唐开元占经",
+   "category": "天文占",
+   "author": "唐·瞿昙悉达",
+   "type": "kanripo",
+   "repo": "KR3g0018",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
   }
  ],
- "last_requested": "2026-12-07 15:55"
+ "last_requested": "2026-12-07 16:26"
 }

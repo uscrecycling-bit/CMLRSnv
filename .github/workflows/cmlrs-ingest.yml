@@ -8,7 +8,7 @@ on:
     inputs:
       limit:
         description: "这次最多抓几本"
-        default: "8"
+        default: "30"
   push:
     branches: [main]
     paths:
@@ -33,7 +33,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt opencc-python-reimplemented
       - name: 入库
-        run: python scripts/ingest.py --limit "${{ github.event.inputs.limit || '8' }}"
+        run: python scripts/ingest.py --limit "${{ github.event.inputs.limit || '30' }}"
       - name: 重建案例与成绩单
         run: |
           python scripts/build_cases.py
