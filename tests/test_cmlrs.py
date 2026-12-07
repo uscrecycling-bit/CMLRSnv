@@ -206,3 +206,16 @@ def test_pro_chart_items():
     assert all(len(v) == 10 for v in ex["流年"].values())
     rep = bazi.report(b)
     assert "乾造" in rep and "| 星运 |" in rep and "| 流年 |" in rep
+
+
+def test_shensha_both_stems_and_new_stars():
+    from yixue import shensha
+    hits = {(h["name"], h["pillar"]) for h in shensha.find(["癸丑", "甲子", "辛卯", "辛卯"])}
+    assert ("禄神", "月柱") in hits and ("学堂", "月柱") in hits and ("天厨贵人", "月柱") in hits
+    assert ("福星贵人", "日柱") in hits and ("流霞", "日柱") in hits and ("文昌贵人", "日柱") in hits
+
+
+def test_qiyun_precise():
+    from yixue import bazi
+    b = bazi.paipan(1990, 5, 15, 10, 30, "男")
+    assert "小时起运" in b.qiyun and b.extra["交运"].endswith("时")

@@ -63,6 +63,11 @@ CS_START = {"甲": "亥", "丙": "寅", "戊": "寅", "庚": "巳", "壬": "申"
             "乙": "午", "丁": "酉", "己": "酉", "辛": "子", "癸": "卯"}
 
 
+def load_nayin(gz: str) -> str:
+    from lunar_python.util import LunarUtil
+    return LunarUtil.NAYIN[gz]
+
+
 def changsheng(gan: str, zhi: str) -> str:
     """十二长生：阳干顺行、阴干逆行（三命通会·论五行旺相休囚死并寄生十二宫）。"""
     k = ZHI.index(zhi) - ZHI.index(CS_START[gan])
@@ -101,16 +106,17 @@ def paipan(year, month, day, hour, minute=0, gender="男", lng: float = None) ->
 
     score = wuxing_score(pillars)
 
-    yun = ec.getYun(1 if gender == "男" else 0)
+    yun = ec.getYun(1 if gender == "男" else 0, 2)          # 2 = 按分钟精确计算起运（三天折一年）
     dayun = [(d.getStartAge(), d.getStartYear(), d.getGanZhi()) for d in yun.getDaYun()[1:9]]
-    qiyun = f"出生后 {yun.getStartYear()} 年 {yun.getStartMonth()} 个月 {yun.getStartDay()} 天起运"
+    qiyun = (f"出生后 {yun.getStartYear()} 年 {yun.getStartMonth()} 个月 {yun.getStartDay()} 天"
+             f" {yun.getStartHour()} 小时起运")
     extra = {
         "真太阳时": note,
         "胎元": ec.getTaiYuan(), "胎息": ec.getTaiXi(), "命宫": ec.getMingGong(), "身宫": ec.getShenGong(),
         "星运": [changsheng(dm, z) for _, z in pillars],
         "自坐": [changsheng(g, z) for g, z in pillars],
         "空亡": [ec.getYearXunKong(), ec.getMonthXunKong(), ec.getDayXunKong(), ec.getTimeXunKong()],
-        "交运": yun.getStartSolar().toYmd(),
+        "交运": yun.getStartSolar().toYmdHms()[:13] + " 时",
         "流年": {d.getGanZhi(): [(ln.getYear(), ln.getGanZhi(), ln.getAge()) for ln in d.getLiuNian()]
                  for d in yun.getDaYun()[1:9]},
     }
@@ -195,8 +201,12 @@ def report(b: Bazi) -> str:
              "  ".join(f"{k}{v}" for k, v in b.wuxing_score.items()), "",
              f"大运：{b.qiyun}" + (f"，{ex['交运']} 交运" if ex else ""),
              "  ".join(f"{a}岁({y}) {g}" for a, y, g in b.dayun), "",
-             *(["| 大运 | " + " | ".join(f"{g}（{a}岁）" for a, _, g in b.dayun) + " |",
+             *(["| 大运 | " + " | ".join(f"{g}" for a, _, g in b.dayun) + " |",
                 "|---" * (len(b.dayun) + 1) + "|",
+                "| 十神 | " + " | ".join(shishen(b.day_master, g[0]) for _, _, g in b.dayun) + " |",
+                "| 旺衰 | " + " | ".join(changsheng(b.day_master, g[1]) for _, _, g in b.dayun) + " |",
+                "| 纳音 | " + " | ".join(load_nayin(g) for _, _, g in b.dayun) + " |",
+                "| 起运 | " + " | ".join(f"{y}年 {y - int(b.solar[:4])}岁（虚{a}）" for a, y, _ in b.dayun) + " |",
                 *["| " + ("流年" if k == 0 else "") + " | " + " | ".join(
                     f"{ex['流年'][g][k][0]} {ex['流年'][g][k][1]}" if k < len(ex["流年"].get(g, [])) else ""
                     for _, _, g in b.dayun) + " |" for k in range(10)], ""] if ex else []),
