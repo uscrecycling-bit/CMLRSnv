@@ -219,3 +219,15 @@ def test_qiyun_precise():
     from yixue import bazi
     b = bazi.paipan(1990, 5, 15, 10, 30, "男")
     assert "小时起运" in b.qiyun and b.extra["交运"].endswith("时")
+
+
+def test_hunyin_stars_and_palace():
+    from yixue import hunyin
+    rows = hunyin.analyze(["甲子", "丙寅", "庚午", "壬午"], [(5, 2000, "丁卯")], 1995, "男", ages=(20, 30))
+    y = {r.year: r for r in rows}
+    # 庚日男命：木为妻星；未合日支午；2015 乙未 → 妻星 + 合夫妻宫
+    assert y[2015].marriage >= 4 and any("合日支" in w for w in y[2015].why_m)
+    # 女命：官杀为夫、食伤为子
+    rows_f = hunyin.analyze(["甲子", "丙寅", "庚午", "壬午"], [], 1995, "女", ages=(20, 30))
+    assert hunyin._stars("庚", "女")[0] == "火" and hunyin._stars("庚", "女")[2] == "水"
+    assert all(r.why_m or r.marriage == 0 for r in rows_f)
