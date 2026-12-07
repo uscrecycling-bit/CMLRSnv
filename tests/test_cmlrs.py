@@ -91,3 +91,32 @@ def test_meihua_classic_cases():
     # 牡丹占：姤之鼎
     g = meihua.by_counts(25, 29, 29)
     assert (g.ben["full_name"], g.bian["full_name"], g.moving) == ("天风姤", "火风鼎", 5)
+
+
+def test_liuyao_najia_and_palace():
+    from yixue import liuyao as L
+    assert L.PALACE[tuple(L.find_hexagram("火地晋")["lines"])] == ("乾", 4)      # 乾宫游魂
+    assert L.PALACE[tuple(L.find_hexagram("火天大有")["lines"])] == ("乾", 3)    # 乾宫归魂
+    assert L.PALACE[tuple(L.find_hexagram("天风姤")["lines"])] == ("乾", 1)
+    assert L.xunkong("甲子") == ("戌", "亥") and L.xunkong("丙子") == ("申", "酉")
+    # 增删卜易：申月丙子日占出门得明夷之小过，“卯木子孙变辰土（鬼）”
+    c = L.paipan("明夷之小过", "申", "丙子")
+    y1 = c.yaos[0]
+    assert (y1.liuqin, y1.zhi, y1.moving, y1.bian_zhi, y1.bian_liuqin) == ("子孙", "卯", True, "辰", "官鬼")
+    assert c.palace == "坎" and c.shi == 4 and c.ying == 1
+
+
+def test_liuyao_model_traceable():
+    from yixue.model import liuyao_model as M
+    p = M.predict("泽风大过之火风鼎", "巳", "乙未", "自占病")   # 原书：卒于癸卯日
+    assert p.verdict == "凶"
+    assert all(M.RULE[r]["source"] for r, _ in p.fired)
+    assert M.choose_yongshen("占父病") == "父母" and M.choose_yongshen("占求财") == "妻财"
+    assert M.choose_yongshen("占出门") == "世"
+
+
+def test_learning_layer_runs():
+    from yixue.model import learn
+    rows = learn.dataset()
+    assert len(rows) >= 60
+    assert {r["split"] for r in rows} == {"发现", "验证"}
