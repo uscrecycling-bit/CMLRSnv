@@ -231,3 +231,13 @@ def test_hunyin_stars_and_palace():
     rows_f = hunyin.analyze(["甲子", "丙寅", "庚午", "壬午"], [], 1995, "女", ages=(20, 30))
     assert hunyin._stars("庚", "女")[0] == "火" and hunyin._stars("庚", "女")[2] == "水"
     assert all(r.why_m or r.marriage == 0 for r in rows_f)
+
+
+def test_cite_pulls_classics():
+    from yixue import cite
+    c = cite.for_bazi(["甲子", "丙寅", "甲辰", "丁卯"], "食神格", ["天乙贵人", "羊刃"], "男")
+    srcs = [x[0] for x in c]
+    assert any(s.startswith("穷通宝鉴·正月甲木") for s in srcs)
+    assert any(s.startswith("滴天髓") for s in srcs)
+    assert any("论食神" in s for s in srcs) and any("论羊刃" in s for s in srcs)
+    assert any("六甲日丁卯时" in s for s in srcs)

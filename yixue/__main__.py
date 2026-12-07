@@ -63,9 +63,11 @@ def main(argv=None):
         this = datetime.now().year
         print()
         print(liunian.report(liunian.analyze(pil, pred.yongshen, bb.dayun, range(this - 1, this + 6), sex)))
-        from . import hunyin
+        from . import hunyin, cite
         print()
         print(hunyin.report(hunyin.analyze(pil, bb.dayun, t.year, sex)))
+        print()
+        print(cite.report(cite.for_bazi(pil, pred.geju, [h["name"] for h in shensha.find(pil)], sex)))
     if cmd in ("ziwei", "all"):
         print()
         print(ziwei.report(ziwei.paipan(t.year, t.month, t.day, t.hour, t.minute, sex)))
