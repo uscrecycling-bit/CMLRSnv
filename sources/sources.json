@@ -7,73 +7,6 @@
  ],
  "sources": [
   {
-   "id": "ditiansui_chanwei",
-   "title": "滴天髓阐微",
-   "category": "八字",
-   "author": "清·任铁樵",
-   "type": "wikisource",
-   "pages": {
-    "search": "滴天髓闡微"
-   },
-   "license": "公有领域",
-   "status": "已入库",
-   "check": "用来核对八字命例与评语的对应",
-   "added": "2026-12-07"
-  },
-  {
-   "id": "shenfeng",
-   "title": "神峰通考",
-   "category": "八字",
-   "author": "明·张楠",
-   "type": "wikisource",
-   "pages": {
-    "search": "神峰通考"
-   },
-   "license": "公有领域",
-   "status": "已入库",
-   "added": "2026-12-07"
-  },
-  {
-   "id": "wuxing_jingji",
-   "title": "五行精纪",
-   "category": "八字",
-   "author": "宋·廖中",
-   "type": "wikisource",
-   "pages": {
-    "search": "五行精紀"
-   },
-   "license": "公有领域",
-   "status": "已入库",
-   "added": "2026-12-07"
-  },
-  {
-   "id": "mingli_tanyuan",
-   "title": "命理探原",
-   "category": "八字",
-   "author": "袁树珊（1916）",
-   "type": "wikisource",
-   "pages": {
-    "search": "命理探原"
-   },
-   "license": "公有领域",
-   "status": "待抓取",
-   "check": "袁树珊 1952 年去世，原书 1916 年出版；入库前确认维基文库标注公有领域",
-   "last_error": "维基文库找不到这本书"
-  },
-  {
-   "id": "mingli_yueyan",
-   "title": "命理约言",
-   "category": "八字",
-   "author": "清·陈素庵",
-   "type": "wikisource",
-   "pages": {
-    "search": "命理約言"
-   },
-   "license": "公有领域",
-   "status": "待抓取",
-   "last_error": "维基文库找不到这本书"
-  },
-  {
    "id": "xingping_huihai",
    "title": "星平会海",
    "category": "八字",
@@ -97,6 +30,84 @@
    "check": "与 baizi-happy 简体本对校"
   },
   {
+   "id": "zipingzhenquan_ws",
+   "title": "子平真诠（维基文库本）",
+   "category": "八字",
+   "author": "清·沈孝瞻",
+   "type": "wikisource",
+   "pages": {
+    "search": "子平真詮"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "check": "与 baizi-happy 简体本对校，补缺"
+  },
+  {
+   "id": "qiongtong_ws",
+   "title": "穷通宝鉴（维基文库本）",
+   "category": "八字",
+   "author": "清·余春台编",
+   "type": "wikisource",
+   "pages": {
+    "search": "窮通寶鑑"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "check": "现有简体本只有约 2.8 万字，可能不全"
+  },
+  {
+   "id": "yuanhai_ws",
+   "title": "渊海子平（维基文库本）",
+   "category": "八字",
+   "author": "宋·徐升编",
+   "type": "wikisource",
+   "pages": {
+    "prefix": "淵海子平/"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "luolu_sanming",
+   "title": "珞琭子三命消息赋注",
+   "category": "八字",
+   "author": "宋·徐子平注",
+   "type": "kanripo",
+   "repo": "KR3g0037",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "xingming_suyuan",
+   "title": "星命溯源",
+   "category": "八字",
+   "author": "不详",
+   "type": "kanripo",
+   "repo": "KR3g0035",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "xingming_zongkuo",
+   "title": "星命总括",
+   "category": "八字",
+   "author": "旧题辽·耶律纯",
+   "type": "kanripo",
+   "repo": "KR3g0039",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "xingxue_dacheng",
+   "title": "星学大成",
+   "category": "八字",
+   "author": "明·万民英",
+   "type": "kanripo",
+   "repo": "KR3g0041",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
    "id": "zhouyi_zhuan",
    "title": "周易（经传）",
    "category": "易经",
@@ -110,34 +121,14 @@
    "check": "要包含彖、象、系辞、说卦等十翼"
   },
   {
-   "id": "jingshi",
-   "title": "京氏易传",
-   "category": "易经",
-   "type": "kanripo",
-   "repo": "KR3g0030",
-   "license": "CC BY-SA 4.0",
-   "status": "已入库"
-  },
-  {
-   "id": "zhouyi_jing",
-   "title": "周易",
-   "category": "易经",
-   "type": "kanripo",
-   "repo": "KR1a0001",
-   "license": "CC BY-SA 4.0",
-   "status": "已入库"
-  },
-  {
    "id": "zhouyi_benyi",
    "title": "周易本义",
    "category": "易经",
    "author": "宋·朱熹",
-   "type": "wikisource",
-   "pages": {
-    "search": "周易本義"
-   },
-   "license": "公有领域",
-   "status": "待抓取"
+   "type": "kanripo",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "repo": "KR1a0031"
   },
   {
    "id": "zhouyi_zhengyi",
@@ -146,6 +137,16 @@
    "author": "唐·孔颖达",
    "type": "kanripo",
    "repo": "KR1a0007",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "zhouyi_jijie",
+   "title": "周易集解",
+   "category": "易经",
+   "author": "唐·李鼎祚",
+   "type": "kanripo",
+   "repo": "KR1a0008",
    "license": "CC BY-SA 4.0",
    "status": "待抓取"
   },
@@ -266,6 +267,116 @@
    "repo": "KR3g0005",
    "license": "CC BY-SA 4.0",
    "status": "待抓取"
+  },
+  {
+   "id": "xieji",
+   "title": "钦定协纪辨方书",
+   "category": "择日神煞",
+   "author": "清·允禄等",
+   "type": "kanripo",
+   "repo": "KR3g0051",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "神煞、择日用，给八字神煞规则提供出处"
+  },
+  {
+   "id": "buzhi_quanshu",
+   "title": "卜筮全书（含黄金策）",
+   "category": "六爻",
+   "author": "明·姚际隆",
+   "type": "wikisource",
+   "pages": {
+    "search": "卜筮全書"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "ditiansui_chanwei",
+   "title": "滴天髓阐微",
+   "category": "八字",
+   "author": "清·任铁樵",
+   "type": "wikisource",
+   "pages": {
+    "search": "滴天髓闡微"
+   },
+   "license": "公有领域",
+   "status": "已入库",
+   "check": "用来核对八字命例与评语的对应",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "shenfeng",
+   "title": "神峰通考",
+   "category": "八字",
+   "author": "明·张楠",
+   "type": "wikisource",
+   "pages": {
+    "search": "神峰通考"
+   },
+   "license": "公有领域",
+   "status": "已入库",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "wuxing_jingji",
+   "title": "五行精纪",
+   "category": "八字",
+   "author": "宋·廖中",
+   "type": "wikisource",
+   "pages": {
+    "search": "五行精紀"
+   },
+   "license": "公有领域",
+   "status": "已入库",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "mingli_tanyuan",
+   "title": "命理探原",
+   "category": "八字",
+   "author": "袁树珊（1916）",
+   "type": "wikisource",
+   "pages": {
+    "search": "命理探原"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "check": "袁树珊 1952 年去世，原书 1916 年出版；入库前确认维基文库标注公有领域",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
+  },
+  {
+   "id": "mingli_yueyan",
+   "title": "命理约言",
+   "category": "八字",
+   "author": "清·陈素庵",
+   "type": "wikisource",
+   "pages": {
+    "search": "命理約言"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
+  },
+  {
+   "id": "jingshi",
+   "title": "京氏易传",
+   "category": "易经",
+   "type": "kanripo",
+   "repo": "KR3g0030",
+   "license": "CC BY-SA 4.0",
+   "status": "已入库"
+  },
+  {
+   "id": "zhouyi_jing",
+   "title": "周易",
+   "category": "易经",
+   "type": "kanripo",
+   "repo": "KR1a0001",
+   "license": "CC BY-SA 4.0",
+   "status": "已入库"
   }
  ]
 }

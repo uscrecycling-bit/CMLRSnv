@@ -215,7 +215,7 @@ def parse_inbox_file(p: Path):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--only-inbox", action="store_true")
-    ap.add_argument("--limit", type=int, default=5, help="每次最多抓几本（别给维基文库太大压力）")
+    ap.add_argument("--limit", type=int, default=8, help="每次最多抓几本（别给维基文库太大压力）")
     a = ap.parse_args(argv)
     idx_path = BOOKS / "index.json"
     index = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}
@@ -252,9 +252,13 @@ def main(argv=None):
             try:
                 text = strip_modern(FETCH[s["type"]](s))
                 ok, why = check(text, s["title"], index)
-            except Exception as e:  # 网络或页面问题：记下来，下次再试
+            except Exception as e:  # 网络或页面问题：记下来，下次再试；失败两次转「待找来源」
                 s["last_error"] = str(e)[:200]
-                report.append(f"- ⚠️ 《{s['title']}》抓取失败：{str(e)[:120]}")
+                s["attempts"] = s.get("attempts", 0) + 1
+                if s["attempts"] >= 2:
+                    s["status"] = "待找来源"
+                report.append(f"- ⚠️ 《{s['title']}》抓取失败（第 {s['attempts']} 次）：{str(e)[:120]}")
+                changed = True
                 continue
             origin = (f"维基文库（zh.wikisource.org）" if s["type"] == "wikisource"
                       else f"Kanseki Repository github.com/kanripo/{s.get('repo')}")
