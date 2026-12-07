@@ -16,8 +16,9 @@
     "search": "滴天髓闡微"
    },
    "license": "公有领域",
-   "status": "待抓取",
-   "check": "用来核对八字命例与评语的对应"
+   "status": "已入库",
+   "check": "用来核对八字命例与评语的对应",
+   "added": "2026-12-07"
   },
   {
    "id": "shenfeng",
@@ -29,7 +30,8 @@
     "search": "神峰通考"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "wuxing_jingji",
@@ -41,7 +43,8 @@
     "search": "五行精紀"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "mingli_tanyuan",
@@ -54,7 +57,8 @@
    },
    "license": "公有领域",
    "status": "待抓取",
-   "check": "袁树珊 1952 年去世，原书 1916 年出版；入库前确认维基文库标注公有领域"
+   "check": "袁树珊 1952 年去世，原书 1916 年出版；入库前确认维基文库标注公有领域",
+   "last_error": "维基文库找不到这本书"
   },
   {
    "id": "mingli_yueyan",
@@ -66,7 +70,8 @@
     "search": "命理約言"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书"
   },
   {
    "id": "xingping_huihai",

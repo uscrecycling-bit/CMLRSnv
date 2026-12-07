@@ -178,5 +178,35 @@
   "chars": 27430,
   "sha1": "b096afb84f612ff7f4b3942097252a19c349b8cb",
   "added": "2026-12-07"
+ },
+ "滴天髓阐微": {
+  "file": "books/滴天髓阐微.md",
+  "category": "八字",
+  "author": "清·任铁樵",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 130378,
+  "sha1": "31b12bf2d63c678417f093d933bacd5697cce111",
+  "added": "2026-12-07"
+ },
+ "神峰通考": {
+  "file": "books/神峰通考.md",
+  "category": "八字",
+  "author": "明·张楠",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 148479,
+  "sha1": "41ba84ba0b83814de7f7458ef35e339cb64376ca",
+  "added": "2026-12-07"
+ },
+ "五行精纪": {
+  "file": "books/五行精纪.md",
+  "category": "八字",
+  "author": "宋·廖中",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 185752,
+  "sha1": "4c21d1d3b6689713f0773dbb6b4bb3b294381499",
+  "added": "2026-12-07"
  }
 }
