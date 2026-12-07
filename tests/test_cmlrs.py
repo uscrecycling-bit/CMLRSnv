@@ -127,9 +127,9 @@ def test_bazi_model_traceable_and_cong():
     from yixue.model import bazi_model as M
     p = M.predict("壬辰 壬寅 甲寅 庚午", "丙午", version="0.2")   # 同邑王姓造：丙午运发财
     assert p.dayun[0][2] == "吉" and "BZ-R01" in p.used and p.geju
-    # 从强木局（任注：惟忌西方金运）：辛巳运应为不利
-    q = M.predict("甲寅 乙亥 乙卯 癸未", "辛巳")
-    assert "BZ-R09" in q.used and q.dayun[0][1] < 0
+    # 从强木局（任注：东南北运皆利，惟忌西方金运）：庚申运不利、丙午运有利
+    q = M.predict("甲寅 乙亥 乙卯 癸未", "庚申 丙午")
+    assert "BZ-R09" in q.used and q.dayun[0][1] < 0 < q.dayun[1][1]
     assert all(M.R[r]["source"] for r in p.used)
 
 

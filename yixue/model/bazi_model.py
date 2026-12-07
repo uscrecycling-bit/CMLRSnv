@@ -26,15 +26,16 @@ def yongshen(b, st) -> tuple:
     """V0.3 定用神：调候优先（冬夏），其余按病药取用。返回 (用神五行, 依据规则 id)。"""
     me, r, s = st["日主五行"], st["帮扶占比"], b.wuxing_score
     mz = b.pillars[1][1]
+    grp = {rel: s[_by_rel(me, rel)] for rel in ("同", "生我", "我生", "我克", "克我")}
+    # 从格先论（滴天髓·从象：从得真者只论从），其次调候，再次病药
+    if r >= R["BZ-R09"]["params"]["threshold"]:
+        return (_by_rel(me, "我生") if grp["我生"] > 0.5 else _by_rel(me, "生我")), "BZ-R09"
+    if r <= R["BZ-R10"]["params"]["threshold"]:
+        return _by_rel(me, max(("我生", "我克", "克我"), key=lambda k: grp[k])), "BZ-R10"
     if mz in WINTER:
         return "火", "BZ-R12"
     if mz in SUMMER:
         return "水", "BZ-R12"
-    grp = {rel: s[_by_rel(me, rel)] for rel in ("同", "生我", "我生", "我克", "克我")}
-    if r >= R["BZ-R09"]["params"]["threshold"]:
-        return (_by_rel(me, "我生") if grp["我生"] > 0.5 else _by_rel(me, "生我")), "BZ-R11"
-    if r <= R["BZ-R10"]["params"]["threshold"]:
-        return _by_rel(me, max(("我生", "我克", "克我"), key=lambda k: grp[k])), "BZ-R11"
     if r < 0.5:
         sick = max(("我生", "我克", "克我"), key=lambda k: grp[k])
         return _by_rel(me, {"克我": "生我", "我克": "同", "我生": "生我"}[sick]), "BZ-R11"
@@ -72,7 +73,7 @@ class BaziPrediction:
         out = [f"命盘：{self.bazi}",
                f"- 日主 {s['日主五行']}，帮扶占比 {s['帮扶占比']} → **{s['强弱']}**〔{R['BZ-R01']['source']}〕",
                f"- 格局：**{self.geju}**〔{R['BZ-R05']['source']}〕",
-               f"- 用神：**{self.yongshen}**〔{R[self.used[-1] if self.used[-1] in ('BZ-R11', 'BZ-R12') else 'BZ-R11']['source']}〕",
+               f"- 用神：**{self.yongshen}**〔{R[self.used[-1]]['source']}〕",
                f"- 喜：{'、'.join(xi) or '—'}；忌：{'、'.join(ji) or '—'}",
                "  " + "，".join(f"{k}{v:+.1f}" for k, v in self.xiji.items())]
         for rid in self.used:
