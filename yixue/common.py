@@ -54,3 +54,10 @@ def shishen(day_gan: str, g: str) -> str:
     table = {"同": ("比肩", "劫财"), "我生": ("食神", "伤官"), "我克": ("偏财", "正财"),
              "克我": ("七杀", "正官"), "生我": ("偏印", "正印")}
     return table[rel][0 if same else 1]
+
+
+def yaoci(hex_no: int, pos: int) -> dict:
+    """第 hex_no 卦（文王卦序）第 pos 爻（1-6，自下而上）的爻辞和小象，简体。"""
+    item = load("zhouyi")["items"][hex_no - 1]
+    y = [x for x in item["yao"] if not x["label"].startswith("用")][pos - 1]
+    return {"label": y["label"], "text": y["text_s"], "xiaoxiang": y["xiaoxiang_s"]}

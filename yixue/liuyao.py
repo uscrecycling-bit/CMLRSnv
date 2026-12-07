@@ -159,4 +159,9 @@ def chart_text(c: LiuyaoChart) -> str:
         mv = (" ○" if y.yang else " ×") if y.moving else "  "
         bian = f" → {y.bian_liuqin}{y.bian_zhi}{zhi_wuxing(y.bian_zhi)}" if y.moving else ""
         rows.append(f"{names[y.pos-1]}爻 {line}{mv} {y.liuqin}{y.gan}{y.zhi}{y.wuxing} {mark}{bian}")
+    from .common import yaoci
+    for y in c.yaos:
+        if y.moving:
+            z = yaoci(c.ben["no"], y.pos)
+            rows.append(f"　{z['label']}：{z['text']}")
     return "\n".join(rows)

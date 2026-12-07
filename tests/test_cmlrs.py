@@ -137,3 +137,13 @@ def test_bazi_exam_extracts_questions():
     from yixue.model import learn_bazi
     rows = learn_bazi.extract_labels()
     assert len(rows) >= 100 and {r["label"] for r in rows} == {"吉", "凶"}
+
+
+def test_zhouyi_lines():
+    from yixue.common import load, yaoci
+    items = load("zhouyi")["items"]
+    assert len(items) == 64
+    assert all(len([y for y in x["yao"] if not y["label"].startswith("用")]) == 6 for x in items)
+    assert yaoci(1, 1)["text"] == "潜龙勿用。"
+    assert yaoci(48, 5)["text"].startswith("井洌寒泉")
+    assert "乾乾" in yaoci(1, 3)["text"]

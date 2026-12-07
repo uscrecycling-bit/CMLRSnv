@@ -2,7 +2,7 @@
 from dataclasses import dataclass
 from lunar_python import Solar
 
-from .common import load, relation
+from .common import load, relation, yaoci
 
 XIAN = {b["xiantian"]: b for b in load("bagua")["items"]}
 
@@ -89,6 +89,8 @@ def report(g: Gua) -> str:
            f"| 本卦（开始） | {g.ben['symbol']} {g.ben['full_name']} | {g.ben['guaci']} |",
            f"| 互卦（过程） | {g.hu['symbol']} {g.hu['full_name']} | {g.hu['guaci']} |",
            f"| 变卦（结果） | {g.bian['symbol']} {g.bian['full_name']} | {g.bian['guaci']} |", "",
+           f"动爻爻辞（{g.ben['full_name']}·{yaoci(g.ben['no'], g.moving)['label']}）：{yaoci(g.ben['no'], g.moving)['text']}"
+           + (f"　象曰：{yaoci(g.ben['no'], g.moving)['xiaoxiang']}" if yaoci(g.ben['no'], g.moving)['xiaoxiang'] else ""), "",
            "## 体用断（💭 传统规则）",
            f"- 体卦 {g.ti['name']}（{g.ti['wuxing']}）代表自己，用卦 {g.yong['name']}（{g.yong['wuxing']}）代表所问之事。",
            f"- {name} → {judge}。",
