@@ -16,9 +16,9 @@
     "search": "星平會海"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "sanming_full",
@@ -42,10 +42,10 @@
     "search": "子平真詮"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "check": "与 baizi-happy 简体本对校，补缺",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "qiongtong_ws",
@@ -57,10 +57,10 @@
     "search": "窮通寶鑑"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "check": "现有简体本只有约 2.8 万字，可能不全",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "yuanhai_ws",
@@ -116,7 +116,8 @@
    "type": "kanripo",
    "repo": "KR3g0041",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "zhouyi_zhuan",
@@ -128,8 +129,9 @@
     "search": "周易"
    },
    "license": "公有领域",
-   "status": "待抓取",
-   "check": "要包含彖、象、系辞、说卦等十翼"
+   "status": "已入库",
+   "check": "要包含彖、象、系辞、说卦等十翼",
+   "added": "2026-12-07"
   },
   {
    "id": "zhouyi_benyi",
@@ -138,8 +140,9 @@
    "author": "宋·朱熹",
    "type": "kanripo",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
-   "repo": "KR1a0031"
+   "status": "已入库",
+   "repo": "KR1a0031",
+   "added": "2026-12-07"
   },
   {
    "id": "zhouyi_zhengyi",
@@ -149,7 +152,8 @@
    "type": "kanripo",
    "repo": "KR1a0007",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "zhouyi_jijie",
@@ -159,7 +163,8 @@
    "type": "kanripo",
    "repo": "KR1a0008",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "meihua",

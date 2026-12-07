@@ -258,5 +258,55 @@
   "chars": 57171,
   "sha1": "e7477a404c385366d424a39f736d931e179df98a",
   "added": "2026-12-07"
+ },
+ "星学大成": {
+  "file": "books/星学大成.md",
+  "category": "八字",
+  "author": "明·万民英",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0041",
+  "chars": 340399,
+  "sha1": "8287eb489ad6c23e93970ec545b4a4892fff7cc2",
+  "added": "2026-12-07"
+ },
+ "周易（经传）": {
+  "file": "books/周易-经传.md",
+  "category": "易经",
+  "author": "先秦",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 44423,
+  "sha1": "0c1a0e60284e1613aae9a4dfdf1f962d9d518f46",
+  "added": "2026-12-07"
+ },
+ "周易本义": {
+  "file": "books/周易本义.md",
+  "category": "易经",
+  "author": "宋·朱熹",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0031",
+  "chars": 69239,
+  "sha1": "0c6d862e02690d4847a6e679c3f69ebe9720ae90",
+  "added": "2026-12-07"
+ },
+ "周易正义": {
+  "file": "books/周易正义.md",
+  "category": "易经",
+  "author": "唐·孔颖达",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0007",
+  "chars": 286476,
+  "sha1": "e376e56258db4b3851569c0d5d4415564d3cece4",
+  "added": "2026-12-07"
+ },
+ "周易集解": {
+  "file": "books/周易集解.md",
+  "category": "易经",
+  "author": "唐·李鼎祚",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0008",
+  "chars": 126992,
+  "sha1": "bdc6208dfb9b83ba364dcddabe5604a8d09bf721",
+  "added": "2026-12-07"
  }
 }
