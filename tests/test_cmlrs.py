@@ -174,7 +174,7 @@ def test_shensha_tables():
     assert ("禄神", "月柱") in hits                     # 甲禄在寅
     names = {h["name"] for h in shensha.find(["庚辰", "戊子", "庚辰", "丙子"])}
     assert "魁罡" in names and "十恶大败" in names
-    assert all(h["source"] for h in shensha.find(["癸亥", "甲子", "辛卯", "辛卯"]))
+    assert all(h["source"] for h in shensha.find(["丁巳", "壬子", "乙丑", "丙子"]))
 
 
 def test_liunian_marks_turning_points():
