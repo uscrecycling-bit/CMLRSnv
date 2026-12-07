@@ -25,6 +25,8 @@ concurrency:
 jobs:
   ingest:
     runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # 只用来提高读取公开仓库的次数上限
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4

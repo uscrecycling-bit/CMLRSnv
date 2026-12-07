@@ -185,8 +185,8 @@
   "author": "清·任铁樵",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 130378,
-  "sha1": "31b12bf2d63c678417f093d933bacd5697cce111",
+  "chars": 130341,
+  "sha1": "a3b96ee3f40778d96363f96a61d2d071e739de2f",
   "added": "2026-12-07"
  },
  "神峰通考": {
@@ -195,8 +195,8 @@
   "author": "明·张楠",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 148479,
-  "sha1": "41ba84ba0b83814de7f7458ef35e339cb64376ca",
+  "chars": 148585,
+  "sha1": "3e017b9344a5c02a371efa8407289c6f66b3577b",
   "added": "2026-12-07"
  },
  "五行精纪": {
@@ -205,8 +205,8 @@
   "author": "宋·廖中",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 185752,
-  "sha1": "4c21d1d3b6689713f0773dbb6b4bb3b294381499",
+  "chars": 185858,
+  "sha1": "d4ab0a9710699e723760153808b42fdac78138d6",
   "added": "2026-12-07"
  },
  "珞琭子三命消息赋注": {
@@ -215,8 +215,8 @@
   "author": "宋·徐子平注",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0037",
-  "chars": 23035,
-  "sha1": "8484f00f16245ae930217f51acb28a67828b026f",
+  "chars": 23188,
+  "sha1": "12df5d0bc57f56f852284cd5278202d698fe1b84",
   "added": "2026-12-07"
  },
  "星命溯源": {
@@ -225,8 +225,8 @@
   "author": "不详",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0035",
-  "chars": 32291,
-  "sha1": "568bdacdb6a84c385c2f64e174f53198f6aa409e",
+  "chars": 32447,
+  "sha1": "07bc503601dce93aae43b0f7900b6c17430b399b",
   "added": "2026-12-07"
  },
  "星命总括": {
@@ -235,8 +235,8 @@
   "author": "旧题辽·耶律纯",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0039",
-  "chars": 30285,
-  "sha1": "553c328f9a9d8823326f5051b56f74031368e140",
+  "chars": 30438,
+  "sha1": "3f818db8d24aa0e6fb2c3ce6cb39b15e955b9e58",
   "added": "2026-12-07"
  },
  "三命通会（四库本）": {
@@ -245,8 +245,8 @@
   "author": "明·万民英",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0042",
-  "chars": 459692,
-  "sha1": "bc70efefb150fda1aee3757a354d8ea489b71a61",
+  "chars": 459886,
+  "sha1": "ebc7999aba9ffabd16096eb133b2826a84b31a4b",
   "added": "2026-12-07"
  },
  "渊海子平（维基文库本）": {
@@ -255,8 +255,8 @@
   "author": "宋·徐升编",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 57171,
-  "sha1": "e7477a404c385366d424a39f736d931e179df98a",
+  "chars": 57285,
+  "sha1": "647dc23433ada358f8240a640e6576b6377da256",
   "added": "2026-12-07"
  },
  "星学大成": {
@@ -265,8 +265,8 @@
   "author": "明·万民英",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0041",
-  "chars": 340399,
-  "sha1": "8287eb489ad6c23e93970ec545b4a4892fff7cc2",
+  "chars": 340687,
+  "sha1": "dcc9e754156247bc91a69a2098e166dac941c20c",
   "added": "2026-12-07"
  },
  "周易（经传）": {
@@ -275,8 +275,8 @@
   "author": "先秦",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 44423,
-  "sha1": "0c1a0e60284e1613aae9a4dfdf1f962d9d518f46",
+  "chars": 44529,
+  "sha1": "183c1ee20bb12645f58cac1638d8d2b6b6fbdf73",
   "added": "2026-12-07"
  },
  "周易本义": {
@@ -285,8 +285,8 @@
   "author": "宋·朱熹",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0031",
-  "chars": 69239,
-  "sha1": "0c6d862e02690d4847a6e679c3f69ebe9720ae90",
+  "chars": 69437,
+  "sha1": "85d3d49ddc9eea585c96aa8cba647634feee0db8",
   "added": "2026-12-07"
  },
  "周易正义": {
@@ -295,8 +295,8 @@
   "author": "唐·孔颖达",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0007",
-  "chars": 286476,
-  "sha1": "e376e56258db4b3851569c0d5d4415564d3cece4",
+  "chars": 286904,
+  "sha1": "e7f1df021300fa1456d2f43630ace2248135caf9",
   "added": "2026-12-07"
  },
  "周易集解": {
@@ -305,8 +305,8 @@
   "author": "唐·李鼎祚",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0008",
-  "chars": 126992,
-  "sha1": "bdc6208dfb9b83ba364dcddabe5604a8d09bf721",
+  "chars": 127206,
+  "sha1": "41f58a556c5fe9bae3f531d20fc80d91f81fe686",
   "added": "2026-12-07"
  },
  "梅花易数": {
@@ -315,8 +315,8 @@
   "author": "旧题宋·邵雍",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 39281,
-  "sha1": "863da149635191d2ed2f6f8cca2f473616a8b27f",
+  "chars": 39389,
+  "sha1": "5083c33a5461b3d7e89241bdd5f6f2d89b5d57c2",
   "added": "2026-12-07"
  },
  "紫微斗数全书": {
@@ -325,8 +325,8 @@
   "author": "托名宋·陈抟",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 135645,
-  "sha1": "cccb052a1670b34b87853ff031a077f68099791c",
+  "chars": 135755,
+  "sha1": "2e5b27503dc15b896c6e568acf57379a0a5c279c",
   "added": "2026-12-07"
  },
  "神相全编": {
@@ -335,8 +335,8 @@
   "author": "明·袁忠彻订正（含论手）",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 139323,
-  "sha1": "322f9dcbe907553892963171b3a219f91ce7b670",
+  "chars": 139437,
+  "sha1": "3914c7a6b07af5934e9d0236d4c0ca3498a18aa6",
   "added": "2026-12-07"
  },
  "冰鉴": {
@@ -345,8 +345,8 @@
   "author": "旧题清·曾国藩",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 3658,
-  "sha1": "2156ad358d18e5c92644e28b77db444507dbdffe",
+  "chars": 3765,
+  "sha1": "18fb36a2373539541b323748e6ec1f43ff1d0e25",
   "added": "2026-12-07"
  },
  "火珠林": {
@@ -355,8 +355,8 @@
   "author": "旧题麻衣道者",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 21949,
-  "sha1": "0d26921c42f87eca3d9cb38425b044bbf1934f33",
+  "chars": 22056,
+  "sha1": "1c58536875696ac8c9e373509d9f3b7992fb054a",
   "added": "2026-12-07"
  },
  "皇极经世书": {
@@ -365,8 +365,8 @@
   "author": "宋·邵雍",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0005",
-  "chars": 118888,
-  "sha1": "d8c583e61b67998d02d51544c553506ee1bc2eb3",
+  "chars": 119057,
+  "sha1": "176ccd0a085d62fcad97bb443f49e93c80db89e3",
   "added": "2026-12-07"
  },
  "钦定协纪辨方书": {
@@ -375,8 +375,8 @@
   "author": "清·允禄等",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0051",
-  "chars": 243654,
-  "sha1": "e146d8adcf4b3167b519e3a059df48cec964fd13",
+  "chars": 243979,
+  "sha1": "6cfad4cdc8335c3ab274c5338fb7e39858e460dc",
   "added": "2026-12-07"
  },
  "穷通宝鉴（维基文库本）": {
@@ -385,8 +385,8 @@
   "author": "清·余春台编",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 29998,
-  "sha1": "239bf54f873fc902b83f96ec78f6bcb20fbde724",
+  "chars": 30113,
+  "sha1": "4ff8bf371c6f462d2104cf07119d3262788fcb12",
   "added": "2026-12-07"
  },
  "宅经": {
@@ -395,8 +395,8 @@
   "author": "旧题黄帝",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0019",
-  "chars": 5781,
-  "sha1": "ccf15b6670280dedbd66805d3b7c96186a602a06",
+  "chars": 5925,
+  "sha1": "35e191d7e32542522fb78d8525d3f13673e6d7fc",
   "added": "2026-12-07"
  },
  "葬书": {
@@ -405,8 +405,8 @@
   "author": "晋·郭璞",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0020",
-  "chars": 13219,
-  "sha1": "aa8eb2508ef95d8c1f56cba3efe117bbb4312df6",
+  "chars": 13360,
+  "sha1": "13b3b99ed14b29258dc04342d88eb4d121bf6573",
   "added": "2026-12-07"
  },
  "撼龙经": {
@@ -415,8 +415,8 @@
   "author": "唐·杨筠松",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0021",
-  "chars": 25917,
-  "sha1": "0f738b2600a73e72dc640313c082c458de888402",
+  "chars": 26054,
+  "sha1": "9fbe19bbc1e00fcca4ae99fcda2c060237aa2fa6",
   "added": "2026-12-07"
  },
  "青囊序": {
@@ -425,8 +425,8 @@
   "author": "唐·曾文辿",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0022",
-  "chars": 2060,
-  "sha1": "35dc86e700440b9e92340cc9bc8b6dd268d81f1c",
+  "chars": 2204,
+  "sha1": "63f773f79b3d538fb7f0525124abdc467adc25c4",
   "added": "2026-12-07"
  },
  "青囊奥语": {
@@ -435,8 +435,8 @@
   "author": "唐·杨筠松",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0023",
-  "chars": 486,
-  "sha1": "f9918e136741a5fab0b1805e6433074ad1c28bbe",
+  "chars": 627,
+  "sha1": "8006000b2d658c404acce2309e184f4b2634ff5e",
   "added": "2026-12-07"
  },
  "天玉经": {
@@ -445,8 +445,8 @@
   "author": "唐·杨筠松",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0024",
-  "chars": 11398,
-  "sha1": "e843b5a707fee788f5abefa9c43fa6b2aea259d2",
+  "chars": 11547,
+  "sha1": "830bb32ab68987e297c09e11c035e5a62fbf343b",
   "added": "2026-12-07"
  },
  "灵城精义": {
@@ -455,8 +455,8 @@
   "author": "南唐·何溥",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0025",
-  "chars": 23655,
-  "sha1": "19926f55de8873322aae4dc70b9c51b385b8c9d6",
+  "chars": 23802,
+  "sha1": "6624f80c5af255a7e1b8f1394478909d3baef81d",
   "added": "2026-12-07"
  },
  "催官篇": {
@@ -465,8 +465,8 @@
   "author": "宋·赖文俊",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0026",
-  "chars": 17783,
-  "sha1": "58e032ef0218aa6280c06c03e2e9d10df142ab31",
+  "chars": 17929,
+  "sha1": "3c93f9961e177364306a65806f170285c84802bf",
   "added": "2026-12-07"
  },
  "发微论": {
@@ -475,8 +475,8 @@
   "author": "宋·蔡元定",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0027",
-  "chars": 3800,
-  "sha1": "17133058ae1a69b78c0351256090e85d7fd6b4b2",
+  "chars": 3944,
+  "sha1": "7d8eb3e143acf72523905c24fd46e8b7d70b6b9f",
   "added": "2026-12-07"
  },
  "遁甲演义": {
@@ -485,8 +485,8 @@
   "author": "明·程道生",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0048",
-  "chars": 35239,
-  "sha1": "c9afb368a2f795c35b6158a3bc3b561f52bb6116",
+  "chars": 35396,
+  "sha1": "1640a38375029949d0c0ba847c694014b9626eaf",
   "added": "2026-12-07"
  },
  "六壬大全": {
@@ -495,8 +495,8 @@
   "author": "明·郭载騋",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0031",
-  "chars": 207021,
-  "sha1": "70e70fdddefc967c7e62d19171daf49c56923558",
+  "chars": 207211,
+  "sha1": "a7d36b9b72efae17cdcd7abbc6fda5d1980978ba",
   "added": "2026-12-07"
  },
  "太乙金镜式经": {
@@ -505,8 +505,8 @@
   "author": "唐·王希明",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0047",
-  "chars": 30663,
-  "sha1": "2f02ee85873fb269c566ed4dfef38df241d97966",
+  "chars": 30844,
+  "sha1": "1e86a272d68a1d3288dda892f7ec6e27f59d91d0",
   "added": "2026-12-07"
  },
  "卜法详考": {
@@ -515,8 +515,8 @@
   "author": "清·胡煦",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0032",
-  "chars": 63405,
-  "sha1": "a94c5642d8f78c3bcff7539a732ab174b90491e5",
+  "chars": 63575,
+  "sha1": "70a0bb4648c6dd09a6573ab2cb6c9c2d38a6c050",
   "added": "2026-12-07"
  },
  "灵棋经": {
@@ -525,8 +525,8 @@
   "author": "旧题汉·东方朔",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0028",
-  "chars": 36281,
-  "sha1": "f36e6cf6ac1ae02da0961391b07a4c0d41c7fd0c",
+  "chars": 36434,
+  "sha1": "11780c5586f8860e5d76e46a4c4d30c8f33cb267",
   "added": "2026-12-07"
  },
  "焦氏易林": {
@@ -535,8 +535,8 @@
   "author": "汉·焦延寿",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0029",
-  "chars": 84197,
-  "sha1": "54b053ce90b3931a174ab4c72297c58719e7e353",
+  "chars": 84352,
+  "sha1": "9935b3c48fdb6cb224f93ba693e26c89b8d47151",
   "added": "2026-12-07"
  },
  "御定星历考原": {
@@ -545,8 +545,8 @@
   "author": "清·李光地等",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0050",
-  "chars": 54684,
-  "sha1": "dbb3f12a759bec5cd8eeada5eff6344e3416cdcf",
+  "chars": 54852,
+  "sha1": "2cb164aeda4aa782955b452d0b5ce6f5f1cb2682",
   "added": "2026-12-07"
  },
  "演禽通纂": {
@@ -555,8 +555,8 @@
   "author": "不详",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0040",
-  "chars": 24466,
-  "sha1": "284d92d72106974e6a9fc8652c2b5f7668a3bcbf",
+  "chars": 24610,
+  "sha1": "4312772b52e853df79b4ffd8f94c03c3a07f7257",
   "added": "2026-12-07"
  },
  "禽星易见": {
@@ -565,8 +565,8 @@
   "author": "明·池本理",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0049",
-  "chars": 16428,
-  "sha1": "2d4a64f7e13f397164985d56b3836246a54ebecb",
+  "chars": 16574,
+  "sha1": "33f59574a5bbf1044ac777155d2bf238ae28474e",
   "added": "2026-12-07"
  },
  "太玄经": {
@@ -575,8 +575,8 @@
   "author": "汉·扬雄",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0001",
-  "chars": 86552,
-  "sha1": "72135eb963cd6046f87975997fc0091eadc74ecf",
+  "chars": 86729,
+  "sha1": "f757ff4e6112f720f182dd8d892542d4bd07a78c",
   "added": "2026-12-07"
  },
  "元包经传": {
@@ -585,8 +585,8 @@
   "author": "北周·卫元嵩",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0003",
-  "chars": 23585,
-  "sha1": "399dba0a0440f6c1cbb48635b529eab10dd79538",
+  "chars": 23745,
+  "sha1": "b771fc2f5c788158a8c26be131ea28b1525d7683",
   "added": "2026-12-07"
  },
  "潜虚": {
@@ -595,8 +595,8 @@
   "author": "宋·司马光",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0004",
-  "chars": 6367,
-  "sha1": "0945c96dfd5430bd077b0158c716a83fb0f57f9c",
+  "chars": 6503,
+  "sha1": "780e4035440302b648776e69c671bc9a5d866875",
   "added": "2026-12-07"
  },
  "皇极经世观物外篇衍义": {
@@ -605,8 +605,8 @@
   "author": "宋·张行成",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0007",
-  "chars": 17668,
-  "sha1": "d5c420d598cd84f0c6bfb4d3d3543c8c1e48f736",
+  "chars": 17821,
+  "sha1": "264de1848d67c03b81cb5ab3e60858e9f5715468",
   "added": "2026-12-07"
  },
  "天原发微": {
@@ -615,8 +615,8 @@
   "author": "宋·鲍云龙",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0013",
-  "chars": 178887,
-  "sha1": "eefd8e7933dc42dd8250d7536f034054d376941c",
+  "chars": 179051,
+  "sha1": "aa82cf93201062d1425f9b6b875769d0cd4297fc",
   "added": "2026-12-07"
  },
  "大衍索隐": {
@@ -625,8 +625,8 @@
   "author": "宋·丁易东",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0014",
-  "chars": 19763,
-  "sha1": "eadf18941f07ad896e020d7aac67274f2d3b62ae",
+  "chars": 19914,
+  "sha1": "8a0f990ff4c6a61056ff6de46a59fa37153f08bc",
   "added": "2026-12-07"
  },
  "易象图说": {
@@ -635,8 +635,8 @@
   "author": "元·张理",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0015",
-  "chars": 30219,
-  "sha1": "ae2dbcbcfed51e004208dac52580fa1e0572bfae",
+  "chars": 30392,
+  "sha1": "bf1cbf10df5471ffb0f44aab0e42df22bec9a630",
   "added": "2026-12-07"
  },
  "三易洞玑": {
@@ -645,8 +645,8 @@
   "author": "明·黄道周",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0016",
-  "chars": 141067,
-  "sha1": "a417d10660113d4b366368f5020c2cee13983917",
+  "chars": 141276,
+  "sha1": "79e5a36d7d8864e91b82550e125a67711b13d069",
   "added": "2026-12-07"
  },
  "灵台秘苑": {
@@ -655,8 +655,8 @@
   "author": "北周·庾季才",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0017",
-  "chars": 79179,
-  "sha1": "3a38f54378845b64f3959fc59429233447a6945a",
+  "chars": 79385,
+  "sha1": "795d8fa664213070aa3fcfd78036000c382b5861",
   "added": "2026-12-07"
  },
  "唐开元占经": {
@@ -665,8 +665,8 @@
   "author": "唐·瞿昙悉达",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0018",
-  "chars": 501035,
-  "sha1": "3d14649ed311957265384d54a74a514cc629e186",
+  "chars": 501870,
+  "sha1": "9eeef051442d7c14319162f72359eea104084514",
   "added": "2026-12-07"
  },
  "伊川易传": {
@@ -675,8 +675,8 @@
   "author": "宋·程颐",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0016",
-  "chars": 131008,
-  "sha1": "7bf74f2634ecaa2e8fc2eafdb23d41a593db2a21",
+  "chars": 131169,
+  "sha1": "3bd5f4173abccea7f87efcf51396b780d547fa05",
   "added": "2026-12-07"
  },
  "易学启蒙小传": {
@@ -685,8 +685,8 @@
   "author": "宋·税与权",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0057",
-  "chars": 9781,
-  "sha1": "1f2b5e4d8c516f7d185ea76abe9b83a021a3d3fd",
+  "chars": 9960,
+  "sha1": "cdc22177cda32d95c9a6e0b47a73a33a51c13144",
   "added": "2026-12-07"
  },
  "易学启蒙通释": {
@@ -695,8 +695,8 @@
   "author": "宋·胡方平",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0062",
-  "chars": 56450,
-  "sha1": "7fe82e101980d5e0743c2ca4abc975a036b5bf13",
+  "chars": 56605,
+  "sha1": "75c15f43df195a74d2c0c25b29c6b0ffc58cd740",
   "added": "2026-12-07"
  },
  "周易参同契考异": {
@@ -705,8 +705,8 @@
   "author": "宋·朱熹",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5d0018",
-  "chars": 12567,
-  "sha1": "e038c56b1cf23a97a277ee163efaf0973f82a3a4",
+  "chars": 12711,
+  "sha1": "a76d57fc03af75301a2ff6a1c4ba808b4589764d",
   "added": "2026-12-07"
  },
  "易数钩隐图": {
@@ -715,8 +715,8 @@
   "author": "宋·刘牧（河图洛书）",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5a0160",
-  "chars": 10256,
-  "sha1": "a07cf87331f4e7ab7843061757cc7c6d8bf48bfc",
+  "chars": 10408,
+  "sha1": "485d4a620d553fc13759679f3098c15c270a956d",
   "added": "2026-12-07"
  },
  "儒门崇理折衷堪舆完孝录": {
@@ -725,8 +725,8 @@
   "author": "明",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5h0040",
-  "chars": 92876,
-  "sha1": "50d61fe9fdc1dcfd85dd38cea45250951347f6d1",
+  "chars": 93045,
+  "sha1": "5b59b75fe13c14394f75c206ce3ccc5f0a0b26e3",
   "added": "2026-12-07"
  },
  "水镜录": {
@@ -735,8 +735,8 @@
   "author": "明？",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5h0048",
-  "chars": 5165,
-  "sha1": "b7eb51fa1f9da42d19f4979492153da1558ba06e",
+  "chars": 5315,
+  "sha1": "923fa644446a68ef74966ed787d003cab0255c78",
   "added": "2026-12-07",
   "note": "内容为太上感应篇等劝善文，非相书（2026-12-07 人工核对）"
  },
@@ -746,8 +746,8 @@
   "author": "不详",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5h0050",
-  "chars": 1852,
-  "sha1": "961b103492f2a3a48effed563d9db92844b7dc36",
+  "chars": 1987,
+  "sha1": "da68d6bc5a114d623e9a758817f258b85816843b",
   "added": "2026-12-07"
  },
  "诸神圣诞日玉匣记等集": {
@@ -756,8 +756,8 @@
   "author": "不详",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5h0049",
-  "chars": 1395,
-  "sha1": "de809234814d84984c960abb17ca639839105e62",
+  "chars": 1534,
+  "sha1": "6a744caf8ff8db62da8a138b8de08f61ca62fdfe",
   "added": "2026-12-07"
  },
  "法师选择记": {
@@ -766,8 +766,8 @@
   "author": "不详",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5h0051",
-  "chars": 10829,
-  "sha1": "791fef470f4e1f7c69cad5ad6bfad981dee5ddac",
+  "chars": 10963,
+  "sha1": "34492ae33b5f1b71849f89b5262dc5fa6a5d652f",
   "added": "2026-12-07"
  },
  "玄天上帝感应灵签": {
@@ -776,8 +776,8 @@
   "author": "不详",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5h0052",
-  "chars": 15748,
-  "sha1": "b5f6be9285a77d95a58767657b2abbb859ab2bc4",
+  "chars": 15883,
+  "sha1": "aa088d789d7a0cea5e252ce8a490fee75568d73f",
   "added": "2026-12-07"
  },
  "易因": {
@@ -786,8 +786,8 @@
   "author": "明·李贽",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5h0042",
-  "chars": 77655,
-  "sha1": "161bc969073fe0a9d5cee9609d7c5874851b9aeb",
+  "chars": 77786,
+  "sha1": "c0cf38d6a38651bcf52cd3dce8f29753dcd5b652",
   "added": "2026-12-07"
  },
  "古易考原": {
@@ -796,8 +796,8 @@
   "author": "不详",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR5h0043",
-  "chars": 16818,
-  "sha1": "ba683523782858b38a1637542c284056d2143f1d",
+  "chars": 16961,
+  "sha1": "8036dd8027d13a4f2a8ffaae852f0404e8077a40",
   "added": "2026-12-07"
  },
  "地理辨正": {
@@ -806,8 +806,8 @@
   "author": "清·蒋大鸿",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 11755,
-  "sha1": "944dd400ddad9c0f3f829a6936e57bcfabeb0711",
+  "chars": 11862,
+  "sha1": "5271d5040b5f08eb7b194fe2ded3ea4b8ec61701",
   "added": "2026-12-07"
  },
  "皇極經世索引": {
@@ -816,8 +816,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0006",
-  "chars": 33081,
-  "sha1": "400aae1b47c93efb5bb3c6537aa2118571b89069",
+  "chars": 33227,
+  "sha1": "fdd8421780f638de5e8b8330dd7edb761e8d3fef",
   "added": "2026-12-07"
  },
  "洪範皇極內篇": {
@@ -826,8 +826,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR3g0012",
-  "chars": 34370,
-  "sha1": "bdde63c825171299296f1f26b22ff4de916ec6fd",
+  "chars": 34524,
+  "sha1": "c853368f5fe8d03afd087bbb5ec3351991012cc3",
   "added": "2026-12-07"
  },
  "子夏易傳": {
@@ -836,8 +836,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0002",
-  "chars": 67039,
-  "sha1": "c453bd4a53ace3c0a37cdb4f6c89d5fcee7835a8",
+  "chars": 67220,
+  "sha1": "731b6161bcf62204c0061ee3507a6e3e9d94aad4",
   "added": "2026-12-07"
  },
  "周易洗心": {
@@ -846,8 +846,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0153",
-  "chars": 192324,
-  "sha1": "0a1f432891b8b40e2b44b86e029cb782f9ea8eb6",
+  "chars": 192498,
+  "sha1": "3eca2d55576aaec5ba477f2351eee32bfafedb46",
   "added": "2026-12-07"
  },
  "別本周易本義": {
@@ -856,8 +856,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0032",
-  "chars": 73162,
-  "sha1": "f0466fd01edd54179fc10fb9b7d286538dadf3af",
+  "chars": 73316,
+  "sha1": "738a7267cd5d1f1e6fb3ec7796bfa5159693e8e3",
   "added": "2026-12-07"
  },
  "易通": {
@@ -866,8 +866,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0051",
-  "chars": 63012,
-  "sha1": "b7508a75fa21726b7623ce1ebe512dea860435a7",
+  "chars": 63170,
+  "sha1": "6131321cf78de3409f7551dc53a1ae73238713aa",
   "added": "2026-12-07"
  },
  "用易詳解": {
@@ -876,8 +876,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0059",
-  "chars": 120736,
-  "sha1": "8d4fdec883773c1df8d681f353d27f69653e0240",
+  "chars": 120938,
+  "sha1": "eb25b5ea9516439b507aebbc182d0cafb694eeec",
   "added": "2026-12-07"
  },
  "易變體義": {
@@ -886,8 +886,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0027",
-  "chars": 93504,
-  "sha1": "de76dec250aa670d6c3a8ce92c6155d406313e0b",
+  "chars": 93690,
+  "sha1": "0e8adc82cb18abeec5f0395e3b288689b5350597",
   "added": "2026-12-07"
  },
  "讀易擧要": {
@@ -896,8 +896,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0065",
-  "chars": 40831,
-  "sha1": "6007997deb9b599747a49c8fa85e184d6538e55f",
+  "chars": 40983,
+  "sha1": "0fa28538b2feb767e634f3a2cb98a4f296617062",
   "added": "2026-12-07"
  },
  "周易集註": {
@@ -906,8 +906,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0100",
-  "chars": 229709,
-  "sha1": "49fee3478b1b7be8d43af62cf5e375e2a4ec4fbc",
+  "chars": 229925,
+  "sha1": "960547df368e75ed69e83a572a08deee00a2db9c",
   "added": "2026-12-07"
  },
  "學易記": {
@@ -916,8 +916,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0081",
-  "chars": 169938,
-  "sha1": "e44002b955eeb7420370b945b4c4f02776bed6a4",
+  "chars": 170110,
+  "sha1": "50ecc24aa33bd6cfe20eb4b8b4a1b6e43180c49d",
   "added": "2026-12-07"
  },
  "易翼述信": {
@@ -926,8 +926,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0151",
-  "chars": 190493,
-  "sha1": "483f3451697a95784c762a7b48181c4beb04e27d",
+  "chars": 190679,
+  "sha1": "e5b7fa1e49e5a882c60f9047404f5cb999f5523e",
   "added": "2026-12-07"
  },
  "易例": {
@@ -936,8 +936,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0157",
-  "chars": 28947,
-  "sha1": "e1c8ae1410553ce07ccacd2bb5ed9551bcf3044a",
+  "chars": 29089,
+  "sha1": "2ffcb308e3bfe598bbca2242330e669197365c15",
   "added": "2026-12-07"
  },
  "誠齋易傳": {
@@ -946,8 +946,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0040",
-  "chars": 143428,
-  "sha1": "f324593237e78a71d1c9f8e957f4b177ee1dda28",
+  "chars": 143654,
+  "sha1": "1ae7956afcf681021d4aa2ac97dde188d5d7e7c2",
   "added": "2026-12-07"
  },
  "西谿易說": {
@@ -956,8 +956,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0049",
-  "chars": 82915,
-  "sha1": "883c1936f54f2e4ca1ece3c58dbfa80a9eb9da35",
+  "chars": 83101,
+  "sha1": "892eb9d7786007a43a110e0f7d29d8458d35efd8",
   "added": "2026-12-07"
  },
  "易義古象通": {
@@ -966,8 +966,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0107",
-  "chars": 102531,
-  "sha1": "e9f9bf620b5584d3d59a7003bec3f6927e7f9cfd",
+  "chars": 102700,
+  "sha1": "acbb9a59e38b0a0e9bdb92698c2ead598da0cb8a",
   "added": "2026-12-07"
  },
  "易緯是類謀": {
@@ -976,8 +976,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0169",
-  "chars": 6465,
-  "sha1": "b67c9223f3bad7b34a6986b8abcf2e630ead6b0d",
+  "chars": 6605,
+  "sha1": "09b51e5e1dd07e3d953a5b79bd4ce47167a0aee5",
   "added": "2026-12-07"
  },
  "增補鄭氏周易": {
@@ -986,8 +986,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0004",
-  "chars": 14524,
-  "sha1": "181eb40d700ed84124b310bd9fca5873d0c8da2c",
+  "chars": 14684,
+  "sha1": "885bcc15d0c71c4cfc7a2a18609042b133816f67",
   "added": "2026-12-07"
  },
  "周易擧正": {
@@ -996,8 +996,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0010",
-  "chars": 10708,
-  "sha1": "680d1f440a613bdb87c22c5277d925ea495039a8",
+  "chars": 10856,
+  "sha1": "1d4703ec0f44ce3f76d86c07ed4a2399493b15cf",
   "added": "2026-12-07"
  },
  "漢上易傳": {
@@ -1006,8 +1006,8 @@
   "author": "",
   "license": "CC BY-SA 4.0",
   "source": "Kanseki Repository github.com/kanripo/KR1a0024",
-  "chars": 218974,
-  "sha1": "12b29b68d3556a97a6a61500804ef91dc86fa119",
+  "chars": 219181,
+  "sha1": "2a2da5862076e834c660300035145f124500b447",
   "added": "2026-12-07"
  }
 }

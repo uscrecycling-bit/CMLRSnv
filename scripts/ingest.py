@@ -106,7 +106,11 @@ def simplify(text: str) -> str:
 def _get(url, params=None):
     if params:
         url += "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+    headers = dict(UA)
+    import os
+    if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"   # 提高 GitHub 接口次数上限（令牌只在 Actions 里）
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
         return r.read().decode("utf-8")
 
 
@@ -162,7 +166,12 @@ def fetch_kanripo(src) -> str:
     parts = []
     for name in files:
         t = _get(f"https://raw.githubusercontent.com/kanripo/{rid}/master/{name}")
+        juan = re.search(r"(?m)^#\+PROPERTY: JUAN\s+(\S+)", t)
+        has_heads = re.search(r"(?m)^\*+\s", t)
         t = re.sub(r"(?m)^#.*\n?", "", t)
+        if juan and not has_heads:          # 四库本多半没有 * 标题：用卷次当章节
+            j = juan.group(1)
+            t = f"* {j if j.startswith('卷') else '卷' + j}\n" + t
         t = re.sub(r"<pb:[^>]*>", "", t).replace("¶", "")
         t = re.sub(r"(?m)^\*+\s*", "## ", t)
         parts.append(re.sub(r"\n{3,}", "\n\n", t).strip())

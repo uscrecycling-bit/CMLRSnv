@@ -36,9 +36,13 @@ CATEGORY_GUESS = [("八字", ["命", "子平", "三命", "八字", "五行"]), (
 
 
 def _get(url, params=None):
+    import os
     if params:
         url += "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+    headers = dict(UA)
+    if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=60) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
