@@ -1,7 +1,7 @@
 """八字神煞：按日干、年干、月支、年支 / 日支、日柱查四柱上的神煞，每个注明古书出处。
 
 查法以《三命通会》为主；各派有出入的在 note 里写明。
-用法：shensha.find(["癸亥", "甲子", "辛卯", "辛卯"]) → [{"name", "pillar", "basis", "source", "meaning"}]
+用法：shensha.find(["丁巳", "壬子", "乙丑", "丙子"]) → [{"name", "pillar", "basis", "source", "meaning"}]
 """
 from .common import GAN, ZHI
 
@@ -63,7 +63,7 @@ def _hit(out, name, idx, basis, source, note=""):
 
 
 def find(pillars) -> list:
-    """pillars: ['癸亥', '甲子', '辛卯', '辛卯']（年月日时）。"""
+    """pillars: ['丁巳', '壬子', '乙丑', '丙子']（年月日时）。"""
     gans = [p[0] for p in pillars]
     zhis = [p[1] for p in pillars]
     dg, yg, mz, yz, dz = gans[2], gans[0], zhis[1], zhis[0], zhis[2]

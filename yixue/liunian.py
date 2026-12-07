@@ -57,7 +57,7 @@ def _ys_val(x, ys):
 
 
 def analyze(pillars, yongshen, dayun, years, gender="男"):
-    """pillars: ['癸亥','甲子','辛卯','辛卯']；dayun: [(起始年龄, 起始年份, 干支)]；years: 可迭代年份。"""
+    """pillars: ['丁巳', '壬子', '乙丑', '丙子']；dayun: [(起始年龄, 起始年份, 干支)]；years: 可迭代年份。"""
     dm = pillars[2][0]
     gans = [p[0] for p in pillars]
     zhis = [p[1] for p in pillars]

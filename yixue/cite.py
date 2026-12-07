@@ -55,7 +55,7 @@ def find_line(book: str, start: str):
 
 
 def for_bazi(pillars, geju: str = "", shensha_names=(), gender: str = "男") -> list:
-    """返回 [(出处, 原文片段, 为什么引它)]。pillars: ['癸亥','甲子','辛卯','辛卯']"""
+    """返回 [(出处, 原文片段, 为什么引它)]。pillars: ['丁巳', '壬子', '乙丑', '丙子']"""
     dg, mz, hour = pillars[2][0], pillars[1][1], pillars[3]
     wx = gan_wuxing(dg)
     out = []
