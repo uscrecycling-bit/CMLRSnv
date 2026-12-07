@@ -1,0 +1,72 @@
+"""CMLRS 回归测试。命盘例子都手算核对过（见 notes/04）。"""
+from yixue import bazi, meihua, search, ziwei
+from yixue.common import load, shishen
+
+
+def test_hexagrams_complete_and_unique():
+    hx = load("hexagrams")["items"]
+    assert len(hx) == 64
+    assert len({(h["upper"], h["lower"]) for h in hx}) == 64
+    assert len({tuple(h["lines"]) for h in hx}) == 64
+    assert hx[0]["full_name"] == "乾为天" and hx[10]["full_name"] == "地天泰"
+    assert all(h["guaci"] for h in hx)
+
+
+def test_shishen_table():
+    assert shishen("甲", "庚") == "七杀"
+    assert shishen("甲", "辛") == "正官"
+    assert shishen("乙", "丁") == "食神"
+    assert shishen("庚", "乙") == "正财"
+    assert shishen("壬", "庚") == "偏印"
+
+
+def test_bazi_known_dates():
+    assert bazi.paipan(2000, 1, 1, 12).pillars[2] == ("戊", "午")      # 2000-01-01 戊午日
+    b = bazi.paipan(1990, 5, 15, 10, 30, "男")
+    assert b.text == "庚午 辛巳 庚辰 辛巳"
+    # 立春前出生仍算上一年
+    assert bazi.paipan(2024, 2, 3, 12).pillars[0] == ("癸", "卯")
+    assert bazi.paipan(2024, 2, 5, 12).pillars[0] == ("甲", "辰")
+    assert "偏强" in bazi.report(b)
+
+
+def test_ziwei_hand_checked_chart():
+    c = ziwei.paipan(1990, 5, 15, 10, 30, "男")   # 农历庚午年四月廿一巳时
+    z = "子丑寅卯辰巳午未申酉戌亥"
+    assert (c.stems[c.ming], z[c.ming]) == ("丙", "子")
+    assert z[c.shen] == "戌" and c.ju == 2
+    where = {s: z[b] for b, ss in c.stars.items() for s in ss}
+    assert where["紫微"] == where["七杀"] == "亥"
+    assert where["天府"] == "巳"
+    assert (where["禄存"], where["擎羊"], where["陀罗"]) == ("申", "酉", "未")
+    assert where["左辅"] == where["右弼"] == "未"
+    assert (where["文昌"], where["文曲"]) == ("巳", "酉")
+    assert c.sihua["太阳"] == "化禄" and c.sihua["天同"] == "化忌"
+    assert c.daxian[c.ming] == (2, 11)
+    assert sum(len(v) for v in c.stars.values()) == 14 + 9
+
+
+def test_ziwei_star_position_table():
+    assert ziwei.ziwei_pos(2, 1) == 1    # 水二局初一 紫微在丑
+    assert ziwei.ziwei_pos(3, 1) == 4    # 木三局初一 在辰
+    assert ziwei.ziwei_pos(6, 1) == 9    # 火六局初一 在酉
+    assert ziwei.ziwei_pos(2, 21) == 11
+
+
+def test_meihua_time_cast():
+    g = meihua.by_time(2026, 12, 7, 11, 30)      # 丙午年十月廿九午时
+    assert g.ben["full_name"] == "水风井" and g.moving == 5
+    assert g.hu["full_name"] == "火泽睽" and g.bian["full_name"] == "地风升"
+    assert g.ti["name"] == "巽" and "用生体" in meihua.report(g)
+
+
+def test_meihua_numbers():
+    g = meihua.by_numbers(3, 8)
+    assert (g.upper["name"], g.lower["name"], g.moving) == ("离", "坤", 5)
+    assert g.ben["full_name"] == "火地晋"
+
+
+def test_book_search():
+    hits = search.search("七杀", "滴天髓", limit=3)
+    assert hits and all(h[0] == "滴天髓" for h in hits)
+    assert search.search("潛龍勿用", "周易")

@@ -1,0 +1,126 @@
+"""八字排盘 + 简化解读（扶抑法）。
+
+历法（节气、农历）用 lunar_python；月柱以节气为界，年柱以立春为界。
+"""
+from dataclasses import dataclass, field
+from lunar_python import Solar
+
+from .common import (GAN, ZHI, gan_wuxing, load, relation, shishen, zhi_wuxing)
+
+HIDDEN_W = {1: [1.0], 2: [0.7, 0.3], 3: [0.6, 0.3, 0.1]}
+PILLARS = ["年", "月", "日", "时"]
+
+
+@dataclass
+class Bazi:
+    solar: str
+    lunar: str
+    gender: str
+    pillars: list          # [(干, 支)] 年月日时
+    nayin: list
+    day_master: str
+    shishen_gan: list
+    canggan: list          # 每柱 [(藏干, 十神)]
+    wuxing_score: dict
+    dayun: list = field(default_factory=list)   # [(起始年龄, 起始年份, 干支)]
+    qiyun: str = ""
+
+    @property
+    def text(self) -> str:
+        return " ".join(g + z for g, z in self.pillars)
+
+
+def paipan(year, month, day, hour, minute=0, gender="男") -> Bazi:
+    solar = Solar.fromYmdHms(year, month, day, hour, minute, 0)
+    lunar = solar.getLunar()
+    ec = lunar.getEightChar()
+    gz = [ec.getYear(), ec.getMonth(), ec.getDay(), ec.getTime()]
+    pillars = [(s[0], s[1]) for s in gz]
+    dm = pillars[2][0]
+    canon = {d["name"]: d["canggan"] for d in load("ganzhi")["dizhi"]}
+    shishen_gan = [shishen(dm, g) if i != 2 else "日主" for i, (g, _) in enumerate(pillars)]
+    canggan = [[(h, shishen(dm, h)) for h in canon[z]] for _, z in pillars]
+    nayin = [ec.getYearNaYin(), ec.getMonthNaYin(), ec.getDayNaYin(), ec.getTimeNaYin()]
+
+    score = {w: 0.0 for w in "木火土金水"}
+    for i, (g, z) in enumerate(pillars):
+        score[gan_wuxing(g)] += 1.0
+        hs = canon[z]
+        mult = 2.0 if i == 1 else 1.0          # 月令加倍（得令）
+        for h, w in zip(hs, HIDDEN_W[len(hs)]):
+            score[gan_wuxing(h)] += w * mult
+    score = {k: round(v, 2) for k, v in score.items()}
+
+    yun = ec.getYun(1 if gender == "男" else 0)
+    dayun = [(d.getStartAge(), d.getStartYear(), d.getGanZhi()) for d in yun.getDaYun()[1:9]]
+    qiyun = f"出生后 {yun.getStartYear()} 年 {yun.getStartMonth()} 个月 {yun.getStartDay()} 天起运"
+    return Bazi(solar=solar.toYmdHms(), lunar=str(lunar), gender=gender, pillars=pillars,
+                nayin=nayin, day_master=dm, shishen_gan=shishen_gan, canggan=canggan,
+                wuxing_score=score, dayun=dayun, qiyun=qiyun)
+
+
+def strength(b: Bazi) -> dict:
+    """日主强弱（简化扶抑法）：同我 + 生我 的分数占比。"""
+    me = gan_wuxing(b.day_master)
+    help_ = sum(v for k, v in b.wuxing_score.items() if relation(me, k) in ("同", "生我"))
+    total = sum(b.wuxing_score.values())
+    ratio = help_ / total
+    month_zhi = b.pillars[1][1]
+    de_ling = relation(me, zhi_wuxing(month_zhi)) in ("同", "生我")
+    if ratio >= 0.55:
+        level = "偏强"
+    elif ratio <= 0.40:
+        level = "偏弱"
+    else:
+        level = "中和"
+    order = ["同", "生我", "我生", "我克", "克我"]
+    by_rel = {r: next(k for k in "木火土金水" if relation(me, k) == r) for r in order}
+    if level == "偏强":
+        xi = [by_rel["我生"], by_rel["我克"], by_rel["克我"]]
+        ji = [by_rel["同"], by_rel["生我"]]
+    elif level == "偏弱":
+        xi = [by_rel["生我"], by_rel["同"]]
+        ji = [by_rel["克我"], by_rel["我克"], by_rel["我生"]]
+    else:
+        xi, ji = [], []
+    return {"日主五行": me, "得令": de_ling, "帮扶占比": round(ratio, 2), "强弱": level,
+            "喜用(参考)": xi, "忌(参考)": ji}
+
+
+def report(b: Bazi) -> str:
+    st = strength(b)
+    lines = [f"## 八字命盘（{b.gender}）", f"- 公历：{b.solar}", f"- 农历：{b.lunar}", "",
+             "| | 年柱 | 月柱 | 日柱 | 时柱 |", "|---|---|---|---|---|",
+             "| 十神 | " + " | ".join(b.shishen_gan) + " |",
+             "| 天干 | " + " | ".join(g for g, _ in b.pillars) + " |",
+             "| 地支 | " + " | ".join(z for _, z in b.pillars) + " |",
+             "| 藏干 | " + " | ".join("、".join(f"{h}{s}" for h, s in c) for c in b.canggan) + " |",
+             "| 纳音 | " + " | ".join(b.nayin) + " |", "",
+             "五行力量（天干 1，藏干按本中余气，月令加倍）：" +
+             "  ".join(f"{k}{v}" for k, v in b.wuxing_score.items()), "",
+             f"大运：{b.qiyun}",
+             "  ".join(f"{a}岁({y}) {g}" for a, y, g in b.dayun), "",
+             "## 解读（📐 规则计算 + 💭 传统说法）",
+             f"- 日主 **{b.day_master}{st['日主五行']}**，{'得' if st['得令'] else '不得'}月令，"
+             f"帮扶占比 {st['帮扶占比']} → **{st['强弱']}**。"]
+    if st["强弱"] != "中和":
+        lines.append(f"- 扶抑法参考：喜 {'、'.join(st['喜用(参考)'])}，忌 {'、'.join(st['忌(参考)'])}。"
+                     "（正式取用神还要看格局、调候，见 notes/03）")
+    else:
+        lines.append("- 五行较平衡，取用神需看格局与调候（穷通宝鉴），程序不硬判。")
+    ss = load("shishen")["items"]
+    counts = {}
+    for s in b.shishen_gan:
+        if s != "日主":
+            counts[s] = counts.get(s, 0) + 1
+    for c in b.canggan:
+        if c:
+            counts[c[0][1]] = counts.get(c[0][1], 0) + 1
+    top = sorted(counts.items(), key=lambda x: -x[1])[:3]
+    for name, n in top:
+        kw = next(x["keywords"] for x in ss if x["name"] == name)
+        lines.append(f"- 十神 {name} ×{n}：{kw}")
+    weak = min(b.wuxing_score, key=b.wuxing_score.get)
+    lines.append(f"- 五行最弱：{weak}（{b.wuxing_score[weak]}）；最旺："
+                 f"{max(b.wuxing_score, key=b.wuxing_score.get)}。")
+    return "\n".join(lines)

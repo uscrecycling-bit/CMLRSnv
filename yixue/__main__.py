@@ -1,0 +1,52 @@
+"""命令行：
+  python -m yixue bazi 1990-05-15 10:30 男
+  python -m yixue ziwei 1990-05-15 10:30 女
+  python -m yixue meihua now            # 按当前时间起卦
+  python -m yixue meihua 2026-12-07 11:30
+  python -m yixue meihua 3 8            # 数字起卦
+  python -m yixue all 1990-05-15 10:30 男   # 八字 + 紫微 一起出报告
+  python -m yixue search 七杀 [书名]       # 古籍原文检索
+"""
+import sys
+from datetime import datetime
+
+from . import bazi, meihua, search, ziwei
+
+
+def _dt(d, t):
+    return datetime.strptime(f"{d} {t}", "%Y-%m-%d %H:%M")
+
+
+def main(argv=None):
+    a = argv if argv is not None else sys.argv[1:]
+    if not a:
+        print(__doc__)
+        return
+    cmd = a[0]
+    if cmd == "search":
+        for book, head, line in search.search(a[1], a[2] if len(a) > 2 else ""):
+            print(f"【{book}·{head}】{line[:200]}")
+        return
+    if cmd == "meihua":
+        if len(a) == 1 or a[1] == "now":
+            n = datetime.now()
+            g = meihua.by_time(n.year, n.month, n.day, n.hour, n.minute)
+        elif "-" in a[1]:
+            t = _dt(a[1], a[2] if len(a) > 2 else "12:00")
+            g = meihua.by_time(t.year, t.month, t.day, t.hour, t.minute)
+        else:
+            g = meihua.by_numbers(int(a[1]), int(a[2]))
+        print(meihua.report(g))
+        return
+    t = _dt(a[1], a[2])
+    sex = a[3] if len(a) > 3 else "男"
+    if cmd in ("bazi", "all"):
+        print(bazi.report(bazi.paipan(t.year, t.month, t.day, t.hour, t.minute, sex)))
+    if cmd in ("ziwei", "all"):
+        print()
+        print(ziwei.report(ziwei.paipan(t.year, t.month, t.day, t.hour, t.minute, sex)))
+    print("\n> 传统术数，仅供学习，不作人生、医疗、投资决策依据。")
+
+
+if __name__ == "__main__":
+    main()
