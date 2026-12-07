@@ -871,9 +871,9 @@
     "search": "雪心賦"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "dili_bianzheng",
@@ -898,9 +898,9 @@
     "search": "陽宅三要"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "bazhai",
@@ -912,9 +912,9 @@
     "search": "八宅明鏡"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "rudiyan",
@@ -926,9 +926,9 @@
     "search": "入地眼"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "xiangli_hengzhen",
@@ -940,9 +940,9 @@
     "search": "相理衡真"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "heluo_lishu",
@@ -954,9 +954,9 @@
     "search": "河洛理數"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "shuijing_ji",
@@ -968,9 +968,9 @@
     "search": "水鏡集"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   }
  ],
  "last_requested": "2026-12-07 16:30"
