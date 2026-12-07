@@ -27,7 +27,8 @@ def test_bazi_known_dates():
     # 立春前出生仍算上一年
     assert bazi.paipan(2024, 2, 3, 12).pillars[0] == ("癸", "卯")
     assert bazi.paipan(2024, 2, 5, 12).pillars[0] == ("甲", "辰")
-    assert "偏强" in bazi.report(b)
+    rep = bazi.report(b)
+    assert "偏强" in rep and "| 神煞 |" in rep
 
 
 def test_ziwei_hand_checked_chart():

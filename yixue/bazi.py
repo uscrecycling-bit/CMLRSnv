@@ -106,6 +106,16 @@ def strength(b: Bazi) -> dict:
             "喜用(参考)": xi, "忌(参考)": ji}
 
 
+def _shensha_cells(b: Bazi) -> list:
+    """每柱的神煞，放进命盘表格（出处见 shensha.report）。"""
+    from . import shensha
+    hits = shensha.find([g + z for g, z in b.pillars])
+    cols = {p: [] for p in shensha.P}
+    for h in hits:
+        cols[h["pillar"]].append(h["name"])
+    return ["、".join(cols[p]) or "—" for p in shensha.P]
+
+
 def report(b: Bazi) -> str:
     st = strength(b)
     lines = [f"## 八字命盘（{b.gender}）", f"- 公历：{b.solar}", f"- 农历：{b.lunar}", "",
@@ -114,7 +124,8 @@ def report(b: Bazi) -> str:
              "| 天干 | " + " | ".join(g for g, _ in b.pillars) + " |",
              "| 地支 | " + " | ".join(z for _, z in b.pillars) + " |",
              "| 藏干 | " + " | ".join("、".join(f"{h}{s}" for h, s in c) for c in b.canggan) + " |",
-             "| 纳音 | " + " | ".join(b.nayin) + " |", "",
+             "| 纳音 | " + " | ".join(b.nayin) + " |",
+             "| 神煞 | " + " | ".join(_shensha_cells(b)) + " |", "",
              "五行力量（天干 1，藏干按本中余气，月令加倍）：" +
              "  ".join(f"{k}{v}" for k, v in b.wuxing_score.items()), "",
              f"大运：{b.qiyun}",
