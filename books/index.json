@@ -378,5 +378,15 @@
   "chars": 243654,
   "sha1": "e146d8adcf4b3167b519e3a059df48cec964fd13",
   "added": "2026-12-07"
+ },
+ "穷通宝鉴（维基文库本）": {
+  "file": "books/穷通宝鉴-维基文库本.md",
+  "category": "八字",
+  "author": "清·余春台编",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 29998,
+  "sha1": "239bf54f873fc902b83f96ec78f6bcb20fbde724",
+  "added": "2026-12-07"
  }
 }

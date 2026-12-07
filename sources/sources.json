@@ -57,9 +57,10 @@
     "search": "穷通宝鉴"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "check": "现有简体本只有约 2.8 万字，可能不全",
-   "attempts": 0
+   "attempts": 0,
+   "added": "2026-12-07"
   },
   {
    "id": "yuanhai_ws",
@@ -317,9 +318,9 @@
     "search": "卜筮全書"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "ditiansui_chanwei",
