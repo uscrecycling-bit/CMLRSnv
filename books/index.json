@@ -208,5 +208,55 @@
   "chars": 185752,
   "sha1": "4c21d1d3b6689713f0773dbb6b4bb3b294381499",
   "added": "2026-12-07"
+ },
+ "三命通会（维基文库本）": {
+  "file": "books/三命通会.md",
+  "category": "八字",
+  "author": "明·万民英",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0042",
+  "chars": 459692,
+  "sha1": "bc70efefb150fda1aee3757a354d8ea489b71a61",
+  "added": "2026-12-07"
+ },
+ "渊海子平（维基文库本）": {
+  "file": "books/渊海子平.md",
+  "category": "八字",
+  "author": "宋·徐升编",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 57171,
+  "sha1": "e7477a404c385366d424a39f736d931e179df98a",
+  "added": "2026-12-07"
+ },
+ "珞琭子三命消息赋注": {
+  "file": "books/珞琭子三命消息赋注.md",
+  "category": "八字",
+  "author": "宋·徐子平注",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0037",
+  "chars": 23035,
+  "sha1": "8484f00f16245ae930217f51acb28a67828b026f",
+  "added": "2026-12-07"
+ },
+ "星命溯源": {
+  "file": "books/星命溯源.md",
+  "category": "八字",
+  "author": "不详",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0035",
+  "chars": 32291,
+  "sha1": "568bdacdb6a84c385c2f64e174f53198f6aa409e",
+  "added": "2026-12-07"
+ },
+ "星命总括": {
+  "file": "books/星命总括.md",
+  "category": "八字",
+  "author": "旧题辽·耶律纯",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0039",
+  "chars": 30285,
+  "sha1": "553c328f9a9d8823326f5051b56f74031368e140",
+  "added": "2026-12-07"
  }
 }

@@ -16,7 +16,9 @@
     "search": "星平會海"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "sanming_full",
@@ -26,8 +28,9 @@
    "type": "kanripo",
    "repo": "KR3g0042",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
-   "check": "与 baizi-happy 简体本对校"
+   "status": "已入库",
+   "check": "与 baizi-happy 简体本对校",
+   "added": "2026-12-07"
   },
   {
    "id": "zipingzhenquan_ws",
@@ -40,7 +43,9 @@
    },
    "license": "公有领域",
    "status": "待抓取",
-   "check": "与 baizi-happy 简体本对校，补缺"
+   "check": "与 baizi-happy 简体本对校，补缺",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "qiongtong_ws",
@@ -53,7 +58,9 @@
    },
    "license": "公有领域",
    "status": "待抓取",
-   "check": "现有简体本只有约 2.8 万字，可能不全"
+   "check": "现有简体本只有约 2.8 万字，可能不全",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "yuanhai_ws",
@@ -65,7 +72,8 @@
     "prefix": "淵海子平/"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "luolu_sanming",
@@ -75,7 +83,8 @@
    "type": "kanripo",
    "repo": "KR3g0037",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "xingming_suyuan",
@@ -85,7 +94,8 @@
    "type": "kanripo",
    "repo": "KR3g0035",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "xingming_zongkuo",
@@ -95,7 +105,8 @@
    "type": "kanripo",
    "repo": "KR3g0039",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "xingxue_dacheng",
