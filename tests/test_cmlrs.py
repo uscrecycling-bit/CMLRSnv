@@ -263,3 +263,15 @@ def test_knowledge_base_topics():
     assert kb.rishi("甲", "丙寅") and "六甲日丙寅时" in kb.rishi("甲", "丙寅")[0]["chapter"]
     assert kb.geju("食神格") and kb.ziwei("贪狼") and kb.xiang("印堂")
     assert kb.search("从", category="八字")
+
+
+def test_wealth_exam():
+    from yixue.model import learn_wealth as W
+    labels = W.extract_labels()
+    ids = {o["id"] for o in labels}
+    assert len(labels) >= 80 and not ids & set(W.EXCLUDE)
+    assert len({o["bazi"] for o in labels}) == len(labels)          # 同一八字不重复出题
+    assert {o["label"] for o in labels} == {"富", "贫"}
+    assert W._label("交丙午运发财十余万")[0] == "富" and W._label("富贵双全")[0] is None
+    f = W.features("丁巳 壬子 乙丑 丙子")                              # 虚构命盘
+    assert set(W.METHODS) <= set(f) and f["调候"] == 1                 # 子月有丙丁火

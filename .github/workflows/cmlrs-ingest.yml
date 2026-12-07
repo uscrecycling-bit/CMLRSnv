@@ -46,6 +46,7 @@ jobs:
           python scripts/build_cases.py
           python -m yixue.model.learn
           python -m yixue.model.learn_bazi
+          python -m yixue.model.learn_wealth
       - name: 测试
         id: tests
         continue-on-error: true
