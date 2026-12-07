@@ -241,3 +241,13 @@ def test_cite_pulls_classics():
     assert any(s.startswith("滴天髓") for s in srcs)
     assert any("论食神" in s for s in srcs) and any("论羊刃" in s for s in srcs)
     assert any("六甲日丁卯时" in s for s in srcs)
+
+
+def test_hunyin_romance_vs_marriage():
+    from yixue import hunyin
+    pil = ["壬子", "壬寅", "庚午", "庚辰"]                     # 虚构命盘：子年生，卯为红鸾；时干庚为比肩
+    rows = hunyin.analyze(pil, [(20, 2010, "庚戌")], 1990, "男", ages=(20, 25))
+    y = {r.year: r for r in rows}
+    assert y[2011].romance >= 2 and any("红鸾" in w for w in y[2011].why_r)
+    assert y[2011].marriage < y[2011].romance and any("比劫" in w for w in y[2011].why_m)
+    assert any("比劫透干" in o for o in hunyin.obstacles(pil))

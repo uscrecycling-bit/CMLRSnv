@@ -65,7 +65,7 @@ def main(argv=None):
         print(liunian.report(liunian.analyze(pil, pred.yongshen, bb.dayun, range(this - 1, this + 6), sex)))
         from . import hunyin, cite
         print()
-        print(hunyin.report(hunyin.analyze(pil, bb.dayun, t.year, sex)))
+        print(hunyin.report(hunyin.analyze(pil, bb.dayun, t.year, sex), pillars=pil))
         print()
         print(cite.report(cite.for_bazi(pil, pred.geju, [h["name"] for h in shensha.find(pil)], sex)))
     if cmd in ("ziwei", "all"):

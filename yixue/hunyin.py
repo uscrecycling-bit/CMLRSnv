@@ -21,7 +21,9 @@ class YearSign:
     year: int
     gz: str
     age: int
-    marriage: float = 0.0
+    romance: float = 0.0          # 感情机会：异性缘、有人示好（红鸾、天喜、桃花、合夫妻宫）
+    why_r: list = field(default_factory=list)
+    marriage: float = 0.0         # 成婚：配偶星有力、夫妻宫动，再扣掉比劫夺财等阻力
     child: float = 0.0
     why_m: list = field(default_factory=list)
     why_c: list = field(default_factory=list)
@@ -37,6 +39,7 @@ def _stars(day_gan, gender):
 
 def analyze(pillars, dayun, birth_year, gender="男", ages=(18, 50)):
     dg = pillars[2][0]
+    me_wx = gan_wuxing(dg)
     dz, hz, yz = pillars[2][1], pillars[3][1], pillars[0][1]
     canon = {d["name"]: d["canggan"] for d in load("ganzhi")["dizhi"]}
     spouse, spouse_name, kid, kid_name = _stars(dg, gender)
@@ -77,6 +80,30 @@ def analyze(pillars, dayun, birth_year, gender="男", ages=(18, 50)):
                     or frozenset((yun[1], dz)) in LIUHE):
             Y.marriage += 1
             Y.why_m.append(f"大运{yun}引动配偶星或夫妻宫")
+        # —— 感情机会（不扣阻力）——
+        for cond, pts, why in (
+                (z == hong, 2.0, f"红鸾年（{z}）：异性缘到、有人示好〔{SOURCE_SS}〕"),
+                (z == xi, 1.5, f"天喜年（{z}）"),
+                (z == tao, 1.5, f"桃花年（{z}）〔三命通会·卷二·论咸池〕"),
+                (frozenset((z, dz)) in LIUHE and z != dz, 1.0, f"流年{z}合日支{dz}"),
+                (gan_wuxing(g) == spouse, 1.0, f"流年天干{g}是{spouse_name}")):
+            if cond:
+                Y.romance += pts
+                Y.why_r.append(why)
+        # —— 成婚：三合成财局加分；比劫夺财扣分 ——
+        for t, e in SANHE:
+            if z in t and dz in t and z != dz and e == spouse:
+                Y.marriage += 1.5
+                Y.why_m.append(f"流年{z}与日支{dz}会成{t}{e}局（配偶星成局）")
+            if yun and yun[1] in t and dz in t and yun[1] != dz and e == spouse:
+                Y.marriage += 1.0
+                Y.why_m.append(f"大运{yun}与日支{dz}会成{e}局")
+        if yun and relation(me_wx, gan_wuxing(yun[0])) == "同":
+            Y.marriage -= 2.0
+            Y.why_m.append(f"大运{yun}比劫当头，夺财阻婚〔渊海子平·论妻妾：比肩分夺；三命通会·六辛日辛卯时：妻子难为遇比肩〕")
+        if relation(me_wx, gan_wuxing(g)) == "同":
+            Y.marriage -= 1.0
+            Y.why_m.append(f"流年{g}比劫，分夺配偶星")
         # —— 子女 ——
         if gan_wuxing(g) == kid:
             Y.child += 2
@@ -100,10 +127,36 @@ def analyze(pillars, dayun, birth_year, gender="男", ages=(18, 50)):
     return out
 
 
-def report(rows, top=6) -> str:
+def obstacles(pillars):
+    """命局里的婚姻阻力（静态），出处见各条。"""
+    from .bazi import changsheng
+    dg, dz = pillars[2][0], pillars[2][1]
+    me = gan_wuxing(dg)
+    out = []
+    bj = [p for i, p in enumerate(pillars) if i != 2 and gan_wuxing(p[0]) == me]
+    if bj:
+        out.append(f"比劫透干（{'、'.join(bj)}）分夺配偶星〔渊海子平·论妻妾：比肩分夺〕")
+    if pillars[2] in {"丙子", "丁丑", "戊寅", "辛卯", "壬辰", "癸巳", "丙午", "丁未", "戊申", "辛酉", "壬戌", "癸亥"}:
+        out.append(f"日柱{pillars[2]}为阴差阳错，婚姻、亲缘易有波折（通行说法）")
+    cs = changsheng(dg, dz)
+    if cs in ("绝", "死", "墓"):
+        out.append(f"日主坐夫妻宫为{cs}地，婚事多迟、多劳心")
+    return out
+
+
+def report(rows, top=6, pillars=None) -> str:
     m = sorted(rows, key=lambda r: -r.marriage)[:top]
+    rr = sorted(rows, key=lambda r: -r.romance)[:top]
     c = sorted(rows, key=lambda r: -r.child)[:top]
-    lines = ["## 婚期（婚动指数最高的年份，💭 传统应期法，未经案例检验）", "",
+    lines = []
+    if pillars:
+        ob = obstacles(pillars)
+        if ob:
+            lines += ["## 婚姻阻力（命局本身）", ""] + [f"- {x}" for x in ob] + [""]
+    lines += ["## 感情机会（有人靠近、异性缘到）", "", "| 年份 | 年龄（周岁） | 指数 | 依据 |", "|---|---|---|---|"]
+    for r in sorted(rr, key=lambda r: r.year):
+        lines.append(f"| {r.year} {r.gz} | {r.age} | {r.romance:.1f} | {'；'.join(r.why_r)} |")
+    lines += ["", "## 成婚（扣除阻力后的成婚指数，💭 传统应期法，未经案例检验）", "",
              "| 年份 | 年龄（周岁） | 指数 | 依据 |", "|---|---|---|---|"]
     for r in sorted(m, key=lambda r: r.year):
         lines.append(f"| {r.year} {r.gz} | {r.age} | {r.marriage:.1f} | {'；'.join(r.why_m)} |")
