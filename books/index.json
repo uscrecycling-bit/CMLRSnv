@@ -1,0 +1,182 @@
+{
+ "三命指迷赋": {
+  "file": "books/三命指迷赋.md",
+  "category": "八字",
+  "author": "宋",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0038",
+  "chars": 17136,
+  "sha1": "534d10cc521fcfdb603366c15a09f7b491388fad",
+  "added": "2026-12-07"
+ },
+ "三命通会": {
+  "file": "books/三命通会.md",
+  "category": "八字",
+  "author": "",
+  "license": "公有领域",
+  "source": "github.com/wwmmtt/baizi-happy（MIT）",
+  "chars": 208161,
+  "sha1": "adb644bc8660fb204171b62a16a6400d54c9dd9b",
+  "added": "2026-12-07"
+ },
+ "京氏易传": {
+  "file": "books/京氏易传.md",
+  "category": "易经",
+  "author": "西汉·京房",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0030",
+  "chars": 23484,
+  "sha1": "d43bf7d4a8998ea6a205862db9698593882d52e7",
+  "added": "2026-12-07"
+ },
+ "人伦大统赋": {
+  "file": "books/人伦大统赋.md",
+  "category": "相法",
+  "author": "金·张行简",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0046",
+  "chars": 37961,
+  "sha1": "7c8ffeafee986e2af7835961b6c55022b642002f",
+  "added": "2026-12-07"
+ },
+ "周易": {
+  "file": "books/周易.md",
+  "category": "易经",
+  "author": "先秦",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository KR1a0001",
+  "chars": 31595,
+  "sha1": "dcb35da89cac8a4b070437b1c0a0b7beb0bf18b3",
+  "added": "2026-12-07"
+ },
+ "命理正宗": {
+  "file": "books/命理正宗.md",
+  "category": "八字",
+  "author": "",
+  "license": "公有领域",
+  "source": "github.com/wwmmtt/baizi-happy（MIT）",
+  "chars": 9278,
+  "sha1": "ebbe6cbc7e6354f2a3846adf4114837857027be7",
+  "added": "2026-12-07"
+ },
+ "增删卜易": {
+  "file": "books/增删卜易.md",
+  "category": "六爻",
+  "author": "清·野鹤老人",
+  "license": "公有领域",
+  "source": "github.com/maiernte/gitbook_zengshan",
+  "chars": 110685,
+  "sha1": "644335c04b9add6f45abf906235ab73dd0ec1637",
+  "added": "2026-12-07"
+ },
+ "太清神鉴": {
+  "file": "books/太清神鉴.md",
+  "category": "相法",
+  "author": "旧题后周·王朴",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0045",
+  "chars": 38455,
+  "sha1": "997f2c652d1a77c0ba6db16e2976fdb92da57c27",
+  "added": "2026-12-07"
+ },
+ "子平真诠": {
+  "file": "books/子平真诠.md",
+  "category": "八字",
+  "author": "",
+  "license": "公有领域",
+  "source": "github.com/wwmmtt/baizi-happy（MIT）",
+  "chars": 25916,
+  "sha1": "c878024df25bf6128468f280c43faa85533d0fe3",
+  "added": "2026-12-07"
+ },
+ "月波洞中记": {
+  "file": "books/月波洞中记.md",
+  "category": "相法",
+  "author": "旧题老君",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0043",
+  "chars": 11125,
+  "sha1": "f694740511a5d5f0a7b0d489fb856664361eb8ec",
+  "added": "2026-12-07"
+ },
+ "李虚中命书": {
+  "file": "books/李虚中命书.md",
+  "category": "八字",
+  "author": "唐·李虚中注",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0033",
+  "chars": 24448,
+  "sha1": "d879702afcb4080293b95ef402923ddd6bd21705",
+  "added": "2026-12-07"
+ },
+ "渊海子平": {
+  "file": "books/渊海子平.md",
+  "category": "八字",
+  "author": "",
+  "license": "公有领域",
+  "source": "github.com/wwmmtt/baizi-happy（MIT）",
+  "chars": 51506,
+  "sha1": "8e9f74abbf87c83c598d0387a4393675f786a486",
+  "added": "2026-12-07"
+ },
+ "滴天髓": {
+  "file": "books/滴天髓.md",
+  "category": "八字",
+  "author": "",
+  "license": "公有领域",
+  "source": "github.com/wwmmtt/baizi-happy（MIT）",
+  "chars": 129147,
+  "sha1": "76f3d7c0ff4493eaae9a164e0c37074ac5e8aecc",
+  "added": "2026-12-07"
+ },
+ "玉照定真经": {
+  "file": "books/玉照定真经.md",
+  "category": "八字",
+  "author": "旧题晋·郭璞",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0034",
+  "chars": 17107,
+  "sha1": "403653c981735b584e5acf86feb7e3d2bfb7a72a",
+  "added": "2026-12-07"
+ },
+ "玉管照神局": {
+  "file": "books/玉管照神局.md",
+  "category": "相法",
+  "author": "旧题南唐·宋齐丘",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0044",
+  "chars": 22744,
+  "sha1": "d16ccaa7ba83900ba71e91e9bf5629952b6a3f17",
+  "added": "2026-12-07"
+ },
+ "珞琭子赋注": {
+  "file": "books/珞琭子赋注.md",
+  "category": "八字",
+  "author": "宋注",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR3g0036",
+  "chars": 29711,
+  "sha1": "8a7ad1ee7de6e1ee626528f7e6ff7203198fcef0",
+  "added": "2026-12-07"
+ },
+ "穷通宝鉴": {
+  "file": "books/穷通宝鉴.md",
+  "category": "八字",
+  "author": "",
+  "license": "公有领域",
+  "source": "github.com/wwmmtt/baizi-happy（MIT）",
+  "chars": 28828,
+  "sha1": "841042452c5c075c7ab225816d483d8d933815e9",
+  "added": "2026-12-07"
+ },
+ "紫微斗数": {
+  "file": "books/紫微斗数.md",
+  "category": "紫微",
+  "author": "托名陈抟",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki KR5h0055",
+  "chars": 27430,
+  "sha1": "b096afb84f612ff7f4b3942097252a19c349b8cb",
+  "added": "2026-12-07"
+ }
+}

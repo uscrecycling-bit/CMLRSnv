@@ -1,0 +1,266 @@
+{
+ "note": "CMLRS 自动入库来源登记表。GitHub Actions（CMLRS 自动入库）每周读这张表，把 status=待抓取 的来源下载、清洗、入库。只登记公有领域古籍或许可允许转载的文本。",
+ "allowed_licenses": [
+  "公有领域",
+  "CC BY-SA 4.0",
+  "MIT"
+ ],
+ "sources": [
+  {
+   "id": "ditiansui_chanwei",
+   "title": "滴天髓阐微",
+   "category": "八字",
+   "author": "清·任铁樵",
+   "type": "wikisource",
+   "pages": {
+    "search": "滴天髓闡微"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "check": "用来核对八字命例与评语的对应"
+  },
+  {
+   "id": "shenfeng",
+   "title": "神峰通考",
+   "category": "八字",
+   "author": "明·张楠",
+   "type": "wikisource",
+   "pages": {
+    "search": "神峰通考"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "wuxing_jingji",
+   "title": "五行精纪",
+   "category": "八字",
+   "author": "宋·廖中",
+   "type": "wikisource",
+   "pages": {
+    "search": "五行精紀"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "mingli_tanyuan",
+   "title": "命理探原",
+   "category": "八字",
+   "author": "袁树珊（1916）",
+   "type": "wikisource",
+   "pages": {
+    "search": "命理探原"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "check": "袁树珊 1952 年去世，原书 1916 年出版；入库前确认维基文库标注公有领域"
+  },
+  {
+   "id": "mingli_yueyan",
+   "title": "命理约言",
+   "category": "八字",
+   "author": "清·陈素庵",
+   "type": "wikisource",
+   "pages": {
+    "search": "命理約言"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "xingping_huihai",
+   "title": "星平会海",
+   "category": "八字",
+   "author": "明·霞阳水中龙",
+   "type": "wikisource",
+   "pages": {
+    "search": "星平會海"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "sanming_full",
+   "title": "三命通会（维基文库本）",
+   "category": "八字",
+   "author": "明·万民英",
+   "type": "kanripo",
+   "repo": "KR3g0042",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "与 baizi-happy 简体本对校"
+  },
+  {
+   "id": "zhouyi_zhuan",
+   "title": "周易（经传）",
+   "category": "易经",
+   "author": "先秦",
+   "type": "wikisource",
+   "pages": {
+    "search": "周易"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "check": "要包含彖、象、系辞、说卦等十翼"
+  },
+  {
+   "id": "jingshi",
+   "title": "京氏易传",
+   "category": "易经",
+   "type": "kanripo",
+   "repo": "KR3g0030",
+   "license": "CC BY-SA 4.0",
+   "status": "已入库"
+  },
+  {
+   "id": "zhouyi_jing",
+   "title": "周易",
+   "category": "易经",
+   "type": "kanripo",
+   "repo": "KR1a0001",
+   "license": "CC BY-SA 4.0",
+   "status": "已入库"
+  },
+  {
+   "id": "zhouyi_benyi",
+   "title": "周易本义",
+   "category": "易经",
+   "author": "宋·朱熹",
+   "type": "wikisource",
+   "pages": {
+    "search": "周易本義"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "zhouyi_zhengyi",
+   "title": "周易正义",
+   "category": "易经",
+   "author": "唐·孔颖达",
+   "type": "kanripo",
+   "repo": "KR1a0007",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "meihua",
+   "title": "梅花易数",
+   "category": "梅花",
+   "author": "旧题宋·邵雍",
+   "type": "wikisource",
+   "pages": {
+    "prefix": "梅花易數/"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "ziwei_quanshu",
+   "title": "紫微斗数全书",
+   "category": "紫微",
+   "author": "托名宋·陈抟",
+   "type": "wikisource",
+   "pages": {
+    "prefix": "紫微斗數全書/"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "shenxiang_quanbian",
+   "title": "神相全编",
+   "category": "相法",
+   "author": "明·袁忠彻订正（含论手）",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "欽定古今圖書集成/博物彙編/藝術典/第631卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第632卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第633卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第634卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第635卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第636卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第637卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第638卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第639卷",
+     "欽定古今圖書集成/博物彙編/藝術典/第640卷"
+    ]
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "check": "卷631-640 是否都属《神相全编》，入库后人工核对目录"
+  },
+  {
+   "id": "liuzhuang",
+   "title": "柳庄相法",
+   "category": "相法",
+   "author": "明·袁珙",
+   "type": "wikisource",
+   "pages": {
+    "search": "柳莊相法"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "mayi",
+   "title": "麻衣神相",
+   "category": "相法",
+   "author": "旧题宋·麻衣道者",
+   "type": "wikisource",
+   "pages": {
+    "search": "麻衣相法"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "bingjian",
+   "title": "冰鉴",
+   "category": "相法",
+   "author": "旧题清·曾国藩",
+   "type": "wikisource",
+   "pages": {
+    "search": "冰鑑"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "huozhulin",
+   "title": "火珠林",
+   "category": "六爻",
+   "author": "旧题麻衣道者",
+   "type": "wikisource",
+   "pages": {
+    "search": "火珠林"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "bushi_zhengzong",
+   "title": "卜筮正宗",
+   "category": "六爻",
+   "author": "清·王洪绪",
+   "type": "wikisource",
+   "pages": {
+    "search": "卜筮正宗"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "huangji",
+   "title": "皇极经世书",
+   "category": "梅花",
+   "author": "宋·邵雍",
+   "type": "kanripo",
+   "repo": "KR3g0005",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  }
+ ]
+}

@@ -36,7 +36,10 @@
 | `books/` | 古籍原文库（公有领域），`books/README.md` 是书目 |
 | `notes/` | 学习笔记（白话） |
 | `cases/` | 案例库：八字命例 404、六爻卦例 291、梅花占例 3 |
-| `scripts/` | 古籍导入、案例抽取脚本 |
+| `scripts/` | 古籍导入、案例抽取脚本；`ingest.py` 自动入库 |
+| `sources/` | 来源登记表 `sources.json`（自动入库读它） |
+| `inbox/` | 投稿箱：用户上传的资料，自动入库 |
+| `.github/workflows/` | CMLRS 自己的自动化：`cmlrs-ingest.yml`（每周入库）、`cmlrs-tests.yml`（测试） |
 | `tests/` | 测试，`python -m pytest -q` |
 | `docs/` | 治理规范、交接日志、研究与审查记录 |
 

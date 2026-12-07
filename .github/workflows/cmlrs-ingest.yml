@@ -1,0 +1,50 @@
+# CMLRS 自动入库（与 SQRC 的工作流无关，见 docs/CMLRS-项目独立性管理规范-V1.0.md）
+name: CMLRS 自动入库
+
+on:
+  schedule:
+    - cron: "17 7 * * 1"          # 每周一 UTC 7:17（美东凌晨 2:17）
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "这次最多抓几本"
+        default: "5"
+  push:
+    branches: [main]
+    paths:
+      - "inbox/**"
+      - "sources/sources.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cmlrs-ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt opencc-python-reimplemented
+      - name: 入库
+        run: python scripts/ingest.py --limit "${{ github.event.inputs.limit || '5' }}"
+      - name: 重建案例与成绩单
+        run: |
+          python scripts/build_cases.py
+          python -m yixue.model.learn
+      - name: 测试
+        run: python -m pytest -q
+      - name: 提交
+        run: |
+          git config user.name "CMLRS 自动入库"
+          git config user.email "cmlrs-bot@users.noreply.github.com"
+          git add -A books sources inbox docs cases yixue/model
+          if git diff --cached --quiet; then echo "没有变化"; exit 0; fi
+          git commit -m "自动入库 $(date -u +%F)"
+          git push

@@ -31,6 +31,11 @@ python -m pytest -q                         # 测试
 | `yixue/` | 程序：`bazi.py` 八字、`ziwei.py` 紫微、`meihua.py` 梅花、`search.py` 古籍检索 |
 | `docs/` | 治理规范、交接日志 |
 
+## 自动入库
+- **来源登记表** `sources/sources.json`：要收的古书和网址。GitHub Actions「CMLRS 自动入库」每周一自动下载、清洗、检查后入库（每次最多 5 本），也可以在 Actions 页面手动点 Run workflow。
+- **投稿箱** `inbox/`：手机上传 txt / md，几分钟后自动入库，说明见 [`inbox/README.md`](inbox/README.md)。
+- 入库后自动重建案例库、重跑模型成绩单和测试，都通过才提交；记录在 `docs/入库记录.md`，书目在 `books/index.json`。
+
 ## 系统架构
 数据库（古籍 + 资料 + 案例）供模型学习 → 排盘 → 预测模型（规则库，每条有出处）→ 学习层用案例检验、改进。详见 [`docs/CMLRS-系统架构-V1.0.md`](docs/CMLRS-系统架构-V1.0.md)，成绩见 [`docs/模型成绩单-六爻.md`](docs/模型成绩单-六爻.md)。
 

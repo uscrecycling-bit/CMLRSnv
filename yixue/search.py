@@ -13,7 +13,9 @@ def variants(word: str) -> set:
 def search(word: str, book: str = "", limit: int = 20):
     keys = variants(word)
     hits = []
-    for f in sorted(BOOKS.glob("*.md")):
+    simp = {f.stem: f for f in (BOOKS / "简体检索").glob("*.md")} if (BOOKS / "简体检索").exists() else {}
+    files = [simp.get(f.stem, f) for f in sorted(BOOKS.glob("*.md"))]
+    for f in files:
         if f.name == "README.md" or (book and book not in f.stem):
             continue
         head = ""
