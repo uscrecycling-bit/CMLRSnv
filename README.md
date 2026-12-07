@@ -32,6 +32,7 @@ python -m pytest -q                         # 测试
 | `docs/` | 治理规范、交接日志 |
 
 ## 自动入库
+- **自动发现**：`scripts/discover.py` 每周扫维基文库术数分类和汉籍リポジトリ书目，把库里没有的书登记进来源表（每次最多 20 本）。
 - **来源登记表** `sources/sources.json`：要收的古书和网址。GitHub Actions「CMLRS 自动入库」每周一自动下载、清洗、检查后入库（每次最多 5 本），也可以在 Actions 页面手动点 Run workflow。
 - **投稿箱** `inbox/`：手机上传 txt / md，几分钟后自动入库，说明见 [`inbox/README.md`](inbox/README.md)。
 - 入库后自动重建案例库、重跑模型成绩单和测试，都通过才提交；记录在 `docs/入库记录.md`，书目在 `books/index.json`。

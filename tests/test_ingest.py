@@ -42,3 +42,12 @@ def test_registry_valid():
 def test_safe_name_keeps_edition():
     assert ingest.safe_name("三命通会（四库本）") == "三命通会-四库本"
     assert ingest.safe_name("三命通会") == "三命通会"
+
+
+def test_discover_filters_and_guesses():
+    spec2 = importlib.util.spec_from_file_location("discover", Path(__file__).resolve().parent.parent / "scripts/discover.py")
+    d = importlib.util.module_from_spec(spec2)
+    spec2.loader.exec_module(d)
+    assert d.relevant("柳莊相法") and d.relevant("六壬大全") and not d.relevant("紅樓夢")
+    assert d.guess_category("柳莊相法") == "相法" and d.guess_category("遁甲演義") == "奇门遁甲"
+    assert d.guess_category("命理約言") == "八字"

@@ -32,6 +32,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt opencc-python-reimplemented
+      - name: 自动发现新书（登记进来源表）
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: python scripts/discover.py
       - name: 入库
         run: python scripts/ingest.py --limit "${{ github.event.inputs.limit || '30' }}"
       - name: 重建案例、知识库与成绩单
