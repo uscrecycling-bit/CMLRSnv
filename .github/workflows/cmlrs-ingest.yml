@@ -34,8 +34,9 @@ jobs:
       - run: pip install -r requirements.txt opencc-python-reimplemented
       - name: 入库
         run: python scripts/ingest.py --limit "${{ github.event.inputs.limit || '30' }}"
-      - name: 重建案例与成绩单
+      - name: 重建案例、知识库与成绩单
         run: |
+          python scripts/build_kb.py
           python scripts/build_cases.py
           python -m yixue.model.learn
           python -m yixue.model.learn_bazi
@@ -51,7 +52,7 @@ jobs:
           mkdir -p docs && cp /tmp/pytest.txt docs/入库失败-测试输出.txt
           b="cmlrs-ingest/failed-$(date -u +%Y%m%d-%H%M)"
           git checkout -b "$b"
-          git add -A books sources inbox docs cases yixue/model
+          git add -A books sources inbox docs cases knowledge yixue/model
           git commit -m "自动入库测试未过，待检查" || true
           git push origin "$b"
           exit 1
@@ -60,7 +61,7 @@ jobs:
         run: |
           git config user.name "CMLRS 自动入库"
           git config user.email "cmlrs-bot@users.noreply.github.com"
-          git add -A books sources inbox docs cases yixue/model
+          git add -A books sources inbox docs cases knowledge yixue/model
           if git diff --cached --quiet; then echo "没有变化"; exit 0; fi
           git commit -m "自动入库 $(date -u +%F)"
           git push

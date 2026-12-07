@@ -6,6 +6,7 @@
   python -m yixue meihua 3 8            # 数字起卦
   python -m yixue all 1990-05-15 10:30 男   # 八字 + 紫微 一起出报告
   python -m yixue search 七杀 [书名]       # 古籍原文检索
+  python -m yixue kb 调候 辛 子            # 知识库：调候 / 日时 / 格局 / 紫微 / 相法
   python -m yixue liuyao 明夷之小过 申 丙子 占出门   # 六爻排盘 + 模型预测（卦、月建、日辰、所问）
 """
 import sys
@@ -31,6 +32,12 @@ def main(argv=None):
         print()
         print(liuyao_model.predict(a[1], a[2], a[3], a[4] if len(a) > 4 else "").explain())
         print("\n> 传统术数，仅供学习，不作人生、医疗、投资决策依据。")
+        return
+    if cmd == "kb":
+        from . import kb
+        f = {"调候": kb.tiaohou, "日时": kb.rishi, "格局": kb.geju, "紫微": kb.ziwei, "相法": kb.xiang}[a[1]]
+        for r in f(*a[2:]):
+            print(f"【{r['book']}·{r['chapter']}】\n{r['text'][:600]}\n")
         return
     if cmd == "search":
         for book, head, line in search.search(a[1], a[2] if len(a) > 2 else ""):

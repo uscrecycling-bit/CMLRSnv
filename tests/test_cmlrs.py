@@ -252,3 +252,14 @@ def test_hunyin_romance_vs_marriage():
     assert y[2011].resist >= 3 and any("比劫" in w for w in y[2011].why_x)     # 阻力另列
     assert hunyin.level(4.5) == "强" and hunyin.level(0) == "无"
     assert any("比劫透干" in o for o in hunyin.obstacles(pil))
+
+
+def test_knowledge_base_topics():
+    from yixue import kb
+    t = kb.topics()
+    assert sum(len(v) for v in t["调候"].values()) == 120          # 十干 × 十二月全覆盖
+    assert sum(len(v) for v in t["日时断"].values()) == 120
+    assert any("十一月辛金" in r["chapter"] for r in kb.tiaohou("辛", "子"))
+    assert kb.rishi("甲", "丙寅") and "六甲日丙寅时" in kb.rishi("甲", "丙寅")[0]["chapter"]
+    assert kb.geju("食神格") and kb.ziwei("贪狼") and kb.xiang("印堂")
+    assert kb.search("从", category="八字")
