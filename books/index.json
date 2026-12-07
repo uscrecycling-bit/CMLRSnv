@@ -388,5 +388,285 @@
   "chars": 29998,
   "sha1": "239bf54f873fc902b83f96ec78f6bcb20fbde724",
   "added": "2026-12-07"
+ },
+ "宅经": {
+  "file": "books/宅经.md",
+  "category": "风水",
+  "author": "旧题黄帝",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0019",
+  "chars": 5781,
+  "sha1": "ccf15b6670280dedbd66805d3b7c96186a602a06",
+  "added": "2026-12-07"
+ },
+ "葬书": {
+  "file": "books/葬书.md",
+  "category": "风水",
+  "author": "晋·郭璞",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0020",
+  "chars": 13219,
+  "sha1": "aa8eb2508ef95d8c1f56cba3efe117bbb4312df6",
+  "added": "2026-12-07"
+ },
+ "撼龙经": {
+  "file": "books/撼龙经.md",
+  "category": "风水",
+  "author": "唐·杨筠松",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0021",
+  "chars": 25917,
+  "sha1": "0f738b2600a73e72dc640313c082c458de888402",
+  "added": "2026-12-07"
+ },
+ "青囊序": {
+  "file": "books/青囊序.md",
+  "category": "风水",
+  "author": "唐·曾文辿",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0022",
+  "chars": 2060,
+  "sha1": "35dc86e700440b9e92340cc9bc8b6dd268d81f1c",
+  "added": "2026-12-07"
+ },
+ "青囊奥语": {
+  "file": "books/青囊奥语.md",
+  "category": "风水",
+  "author": "唐·杨筠松",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0023",
+  "chars": 486,
+  "sha1": "f9918e136741a5fab0b1805e6433074ad1c28bbe",
+  "added": "2026-12-07"
+ },
+ "天玉经": {
+  "file": "books/天玉经.md",
+  "category": "风水",
+  "author": "唐·杨筠松",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0024",
+  "chars": 11398,
+  "sha1": "e843b5a707fee788f5abefa9c43fa6b2aea259d2",
+  "added": "2026-12-07"
+ },
+ "灵城精义": {
+  "file": "books/灵城精义.md",
+  "category": "风水",
+  "author": "南唐·何溥",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0025",
+  "chars": 23655,
+  "sha1": "19926f55de8873322aae4dc70b9c51b385b8c9d6",
+  "added": "2026-12-07"
+ },
+ "催官篇": {
+  "file": "books/催官篇.md",
+  "category": "风水",
+  "author": "宋·赖文俊",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0026",
+  "chars": 17783,
+  "sha1": "58e032ef0218aa6280c06c03e2e9d10df142ab31",
+  "added": "2026-12-07"
+ },
+ "发微论": {
+  "file": "books/发微论.md",
+  "category": "风水",
+  "author": "宋·蔡元定",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0027",
+  "chars": 3800,
+  "sha1": "17133058ae1a69b78c0351256090e85d7fd6b4b2",
+  "added": "2026-12-07"
+ },
+ "遁甲演义": {
+  "file": "books/遁甲演义.md",
+  "category": "奇门遁甲",
+  "author": "明·程道生",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0048",
+  "chars": 35239,
+  "sha1": "c9afb368a2f795c35b6158a3bc3b561f52bb6116",
+  "added": "2026-12-07"
+ },
+ "六壬大全": {
+  "file": "books/六壬大全.md",
+  "category": "大六壬",
+  "author": "明·郭载騋",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0031",
+  "chars": 207021,
+  "sha1": "70e70fdddefc967c7e62d19171daf49c56923558",
+  "added": "2026-12-07"
+ },
+ "太乙金镜式经": {
+  "file": "books/太乙金镜式经.md",
+  "category": "太乙",
+  "author": "唐·王希明",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0047",
+  "chars": 30663,
+  "sha1": "2f02ee85873fb269c566ed4dfef38df241d97966",
+  "added": "2026-12-07"
+ },
+ "卜法详考": {
+  "file": "books/卜法详考.md",
+  "category": "占卜",
+  "author": "清·胡煦",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0032",
+  "chars": 63405,
+  "sha1": "a94c5642d8f78c3bcff7539a732ab174b90491e5",
+  "added": "2026-12-07"
+ },
+ "灵棋经": {
+  "file": "books/灵棋经.md",
+  "category": "占卜",
+  "author": "旧题汉·东方朔",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0028",
+  "chars": 36281,
+  "sha1": "f36e6cf6ac1ae02da0961391b07a4c0d41c7fd0c",
+  "added": "2026-12-07"
+ },
+ "焦氏易林": {
+  "file": "books/焦氏易林.md",
+  "category": "易经",
+  "author": "汉·焦延寿",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0029",
+  "chars": 84197,
+  "sha1": "54b053ce90b3931a174ab4c72297c58719e7e353",
+  "added": "2026-12-07"
+ },
+ "御定星历考原": {
+  "file": "books/御定星历考原.md",
+  "category": "择日神煞",
+  "author": "清·李光地等",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0050",
+  "chars": 54684,
+  "sha1": "dbb3f12a759bec5cd8eeada5eff6344e3416cdcf",
+  "added": "2026-12-07"
+ },
+ "演禽通纂": {
+  "file": "books/演禽通纂.md",
+  "category": "星命",
+  "author": "不详",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0040",
+  "chars": 24466,
+  "sha1": "284d92d72106974e6a9fc8652c2b5f7668a3bcbf",
+  "added": "2026-12-07"
+ },
+ "禽星易见": {
+  "file": "books/禽星易见.md",
+  "category": "星命",
+  "author": "明·池本理",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0049",
+  "chars": 16428,
+  "sha1": "2d4a64f7e13f397164985d56b3836246a54ebecb",
+  "added": "2026-12-07"
+ },
+ "太玄经": {
+  "file": "books/太玄经.md",
+  "category": "易学",
+  "author": "汉·扬雄",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0001",
+  "chars": 86552,
+  "sha1": "72135eb963cd6046f87975997fc0091eadc74ecf",
+  "added": "2026-12-07"
+ },
+ "元包经传": {
+  "file": "books/元包经传.md",
+  "category": "易学",
+  "author": "北周·卫元嵩",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0003",
+  "chars": 23585,
+  "sha1": "399dba0a0440f6c1cbb48635b529eab10dd79538",
+  "added": "2026-12-07"
+ },
+ "潜虚": {
+  "file": "books/潜虚.md",
+  "category": "易学",
+  "author": "宋·司马光",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0004",
+  "chars": 6367,
+  "sha1": "0945c96dfd5430bd077b0158c716a83fb0f57f9c",
+  "added": "2026-12-07"
+ },
+ "皇极经世观物外篇衍义": {
+  "file": "books/皇极经世观物外篇衍义.md",
+  "category": "梅花",
+  "author": "宋·张行成",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0007",
+  "chars": 17668,
+  "sha1": "d5c420d598cd84f0c6bfb4d3d3543c8c1e48f736",
+  "added": "2026-12-07"
+ },
+ "天原发微": {
+  "file": "books/天原发微.md",
+  "category": "易学",
+  "author": "宋·鲍云龙",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0013",
+  "chars": 178887,
+  "sha1": "eefd8e7933dc42dd8250d7536f034054d376941c",
+  "added": "2026-12-07"
+ },
+ "大衍索隐": {
+  "file": "books/大衍索隐.md",
+  "category": "易学",
+  "author": "宋·丁易东",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0014",
+  "chars": 19763,
+  "sha1": "eadf18941f07ad896e020d7aac67274f2d3b62ae",
+  "added": "2026-12-07"
+ },
+ "易象图说": {
+  "file": "books/易象图说.md",
+  "category": "易学",
+  "author": "元·张理",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0015",
+  "chars": 30219,
+  "sha1": "ae2dbcbcfed51e004208dac52580fa1e0572bfae",
+  "added": "2026-12-07"
+ },
+ "三易洞玑": {
+  "file": "books/三易洞玑.md",
+  "category": "易学",
+  "author": "明·黄道周",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0016",
+  "chars": 141067,
+  "sha1": "a417d10660113d4b366368f5020c2cee13983917",
+  "added": "2026-12-07"
+ },
+ "灵台秘苑": {
+  "file": "books/灵台秘苑.md",
+  "category": "天文占",
+  "author": "北周·庾季才",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0017",
+  "chars": 79179,
+  "sha1": "3a38f54378845b64f3959fc59429233447a6945a",
+  "added": "2026-12-07"
+ },
+ "唐开元占经": {
+  "file": "books/唐开元占经.md",
+  "category": "天文占",
+  "author": "唐·瞿昙悉达",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0018",
+  "chars": 501035,
+  "sha1": "3d14649ed311957265384d54a74a514cc629e186",
+  "added": "2026-12-07"
  }
 }
