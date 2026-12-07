@@ -45,8 +45,8 @@ for b in ("滴天髓", "三命通会", "子平真诠", "穷通宝鉴", "渊海�
             groups += 1
             end = ms[k + 1].start() if k + 1 < len(ms) else len(t)
             comment = t[m.end():end].strip()
-            if len(comment) > 1500:
-                comment = comment[:1500].rsplit("。", 1)[0] + "。……"
+            if len(comment) > 4000:
+                comment = comment[:4000].rsplit("。", 1)[0] + "。……"
             for n, (p, yun) in enumerate(found, 1):
                 cases.append({"book": b, "section": r["men"], "group": f"G{groups:03d}",
                               "order_in_group": n, "group_size": len(found),

@@ -50,7 +50,10 @@ def main(argv=None):
     t = _dt(a[1], a[2])
     sex = a[3] if len(a) > 3 else "男"
     if cmd in ("bazi", "all"):
+        from .model import bazi_model
         print(bazi.report(bazi.paipan(t.year, t.month, t.day, t.hour, t.minute, sex)))
+        print("\n## 八字模型预测（V0.2，成绩见 docs/模型成绩单-八字.md）")
+        print(bazi_model.predict_birth(t.year, t.month, t.day, t.hour, t.minute, sex).explain())
     if cmd in ("ziwei", "all"):
         print()
         print(ziwei.report(ziwei.paipan(t.year, t.month, t.day, t.hour, t.minute, sex)))

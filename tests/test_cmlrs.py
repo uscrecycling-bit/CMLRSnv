@@ -78,6 +78,7 @@ def test_case_library():
     root = Path(__file__).resolve().parent.parent / "cases"
     bz = [json.loads(x) for x in (root / "bazi_cases.jsonl").read_text(encoding="utf-8").splitlines()]
     assert len(bz) >= 400 and all(len(r["bazi"].split()) == 4 for r in bz)
+    assert sum(r.get("comment_alignment") == "aligned" for r in bz) >= 400
     b = bazi.from_pillars(bz[0]["bazi"])
     assert b.day_master == bz[0]["bazi"].split()[2][0]
     ly = (root / "liuyao_cases.jsonl").read_text(encoding="utf-8").splitlines()
@@ -120,3 +121,19 @@ def test_learning_layer_runs():
     rows = learn.dataset()
     assert len(rows) >= 60
     assert {r["split"] for r in rows} == {"发现", "验证"}
+
+
+def test_bazi_model_traceable_and_cong():
+    from yixue.model import bazi_model as M
+    p = M.predict("壬辰 壬寅 甲寅 庚午", "丙午")          # 同邑王姓造：丙午运发财
+    assert p.dayun[0][2] == "吉" and "BZ-R01" in p.used and p.geju
+    # 从强木局（任注：惟忌西方金运）：辛巳运应为不利
+    q = M.predict("甲寅 乙亥 乙卯 癸未", "辛巳")
+    assert "BZ-R09" in q.used and q.dayun[0][1] < 0
+    assert all(M.R[r]["source"] for r in p.used)
+
+
+def test_bazi_exam_extracts_questions():
+    from yixue.model import learn_bazi
+    rows = learn_bazi.extract_labels()
+    assert len(rows) >= 100 and {r["label"] for r in rows} == {"吉", "凶"}

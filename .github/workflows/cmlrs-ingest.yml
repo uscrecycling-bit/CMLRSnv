@@ -38,6 +38,7 @@ jobs:
         run: |
           python scripts/build_cases.py
           python -m yixue.model.learn
+          python -m yixue.model.learn_bazi
       - name: 测试
         run: python -m pytest -q
       - name: 提交

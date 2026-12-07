@@ -69,6 +69,17 @@ def html_to_text(s: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", t).strip()
 
 
+_GZ = "(?:[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉戌亥])"
+MODERN = re.compile(
+    r"(?m)^(?:若思按|又以任铁樵氏的学力|又以任鐵樵氏的學力).*\n?"          # 现代按语
+    r"|(?:^" + _GZ + r"+[ \t]*\n\s*)*^[^\n]*（新增）[ \t]*\n?")          # 现代新增的命例（连同它的四柱大运）
+
+
+def strip_modern(text: str) -> str:
+    """去掉混进古籍的现代按语（若思按、新增段），只留原文。"""
+    return MODERN.sub("", text)
+
+
 def check(text: str, title: str, index: dict):
     """返回 (是否通过, 原因)。"""
     body = re.sub(r"\s", "", text)
@@ -215,6 +226,7 @@ def main(argv=None):
         if p.suffix.lower() not in (".txt", ".md") or p.name == "README.md":
             continue
         meta, text = parse_inbox_file(p)
+        text = strip_modern(text)
         title = meta.get("书名") or p.stem
         ok, why = check(text, title, index)
         if ok:
@@ -238,7 +250,7 @@ def main(argv=None):
                 report.append(f"- ⛔ 《{s['title']}》许可不符，跳过")
                 continue
             try:
-                text = FETCH[s["type"]](s)
+                text = strip_modern(FETCH[s["type"]](s))
                 ok, why = check(text, s["title"], index)
             except Exception as e:  # 网络或页面问题：记下来，下次再试
                 s["last_error"] = str(e)[:200]

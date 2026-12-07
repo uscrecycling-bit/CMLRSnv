@@ -21,16 +21,16 @@ def save(name, rows):
 # 八字命例：加程序算的五行和强弱
 bz = load("bazi_cases.jsonl")
 for r in bz:
-    r["comment_alignment"] = "unverified"
     b = bazi.from_pillars(r["bazi"])
     st = bazi.strength(b)
     r["program"] = {"日主": b.day_master + st["日主五行"], "得令": st["得令"], "帮扶占比": st["帮扶占比"],
                     "强弱": st["强弱"], "五行": b.wuxing_score, "十神": b.shishen_gan}
 save("bazi_cases.jsonl", bz)
 md = ["# 八字古籍命例（《滴天髓阐微》任铁樵命例）", "",
-      f"共 {len(bz)} 例，从古籍原文里按「四柱 + 大运」抽出来，并验证过月柱（五虎遁）、时柱（五鼠遁）、大运顺逆都对得上。",
+      f"共 {len(bz)} 例，从维基文库本《滴天髓阐微》按「四柱 + 大运 + 紧跟的评语」抽出，"
+      f"其中 {sum(r.get('comment_alignment') == 'aligned' for r in bz)} 例评语一一对应；月柱（五虎遁）、时柱（五鼠遁）、大运顺逆都验证过。",
       "「程序」一栏是本库扶抑打分的结果（📐），可以拿来和任铁樵的原评对照，看程序哪里判断得不对。",
-      "⚠ 电子文本把命盘和评语分开排了：几造命盘连在一起，评语跟在后面。所以「本组之后的原文」和每一造的对应关系没有核实，要对照原书（维基文库《滴天髓阐微》）再确认。", ""]
+      ""]
 last = None
 for r in bz:
     if r["section"] != last:
@@ -42,7 +42,7 @@ for r in bz:
               + (f"　（{r['group']} 第 {r['order_in_group']}/{r['group_size']} 造）" if r["group_size"] > 1 else ""))
     md.append("")
     if r["order_in_group"] == r["group_size"] and r["comment"]:
-        md += [f"> 本组之后的原文（对应关系待核）：{r['comment']}", ""]
+        md += [f"> 任氏评：{r['comment']}" if r.get("comment_alignment") == "aligned" else f"> 本组评语（对应待核）：{r['comment']}", ""]
 (C / "八字古籍命例.md").write_text("\n".join(md), encoding="utf-8")
 
 # 六爻卦例
