@@ -162,3 +162,24 @@ def test_bazi_yongshen_exam():
     from yixue.model import learn_bazi
     q = learn_bazi.extract_yongshen()
     assert len(q) >= 40 and all(x["yongshen"] in "木火土金水" for x in q)
+
+
+def test_shensha_tables():
+    from yixue import shensha
+    hits = {(h["name"], h["pillar"]) for h in shensha.find(["甲子", "丙寅", "甲辰", "丁卯"])}
+    assert ("月德贵人", "月柱") in hits                 # 寅月月德在丙（月干丙）
+    assert ("天德贵人", "时柱") in hits
+    assert ("羊刃", "时柱") in hits                     # 甲刃在卯
+    assert ("禄神", "月柱") in hits                     # 甲禄在寅
+    names = {h["name"] for h in shensha.find(["庚辰", "戊子", "庚辰", "丙子"])}
+    assert "魁罡" in names and "十恶大败" in names
+    assert all(h["source"] for h in shensha.find(["癸亥", "甲子", "辛卯", "辛卯"]))
+
+
+def test_liunian_marks_turning_points():
+    from yixue import liunian
+    assert liunian.year_gz(2026) == "丙午" and liunian.year_gz(1984) == "甲子"
+    ys = liunian.analyze(["甲子", "丙寅", "甲辰", "丁卯"], "火", [(5, 2000, "丁卯"), (15, 2010, "戊辰")], [2010, 2016])
+    assert any("换大运" in t for t in ys[0].turning)
+    y16 = ys[1]                                          # 丙申年：申冲寅（月令）
+    assert any("冲月令" in t for t in y16.turning)

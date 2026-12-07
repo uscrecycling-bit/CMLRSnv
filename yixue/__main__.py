@@ -53,7 +53,16 @@ def main(argv=None):
         from .model import bazi_model
         print(bazi.report(bazi.paipan(t.year, t.month, t.day, t.hour, t.minute, sex)))
         print("\n## 八字模型预测（V0.2，成绩见 docs/模型成绩单-八字.md）")
-        print(bazi_model.predict_birth(t.year, t.month, t.day, t.hour, t.minute, sex).explain())
+        pred = bazi_model.predict_birth(t.year, t.month, t.day, t.hour, t.minute, sex)
+        print(pred.explain())
+        from . import liunian, shensha
+        bb = bazi.paipan(t.year, t.month, t.day, t.hour, t.minute, sex)
+        pil = [g + z for g, z in bb.pillars]
+        print()
+        print(shensha.report(pil))
+        this = datetime.now().year
+        print()
+        print(liunian.report(liunian.analyze(pil, pred.yongshen, bb.dayun, range(this - 1, this + 6), sex)))
     if cmd in ("ziwei", "all"):
         print()
         print(ziwei.report(ziwei.paipan(t.year, t.month, t.day, t.hour, t.minute, sex)))
