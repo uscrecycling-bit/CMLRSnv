@@ -100,13 +100,24 @@ def main():
     have_repos = {s.get("repo") for s in reg["sources"]}
     have_search = {(s.get("pages") or {}).get("search") for s in reg["sources"]} | \
                   {(s.get("pages") or {}).get("prefix", "").rstrip("/") for s in reg["sources"]}
+    # 书目里已有的书（含早期脚本直接导入、没登记在来源表的）：按来源编号和简体书名去重
+    import re as _re
+    idx = json.loads((ROOT / "books/index.json").read_text(encoding="utf-8"))
+    for k, v in idx.items():
+        have_repos.update(_re.findall(r"KR\d[a-z]\d{4}", v.get("source", "")))
+        have_titles.add(k.split("（")[0])
+    try:
+        import opencc
+        to_s = opencc.OpenCC("t2s").convert
+    except Exception:
+        to_s = lambda x: x
     log, new = [], []
     for kind, *rest in wikisource_candidates(log) + kanripo_candidates(log):
         if len(new) >= MAX_NEW:
             break
         if kind == "wikisource":
             t = rest[0]
-            if t in have_titles or t in have_search:
+            if t in have_titles or t in have_search or to_s(t) in have_titles:
                 continue
             new.append({"id": "ws_" + hashlib.sha1(t.encode()).hexdigest()[:8], "title": t, "category": guess_category(t), "author": "",
                         "type": "wikisource", "pages": {"search": t}, "license": "公有领域", "status": "待抓取",
@@ -114,7 +125,7 @@ def main():
             have_search.add(t)
         else:
             rid, t = rest
-            if rid in have_repos:
+            if rid in have_repos or to_s(t) in have_titles:
                 continue
             new.append({"id": rid.lower(), "title": t, "category": guess_category(t), "author": "", "type": "kanripo",
                         "repo": rid, "license": "CC BY-SA 4.0", "status": "待抓取", "found_by": "discover",
