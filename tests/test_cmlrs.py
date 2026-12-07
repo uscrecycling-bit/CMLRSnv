@@ -125,7 +125,7 @@ def test_learning_layer_runs():
 
 def test_bazi_model_traceable_and_cong():
     from yixue.model import bazi_model as M
-    p = M.predict("壬辰 壬寅 甲寅 庚午", "丙午")          # 同邑王姓造：丙午运发财
+    p = M.predict("壬辰 壬寅 甲寅 庚午", "丙午", version="0.2")   # 同邑王姓造：丙午运发财
     assert p.dayun[0][2] == "吉" and "BZ-R01" in p.used and p.geju
     # 从强木局（任注：惟忌西方金运）：辛巳运应为不利
     q = M.predict("甲寅 乙亥 乙卯 癸未", "辛巳")
@@ -147,3 +147,18 @@ def test_zhouyi_lines():
     assert yaoci(1, 1)["text"] == "潜龙勿用。"
     assert yaoci(48, 5)["text"].startswith("井洌寒泉")
     assert "乾乾" in yaoci(1, 3)["text"]
+
+
+def test_bazi_v03_yongshen():
+    from yixue.model import bazi_model as M
+    w = M.predict("甲子 丙子 丙午 庚寅", "丁丑")      # 子月生：调候优先取火
+    assert w.yongshen == "火" and "BZ-R12" in w.used
+    s = M.predict("戊寅 戊午 庚申 庚辰", "")          # 午月生：取水
+    assert s.yongshen == "水"
+    assert M.yun_score_v3("丙午", "火") > 0 > M.yun_score_v3("壬子", "火")
+
+
+def test_bazi_yongshen_exam():
+    from yixue.model import learn_bazi
+    q = learn_bazi.extract_yongshen()
+    assert len(q) >= 40 and all(x["yongshen"] in "木火土金水" for x in q)

@@ -78,12 +78,44 @@ def restore(saved):
     M.R.update(saved)
 
 
-def accuracy(rows):
+C = "甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥木火土金水"
+T = "印财官杀煞食伤比劫枭"
+WXMAP = {**{c: "木" for c in "甲乙寅卯木"}, **{c: "火" for c in "丙丁巳午火"}, **{c: "土" for c in "戊己辰戌丑未土"},
+         **{c: "金" for c in "庚辛申酉金"}, **{c: "水" for c in "壬癸亥子水"}}
+SSMAP = {"印": "生我", "枭": "生我", "比": "同", "劫": "同", "食": "我生", "伤": "我生",
+         "财": "我克", "官": "克我", "杀": "克我", "煞": "克我"}
+YS_PATS = [rf"以([{C}])[{C}]?(?:为用|作用)", rf"用神[在是即乃]([{C}{T}])",
+           rf"(?:必|只|专|当|宜|故|则)(?:以|须|要)?用([{C}{T}])", rf"以([{T}])[星神]?为用",
+           rf"取([{C}{T}])[{C}]?为用", rf"([{C}{T}])[{C}]?为用神", rf"(?:最|尤|更|所)?喜([{C}{T}])[{C}星]?(?:为|之|透|运)"]
+
+
+def extract_yongshen():
+    """第二套考题：任铁樵评语里明说的用神（取最早出现的一处）。"""
+    from ..common import gan_wuxing, relation
+    out = []
+    for line in (ROOT / "cases/bazi_cases.jsonl").read_text(encoding="utf-8").splitlines():
+        c = json.loads(line)
+        best = None
+        for p in YS_PATS:
+            m = re.search(p, c["comment"])
+            if m and (best is None or m.start() < best.start()):
+                best = m
+        if not best:
+            continue
+        me = gan_wuxing(c["bazi"].split()[2][0])
+        ch = best.group(1)
+        ys = WXMAP[ch] if ch in WXMAP else next(w for w in "木火土金水" if relation(me, w) == SSMAP[ch])
+        out.append({"id": c["id"], "bazi": c["bazi"], "yongshen": ys, "evidence": best.group(0),
+                    "split": "发现" if int(c["id"][2:]) % 2 else "验证"})
+    return out
+
+
+def accuracy(rows, version="0.3"):
     if not rows:
         return float("nan"), []
     right, detail = 0, []
     for r in rows:
-        pred = M.predict(r["bazi"], r["yun"])
+        pred = M.predict(r["bazi"], r["yun"], version=version)
         x = pred.dayun[0][1]
         ok = (x >= 0) == (r["label"] == "吉")
         right += ok
@@ -101,8 +133,20 @@ def main():
     base = lambda rs: sum(r["label"] == major for r in rs) / len(rs)
     default = {"strong_kewo": 0.8, "zhi": 1.2, "cong_strong": 0.75, "cong_weak": 0.2}
 
-    # 默认参数要通过强弱函数生效：bazi.strength 用固定阈值，这里只调整 R 里的参数供记录
+    acc_v02 = (accuracy(disc, "0.2")[0], accuracy(val, "0.2")[0], accuracy(rows, "0.2")[0])
     acc_def = (accuracy(disc)[0], accuracy(val)[0], accuracy(rows)[0])
+    ysq = extract_yongshen()
+    ys_acc = {}
+    for ver in ("0.2", "0.3"):
+        def pick(bz):
+            p = M.predict(bz)
+            if ver == "0.3":
+                return p.yongshen
+            return max(p.xiji, key=p.xiji.get) if any(p.xiji.values()) else None
+        ys_acc[ver] = tuple(sum(pick(q["bazi"]) == q["yongshen"] for q in S) / len(S)
+                            for S in ([q for q in ysq if q["split"] == "发现"], [q for q in ysq if q["split"] == "验证"], ysq))
+    (ROOT / "cases/bazi_yongshen_labels.jsonl").write_text(
+        "".join(json.dumps(q, ensure_ascii=False) + "\n" for q in ysq), encoding="utf-8")
     grid = [dict(strong_kewo=k, zhi=z, cong_strong=c, cong_weak=w) for k, z, c, w in itertools.product(
         [-0.5, 0.0, 0.4, 0.8], [1.0, 1.2, 1.5], [0.65, 0.7, 0.75, 0.8, 1.01], [-0.01, 0.15, 0.2, 0.25])]
     best, best_acc = default, -1
@@ -119,32 +163,39 @@ def main():
     _, detail = accuracy(rows)
 
     pct = lambda x: f"{x*100:.0f}%"
-    md = ["# 模型成绩单 · 八字推演模型 V0.1", "",
+    md = ["# 模型成绩单 · 八字推演模型 V0.3", "",
           "> 由 `python -m yixue.model.learn_bazi` 自动生成。考题：《滴天髓阐微》任铁樵评语里写明「走某运、结果吉或凶」的记载，",
           "> 且该运在这个命例自己的大运表里（保证评语和命盘对得上）。考题明细在 `cases/bazi_yun_labels.jsonl`。",
           f"> 考题 {len(rows)} 道（吉 {sum(r['label']=='吉' for r in rows)}、凶 {sum(r['label']=='凶' for r in rows)}），"
           f"来自 {len({r['id'] for r in rows})} 个命例；发现集 {len(disc)}、验证集 {len(val)}。", "",
-          "## 一、准确率（模型判这步大运是吉还是凶）", "",
+          "## 一、考题一：定用神（和任铁樵明说的用神比）", "",
+          f"> {len(ysq)} 题，见 `cases/bazi_yongshen_labels.jsonl`。随便挑一个五行约 20%。", "",
+          "| 方法 | 发现集 | 验证集 | 全部 |", "|---|---|---|---|",
+          f"| V0.2：取喜忌分最高的五行 | {pct(ys_acc['0.2'][0])} | {pct(ys_acc['0.2'][1])} | {pct(ys_acc['0.2'][2])} |",
+          f"| **V0.3：调候优先 + 病药取用（正式）** | {pct(ys_acc['0.3'][0])} | {pct(ys_acc['0.3'][1])} | {pct(ys_acc['0.3'][2])} |", "",
+          "## 二、考题二：大运吉凶", "",
           "| 方法 | 发现集 | 验证集 | 全部 |", "|---|---|---|---|",
           f"| 基准：永远猜「{major}」 | {pct(base(disc))} | {pct(base(val))} | {pct(base(rows))} |",
-          f"| 古书默认参数（V0.1 正式） | {pct(acc_def[0])} | {pct(acc_def[1])} | {pct(acc_def[2])} |",
+          f"| V0.2：五行喜忌打分 | {pct(acc_v02[0])} | {pct(acc_v02[1])} | {pct(acc_v02[2])} |",
+          f"| **V0.3：按用神论运（正式）** | {pct(acc_def[0])} | {pct(acc_def[1])} | {pct(acc_def[2])} |",
           f"| 发现集上调出的参数 | {pct(acc_best[0])} | {pct(acc_best[1])} | {pct(acc_best[2])} |", "",
           f"调出的参数：身强时官杀分 {best['strong_kewo']:+}，运支权重 {best['zhi']}，从强线 {best['cong_strong']}，从弱线 {best['cong_weak']}"
           f"（默认 +0.8、1.2、0.75、0.2）。"
           f"**{'建议启用' if enable else '不启用'}**（规则：验证集要同时赢过默认参数和基准）。", "",
-          "## 二、判错的考题（改进规则的线索）", "",
+          "## 三、大运判错的考题（改进规则的线索）", "",
           "| 命例 | 四柱 | 运 | 模型分 | 原书 | 原文 |", "|---|---|---|---|---|---|"]
     for r, x, pred in detail:
         if (x >= 0) != (r["label"] == "吉"):
             md.append(f"| {r['id']} | {r['bazi']} | {r['yun']} | {x:+.1f} | {r['label']} | {r['evidence']} |")
-    md += ["", "## 三、已知的规则缺口", "",
+    md += ["", "## 四、已知的规则缺口", "",
            "- **从格、专旺**：V0.2 已按《滴天髓》加了从强、从弱两条，但「真从 / 假从」「化气格」还没分。",
            "- **合冲刑害**：运与原局的合、冲、刑还没算（只算了冲月令）。",
            "- **调候细则**：《穷通宝鉴》按十天干 × 十二月逐条取用，模型只用了冬火夏水的大原则。",
            "- **考题少**：几十道题，准确率上下浮动很大，差几个百分点不说明问题。", "",
            "传统术数，仅供学习研究。"]
     (ROOT / "docs/模型成绩单-八字.md").write_text("\n".join(md) + "\n", encoding="utf-8")
-    print(len(rows), "base", round(base(rows), 3), "default", [round(x, 3) for x in acc_def],
+    print("用神", {k: [round(x, 3) for x in v] for k, v in ys_acc.items()}, len(ysq))
+    print(len(rows), "base", round(base(rows), 3), "v0.2", [round(x, 3) for x in acc_v02], "v0.3", [round(x, 3) for x in acc_def],
           "best", best, [round(x, 3) for x in acc_best], "enable" if enable else "no")
 
 
