@@ -668,5 +668,145 @@
   "chars": 501035,
   "sha1": "3d14649ed311957265384d54a74a514cc629e186",
   "added": "2026-12-07"
+ },
+ "伊川易传": {
+  "file": "books/伊川易传.md",
+  "category": "易经",
+  "author": "宋·程颐",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0016",
+  "chars": 131008,
+  "sha1": "7bf74f2634ecaa2e8fc2eafdb23d41a593db2a21",
+  "added": "2026-12-07"
+ },
+ "易学启蒙小传": {
+  "file": "books/易学启蒙小传.md",
+  "category": "易经",
+  "author": "宋·税与权",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0057",
+  "chars": 9781,
+  "sha1": "1f2b5e4d8c516f7d185ea76abe9b83a021a3d3fd",
+  "added": "2026-12-07"
+ },
+ "易学启蒙通释": {
+  "file": "books/易学启蒙通释.md",
+  "category": "易经",
+  "author": "宋·胡方平",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0062",
+  "chars": 56450,
+  "sha1": "7fe82e101980d5e0743c2ca4abc975a036b5bf13",
+  "added": "2026-12-07"
+ },
+ "周易参同契考异": {
+  "file": "books/周易参同契考异.md",
+  "category": "易学",
+  "author": "宋·朱熹",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5d0018",
+  "chars": 12567,
+  "sha1": "e038c56b1cf23a97a277ee163efaf0973f82a3a4",
+  "added": "2026-12-07"
+ },
+ "易数钩隐图": {
+  "file": "books/易数钩隐图.md",
+  "category": "易学",
+  "author": "宋·刘牧（河图洛书）",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5a0160",
+  "chars": 10256,
+  "sha1": "a07cf87331f4e7ab7843061757cc7c6d8bf48bfc",
+  "added": "2026-12-07"
+ },
+ "儒门崇理折衷堪舆完孝录": {
+  "file": "books/儒门崇理折衷堪舆完孝录.md",
+  "category": "风水",
+  "author": "明",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0040",
+  "chars": 92876,
+  "sha1": "50d61fe9fdc1dcfd85dd38cea45250951347f6d1",
+  "added": "2026-12-07"
+ },
+ "水镜录": {
+  "file": "books/水镜录.md",
+  "category": "相法",
+  "author": "明？",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0048",
+  "chars": 5165,
+  "sha1": "b7eb51fa1f9da42d19f4979492153da1558ba06e",
+  "added": "2026-12-07"
+ },
+ "许真君玉匣记": {
+  "file": "books/许真君玉匣记.md",
+  "category": "择日神煞",
+  "author": "不详",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0050",
+  "chars": 1852,
+  "sha1": "961b103492f2a3a48effed563d9db92844b7dc36",
+  "added": "2026-12-07"
+ },
+ "诸神圣诞日玉匣记等集": {
+  "file": "books/诸神圣诞日玉匣记等集.md",
+  "category": "择日神煞",
+  "author": "不详",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0049",
+  "chars": 1395,
+  "sha1": "de809234814d84984c960abb17ca639839105e62",
+  "added": "2026-12-07"
+ },
+ "法师选择记": {
+  "file": "books/法师选择记.md",
+  "category": "择日神煞",
+  "author": "不详",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0051",
+  "chars": 10829,
+  "sha1": "791fef470f4e1f7c69cad5ad6bfad981dee5ddac",
+  "added": "2026-12-07"
+ },
+ "玄天上帝感应灵签": {
+  "file": "books/玄天上帝感应灵签.md",
+  "category": "占卜",
+  "author": "不详",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0052",
+  "chars": 15748,
+  "sha1": "b5f6be9285a77d95a58767657b2abbb859ab2bc4",
+  "added": "2026-12-07"
+ },
+ "易因": {
+  "file": "books/易因.md",
+  "category": "易经",
+  "author": "明·李贽",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0042",
+  "chars": 77655,
+  "sha1": "161bc969073fe0a9d5cee9609d7c5874851b9aeb",
+  "added": "2026-12-07"
+ },
+ "古易考原": {
+  "file": "books/古易考原.md",
+  "category": "易经",
+  "author": "不详",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0043",
+  "chars": 16818,
+  "sha1": "ba683523782858b38a1637542c284056d2143f1d",
+  "added": "2026-12-07"
+ },
+ "地理辨正": {
+  "file": "books/地理辨正.md",
+  "category": "风水",
+  "author": "清·蒋大鸿",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 11755,
+  "sha1": "944dd400ddad9c0f3f829a6936e57bcfabeb0711",
+  "added": "2026-12-07"
  }
 }

@@ -725,7 +725,8 @@
    "type": "kanripo",
    "repo": "KR1a0016",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr1a0057",
@@ -735,7 +736,8 @@
    "type": "kanripo",
    "repo": "KR1a0057",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr1a0062",
@@ -745,7 +747,8 @@
    "type": "kanripo",
    "repo": "KR1a0062",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5d0018",
@@ -755,7 +758,8 @@
    "type": "kanripo",
    "repo": "KR5d0018",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5a0160",
@@ -765,7 +769,8 @@
    "type": "kanripo",
    "repo": "KR5a0160",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5h0040",
@@ -775,7 +780,8 @@
    "type": "kanripo",
    "repo": "KR5h0040",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5h0048",
@@ -785,7 +791,8 @@
    "type": "kanripo",
    "repo": "KR5h0048",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5h0050",
@@ -795,7 +802,8 @@
    "type": "kanripo",
    "repo": "KR5h0050",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5h0049",
@@ -805,7 +813,8 @@
    "type": "kanripo",
    "repo": "KR5h0049",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5h0051",
@@ -815,7 +824,8 @@
    "type": "kanripo",
    "repo": "KR5h0051",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5h0052",
@@ -825,7 +835,8 @@
    "type": "kanripo",
    "repo": "KR5h0052",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5h0042",
@@ -835,7 +846,8 @@
    "type": "kanripo",
    "repo": "KR5h0042",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "kr5h0043",
@@ -845,7 +857,8 @@
    "type": "kanripo",
    "repo": "KR5h0043",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "xuexinfu",
@@ -857,7 +870,9 @@
     "search": "雪心賦"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "dili_bianzheng",
@@ -869,7 +884,8 @@
     "search": "地理辨正"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "yangzhai_sanyao",
@@ -881,7 +897,9 @@
     "search": "陽宅三要"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "bazhai",
@@ -893,7 +911,9 @@
     "search": "八宅明鏡"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "rudiyan",
@@ -905,7 +925,9 @@
     "search": "入地眼"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "xiangli_hengzhen",
@@ -917,7 +939,9 @@
     "search": "相理衡真"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "heluo_lishu",
@@ -929,7 +953,9 @@
     "search": "河洛理數"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "shuijing_ji",
@@ -941,7 +967,9 @@
     "search": "水鏡集"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   }
  ],
  "last_requested": "2026-12-07 16:30"
