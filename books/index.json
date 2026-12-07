@@ -308,5 +308,55 @@
   "chars": 126992,
   "sha1": "bdc6208dfb9b83ba364dcddabe5604a8d09bf721",
   "added": "2026-12-07"
+ },
+ "梅花易数": {
+  "file": "books/梅花易数.md",
+  "category": "梅花",
+  "author": "旧题宋·邵雍",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 39281,
+  "sha1": "863da149635191d2ed2f6f8cca2f473616a8b27f",
+  "added": "2026-12-07"
+ },
+ "紫微斗数全书": {
+  "file": "books/紫微斗数全书.md",
+  "category": "紫微",
+  "author": "托名宋·陈抟",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 135645,
+  "sha1": "cccb052a1670b34b87853ff031a077f68099791c",
+  "added": "2026-12-07"
+ },
+ "神相全编": {
+  "file": "books/神相全编.md",
+  "category": "相法",
+  "author": "明·袁忠彻订正（含论手）",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 139323,
+  "sha1": "322f9dcbe907553892963171b3a219f91ce7b670",
+  "added": "2026-12-07"
+ },
+ "冰鉴": {
+  "file": "books/冰鉴.md",
+  "category": "相法",
+  "author": "旧题清·曾国藩",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 3658,
+  "sha1": "2156ad358d18e5c92644e28b77db444507dbdffe",
+  "added": "2026-12-07"
+ },
+ "火珠林": {
+  "file": "books/火珠林.md",
+  "category": "六爻",
+  "author": "旧题麻衣道者",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 21949,
+  "sha1": "0d26921c42f87eca3d9cb38425b044bbf1934f33",
+  "added": "2026-12-07"
  }
 }

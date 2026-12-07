@@ -176,7 +176,8 @@
     "prefix": "梅花易數/"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "ziwei_quanshu",
@@ -188,7 +189,8 @@
     "prefix": "紫微斗數全書/"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "shenxiang_quanbian",
@@ -211,8 +213,9 @@
     ]
    },
    "license": "公有领域",
-   "status": "待抓取",
-   "check": "卷631-640 是否都属《神相全编》，入库后人工核对目录"
+   "status": "已入库",
+   "check": "卷631-640 是否都属《神相全编》，入库后人工核对目录",
+   "added": "2026-12-07"
   },
   {
    "id": "liuzhuang",
@@ -224,7 +227,9 @@
     "search": "柳莊相法"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "mayi",
@@ -236,7 +241,9 @@
     "search": "麻衣相法"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "bingjian",
@@ -248,7 +255,8 @@
     "search": "冰鑑"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "huozhulin",
@@ -260,7 +268,8 @@
     "search": "火珠林"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "bushi_zhengzong",
@@ -272,7 +281,9 @@
     "search": "卜筮正宗"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "huangji",
