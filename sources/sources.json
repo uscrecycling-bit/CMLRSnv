@@ -716,7 +716,233 @@
    "license": "CC BY-SA 4.0",
    "status": "已入库",
    "added": "2026-12-07"
+  },
+  {
+   "id": "kr1a0016",
+   "title": "伊川易传",
+   "category": "易经",
+   "author": "宋·程颐",
+   "type": "kanripo",
+   "repo": "KR1a0016",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr1a0057",
+   "title": "易学启蒙小传",
+   "category": "易经",
+   "author": "宋·税与权",
+   "type": "kanripo",
+   "repo": "KR1a0057",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr1a0062",
+   "title": "易学启蒙通释",
+   "category": "易经",
+   "author": "宋·胡方平",
+   "type": "kanripo",
+   "repo": "KR1a0062",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5d0018",
+   "title": "周易参同契考异",
+   "category": "易学",
+   "author": "宋·朱熹",
+   "type": "kanripo",
+   "repo": "KR5d0018",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5a0160",
+   "title": "易数钩隐图",
+   "category": "易学",
+   "author": "宋·刘牧（河图洛书）",
+   "type": "kanripo",
+   "repo": "KR5a0160",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5h0040",
+   "title": "儒门崇理折衷堪舆完孝录",
+   "category": "风水",
+   "author": "明",
+   "type": "kanripo",
+   "repo": "KR5h0040",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5h0048",
+   "title": "水镜录",
+   "category": "相法",
+   "author": "明？",
+   "type": "kanripo",
+   "repo": "KR5h0048",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5h0050",
+   "title": "许真君玉匣记",
+   "category": "择日神煞",
+   "author": "不详",
+   "type": "kanripo",
+   "repo": "KR5h0050",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5h0049",
+   "title": "诸神圣诞日玉匣记等集",
+   "category": "择日神煞",
+   "author": "不详",
+   "type": "kanripo",
+   "repo": "KR5h0049",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5h0051",
+   "title": "法师选择记",
+   "category": "择日神煞",
+   "author": "不详",
+   "type": "kanripo",
+   "repo": "KR5h0051",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5h0052",
+   "title": "玄天上帝感应灵签",
+   "category": "占卜",
+   "author": "不详",
+   "type": "kanripo",
+   "repo": "KR5h0052",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5h0042",
+   "title": "易因",
+   "category": "易经",
+   "author": "明·李贽",
+   "type": "kanripo",
+   "repo": "KR5h0042",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "kr5h0043",
+   "title": "古易考原",
+   "category": "易经",
+   "author": "不详",
+   "type": "kanripo",
+   "repo": "KR5h0043",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取"
+  },
+  {
+   "id": "xuexinfu",
+   "title": "雪心赋",
+   "category": "风水",
+   "author": "唐·卜应天",
+   "type": "wikisource",
+   "pages": {
+    "search": "雪心賦"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "dili_bianzheng",
+   "title": "地理辨正",
+   "category": "风水",
+   "author": "清·蒋大鸿",
+   "type": "wikisource",
+   "pages": {
+    "search": "地理辨正"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "yangzhai_sanyao",
+   "title": "阳宅三要",
+   "category": "风水",
+   "author": "清·赵九峰",
+   "type": "wikisource",
+   "pages": {
+    "search": "陽宅三要"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "bazhai",
+   "title": "八宅明镜",
+   "category": "风水",
+   "author": "清·箬冠道人",
+   "type": "wikisource",
+   "pages": {
+    "search": "八宅明鏡"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "rudiyan",
+   "title": "入地眼",
+   "category": "风水",
+   "author": "宋·辜托长老",
+   "type": "wikisource",
+   "pages": {
+    "search": "入地眼"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "xiangli_hengzhen",
+   "title": "相理衡真",
+   "category": "相法",
+   "author": "清·陈钊",
+   "type": "wikisource",
+   "pages": {
+    "search": "相理衡真"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "heluo_lishu",
+   "title": "河洛理数",
+   "category": "易学",
+   "author": "旧题宋·陈抟",
+   "type": "wikisource",
+   "pages": {
+    "search": "河洛理數"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
+  },
+  {
+   "id": "shuijing_ji",
+   "title": "水镜集",
+   "category": "相法",
+   "author": "明·范文园",
+   "type": "wikisource",
+   "pages": {
+    "search": "水鏡集"
+   },
+   "license": "公有领域",
+   "status": "待抓取"
   }
  ],
- "last_requested": "2026-12-07 16:26"
+ "last_requested": "2026-12-07 16:30"
 }
