@@ -227,9 +227,9 @@
     "search": "柳莊相法"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "mayi",
@@ -241,9 +241,9 @@
     "search": "麻衣相法"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "bingjian",
@@ -281,9 +281,9 @@
     "search": "卜筮正宗"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "id": "huangji",
@@ -293,7 +293,8 @@
    "type": "kanripo",
    "repo": "KR3g0005",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取"
+   "status": "已入库",
+   "added": "2026-12-07"
   },
   {
    "id": "xieji",
@@ -303,8 +304,9 @@
    "type": "kanripo",
    "repo": "KR3g0051",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
-   "check": "神煞、择日用，给八字神煞规则提供出处"
+   "status": "已入库",
+   "check": "神煞、择日用，给八字神煞规则提供出处",
+   "added": "2026-12-07"
   },
   {
    "id": "buzhi_quanshu",
@@ -316,7 +318,9 @@
     "search": "卜筮全書"
    },
    "license": "公有领域",
-   "status": "待抓取"
+   "status": "待抓取",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "ditiansui_chanwei",

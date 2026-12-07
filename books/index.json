@@ -358,5 +358,25 @@
   "chars": 21949,
   "sha1": "0d26921c42f87eca3d9cb38425b044bbf1934f33",
   "added": "2026-12-07"
+ },
+ "皇极经世书": {
+  "file": "books/皇极经世书.md",
+  "category": "梅花",
+  "author": "宋·邵雍",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0005",
+  "chars": 118888,
+  "sha1": "d8c583e61b67998d02d51544c553506ee1bc2eb3",
+  "added": "2026-12-07"
+ },
+ "钦定协纪辨方书": {
+  "file": "books/钦定协纪辨方书.md",
+  "category": "择日神煞",
+  "author": "清·允禄等",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR3g0051",
+  "chars": 243654,
+  "sha1": "e146d8adcf4b3167b519e3a059df48cec964fd13",
+  "added": "2026-12-07"
  }
 }
