@@ -184,3 +184,25 @@ def test_liunian_marks_turning_points():
     assert any("换大运" in t for t in ys[0].turning)
     y16 = ys[1]                                          # 丙申年：申冲寅（月令）
     assert any("冲月令" in t for t in y16.turning)
+
+
+def test_siling():
+    from yixue import bazi
+    b = bazi.paipan(2000, 1, 1, 12)          # 子月，大雪(12-07)后第 26 天 → 癸水司令
+    assert b.siling.startswith("癸水") and "大雪后" in b.siling
+    b = bazi.paipan(2000, 12, 9, 12)         # 大雪(12-07)后第 3 天 → 壬水司令
+    assert b.siling.startswith("壬水")
+
+
+def test_pro_chart_items():
+    from yixue import bazi
+    assert bazi.changsheng("甲", "亥") == "长生" and bazi.changsheng("乙", "午") == "长生"
+    assert bazi.changsheng("辛", "卯") == "绝" and bazi.changsheng("癸", "亥") == "帝旺"
+    t, corr = bazi.true_solar(2000, 6, 1, 12, 0, 120.0)
+    assert abs(corr) < 5                                  # 东经 120° 只差均时差
+    b = bazi.paipan(1990, 5, 15, 10, 30, "男", lng=116.4)
+    ex = b.extra
+    assert ex["真太阳时"] and ex["胎元"] and ex["命宫"] and len(ex["星运"]) == 4 and len(ex["空亡"]) == 4
+    assert all(len(v) == 10 for v in ex["流年"].values())
+    rep = bazi.report(b)
+    assert "乾造" in rep and "| 星运 |" in rep and "| 流年 |" in rep

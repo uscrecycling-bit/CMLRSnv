@@ -54,13 +54,12 @@
    "author": "清·余春台编",
    "type": "wikisource",
    "pages": {
-    "search": "窮通寶鑑"
+    "search": "穷通宝鉴"
    },
    "license": "公有领域",
-   "status": "待找来源",
+   "status": "待抓取",
    "check": "现有简体本只有约 2.8 万字，可能不全",
-   "last_error": "维基文库找不到这本书",
-   "attempts": 2
+   "attempts": 0
   },
   {
    "id": "yuanhai_ws",
@@ -410,5 +409,5 @@
    "status": "已入库"
   }
  ],
- "last_requested": "2026-12-07 12:33"
+ "last_requested": "2026-12-07 15:55"
 }

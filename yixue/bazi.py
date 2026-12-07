@@ -5,7 +5,7 @@
 from dataclasses import dataclass, field
 from lunar_python import Solar
 
-from .common import (GAN, ZHI, gan_wuxing, load, relation, shishen, zhi_wuxing)
+from .common import (GAN, ZHI, gan_wuxing, load, relation, shishen, zhi_wuxing)  # noqa: F401
 
 HIDDEN_W = {1: [1.0], 2: [0.7, 0.3], 3: [0.6, 0.3, 0.1]}
 PILLARS = ["年", "月", "日", "时"]
@@ -24,6 +24,8 @@ class Bazi:
     wuxing_score: dict
     dayun: list = field(default_factory=list)   # [(起始年龄, 起始年份, 干支)]
     qiyun: str = ""
+    siling: str = ""        # 月令人元司令，如「癸水（大雪后第 21 天）」
+    extra: dict = field(default_factory=dict)   # 专业盘：胎元、命宫、星运、自坐、空亡、交运、流年、真太阳时
 
     @property
     def text(self) -> str:
@@ -56,7 +58,36 @@ def from_pillars(text: str, gender: str = "男") -> "Bazi":
                 wuxing_score=wuxing_score(pillars))
 
 
-def paipan(year, month, day, hour, minute=0, gender="男") -> Bazi:
+CS_ORDER = ["长生", "沐浴", "冠带", "临官", "帝旺", "衰", "病", "死", "墓", "绝", "胎", "养"]
+CS_START = {"甲": "亥", "丙": "寅", "戊": "寅", "庚": "巳", "壬": "申",
+            "乙": "午", "丁": "酉", "己": "酉", "辛": "子", "癸": "卯"}
+
+
+def changsheng(gan: str, zhi: str) -> str:
+    """十二长生：阳干顺行、阴干逆行（三命通会·论五行旺相休囚死并寄生十二宫）。"""
+    k = ZHI.index(zhi) - ZHI.index(CS_START[gan])
+    return CS_ORDER[(k if GAN.index(gan) % 2 == 0 else -k) % 12]
+
+
+def true_solar(year, month, day, hour, minute, lng: float):
+    """北京时间 → 出生地真太阳时：经度差每度 4 分钟 + 均时差（NOAA 近似公式）。"""
+    import datetime as _dt
+    import math
+    t = _dt.datetime(year, month, day, hour, minute)
+    n = t.timetuple().tm_yday
+    b = 2 * math.pi * (n - 81) / 364
+    eot = 9.87 * math.sin(2 * b) - 7.53 * math.cos(b) - 1.5 * math.sin(b)
+    corr = 4 * (lng - 120) + eot
+    return t + _dt.timedelta(minutes=corr), round(corr, 1)
+
+
+def paipan(year, month, day, hour, minute=0, gender="男", lng: float = None) -> Bazi:
+    note = ""
+    if lng is not None:
+        t, corr = true_solar(year, month, day, hour, minute, lng)
+        note = (f"北京时间 {year}-{month:02d}-{day:02d} {hour:02d}:{minute:02d} → 东经 {lng}° 真太阳时 "
+                f"{t:%Y-%m-%d %H:%M}（{corr:+.0f} 分钟）")
+        year, month, day, hour, minute = t.year, t.month, t.day, t.hour, t.minute
     solar = Solar.fromYmdHms(year, month, day, hour, minute, 0)
     lunar = solar.getLunar()
     ec = lunar.getEightChar()
@@ -73,9 +104,33 @@ def paipan(year, month, day, hour, minute=0, gender="男") -> Bazi:
     yun = ec.getYun(1 if gender == "男" else 0)
     dayun = [(d.getStartAge(), d.getStartYear(), d.getGanZhi()) for d in yun.getDaYun()[1:9]]
     qiyun = f"出生后 {yun.getStartYear()} 年 {yun.getStartMonth()} 个月 {yun.getStartDay()} 天起运"
+    extra = {
+        "真太阳时": note,
+        "胎元": ec.getTaiYuan(), "胎息": ec.getTaiXi(), "命宫": ec.getMingGong(), "身宫": ec.getShenGong(),
+        "星运": [changsheng(dm, z) for _, z in pillars],
+        "自坐": [changsheng(g, z) for g, z in pillars],
+        "空亡": [ec.getYearXunKong(), ec.getMonthXunKong(), ec.getDayXunKong(), ec.getTimeXunKong()],
+        "交运": yun.getStartSolar().toYmd(),
+        "流年": {d.getGanZhi(): [(ln.getYear(), ln.getGanZhi(), ln.getAge()) for ln in d.getLiuNian()]
+                 for d in yun.getDaYun()[1:9]},
+    }
     return Bazi(solar=solar.toYmdHms(), lunar=str(lunar), gender=gender, pillars=pillars,
                 nayin=nayin, day_master=dm, shishen_gan=shishen_gan, canggan=canggan,
-                wuxing_score=score, dayun=dayun, qiyun=qiyun)
+                wuxing_score=score, dayun=dayun, qiyun=qiyun, siling=siling(solar, pillars[1][1]), extra=extra)
+
+
+def siling(solar, month_zhi: str) -> str:
+    """人元司令：交节后第几天，查《三命通会·论人元司事》。"""
+    jie = solar.getLunar().getPrevJie()
+    js = jie.getSolar()
+    days = int(solar.subtract(js)) + 1
+    acc = 0
+    for g, n in load("renyuan")["siling"][month_zhi]:
+        acc += n
+        if days <= acc:
+            return f"{g}{gan_wuxing(g)}（{jie.getName()}后第 {days} 天，依三命通会·论人元司事）"
+    g = load("renyuan")["siling"][month_zhi][-1][0]
+    return f"{g}{gan_wuxing(g)}（{jie.getName()}后第 {days} 天，依三命通会·论人元司事）"
 
 
 def strength(b: Bazi) -> dict:
@@ -118,18 +173,33 @@ def _shensha_cells(b: Bazi) -> list:
 
 def report(b: Bazi) -> str:
     st = strength(b)
-    lines = [f"## 八字命盘（{b.gender}）", f"- 公历：{b.solar}", f"- 农历：{b.lunar}", "",
+    ex = b.extra or {}
+    lines = [f"## 八字命盘（{'乾造' if b.gender == '男' else '坤造'}）", f"- 公历：{b.solar}", f"- 农历：{b.lunar}"]
+    if ex.get("真太阳时"):
+        lines.append(f"- 真太阳时：{ex['真太阳时']}")
+    lines += ["",
              "| | 年柱 | 月柱 | 日柱 | 时柱 |", "|---|---|---|---|---|",
              "| 十神 | " + " | ".join(b.shishen_gan) + " |",
              "| 天干 | " + " | ".join(g for g, _ in b.pillars) + " |",
              "| 地支 | " + " | ".join(z for _, z in b.pillars) + " |",
              "| 藏干 | " + " | ".join("、".join(f"{h}{s}" for h, s in c) for c in b.canggan) + " |",
              "| 纳音 | " + " | ".join(b.nayin) + " |",
-             "| 神煞 | " + " | ".join(_shensha_cells(b)) + " |", "",
+             ("| 星运 | " + " | ".join(ex["星运"]) + " |") if ex else "",
+             ("| 自坐 | " + " | ".join(ex["自坐"]) + " |") if ex else "",
+             ("| 空亡 | " + " | ".join(ex["空亡"]) + " |") if ex else "",
+             "| 神煞 | " + " | ".join(_shensha_cells(b)) + " |",
+             "| 人元（三命通会） | " + " | ".join("、".join(g for g, _ in load("renyuan")["siling"][z]) for _, z in b.pillars) + " |", "",
+             f"月令司令：**{b.siling}**" if b.siling else "",
+             (f"胎元 {ex['胎元']}　胎息 {ex['胎息']}　命宫 {ex['命宫']}　身宫 {ex['身宫']}") if ex else "", "",
              "五行力量（天干 1，藏干按本中余气，月令加倍）：" +
              "  ".join(f"{k}{v}" for k, v in b.wuxing_score.items()), "",
-             f"大运：{b.qiyun}",
+             f"大运：{b.qiyun}" + (f"，{ex['交运']} 交运" if ex else ""),
              "  ".join(f"{a}岁({y}) {g}" for a, y, g in b.dayun), "",
+             *(["| 大运 | " + " | ".join(f"{g}（{a}岁）" for a, _, g in b.dayun) + " |",
+                "|---" * (len(b.dayun) + 1) + "|",
+                *["| " + ("流年" if k == 0 else "") + " | " + " | ".join(
+                    f"{ex['流年'][g][k][0]} {ex['流年'][g][k][1]}" if k < len(ex["流年"].get(g, [])) else ""
+                    for _, _, g in b.dayun) + " |" for k in range(10)], ""] if ex else []),
              "## 解读（📐 规则计算 + 💭 传统说法）",
              f"- 日主 **{b.day_master}{st['日主五行']}**，{'得' if st['得令'] else '不得'}月令，"
              f"帮扶占比 {st['帮扶占比']} → **{st['强弱']}**。"]
