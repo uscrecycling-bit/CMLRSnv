@@ -1655,19 +1655,6 @@
    "found_by": "Claude 检索",
    "check": "「天地万物各有宿缘」：今生贫富寿夭与前世行为的对应，正典，可替代三世因果经",
    "added": "2026-12-08"
-  },
-  {
-   "id": "sanshixiang_scan",
-   "title": "三世相（庆长版，覆刻明嘉靖十九年本，题唐袁天纲）",
-   "category": "宿命因果",
-   "author": "托名唐·袁天纲",
-   "type": "scan",
-   "url": "https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00013437",
-   "license": "京都大学贵重资料数字档案：自由许可，须注明出处",
-   "status": "待OCR",
-   "found_by": "Claude 检索",
-   "check": "只有扫描图（上卷），需 OCR 后人工校对才能入库；另有日本国会图书馆《宋本三世相》影印本 info:ndljp/pid/2541771",
-   "added": "2026-12-08"
   }
  ],
  "last_requested": "2026-12-07 16:30",
@@ -1690,6 +1677,19 @@
    "license": "MIT",
    "status": "仅参考",
    "note": "其十二宫庙旺全表出自后世别派，与《全书》卷三不全同；本库庙旺以《全书》为准，iztro 只作核对参考，未入库。"
+  },
+  {
+   "id": "sanshixiang_scan",
+   "title": "三世相（庆长版，覆刻明嘉靖十九年本，题唐袁天纲）",
+   "category": "宿命因果",
+   "author": "托名唐·袁天纲",
+   "type": "scan",
+   "url": "https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00013437",
+   "license": "京都大学贵重资料数字档案：自由许可，须注明出处",
+   "status": "待OCR",
+   "found_by": "Claude 检索",
+   "check": "只有扫描图（上卷），需 OCR 后人工校对才能入库；另有日本国会图书馆《宋本三世相》影印本 info:ndljp/pid/2541771",
+   "added": "2026-12-08"
   }
  ]
 }
