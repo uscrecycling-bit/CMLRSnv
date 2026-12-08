@@ -1,0 +1,102 @@
+# CMLRS V2.0 自主运行编排（设计 §8、§10；P0-C）。与 SQRC / 中医系统无关。
+# 每 2 小时触发；程序按美东本地时间决定跑哪些阶段（自动处理夏令时、延迟与补跑）。
+# 运行作业只读；提交作业有写权限，提交前跑全部测试，不过就不提交。不调用收费 API（预算 0）。
+# 第三方动作固定到 commit SHA。
+name: CMLRS 自主运行
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: "只跑某个阶段（留空 = 跑到点的阶段）"
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cmlrs-write
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+        with:
+          fetch-depth: 50          # 需要看最近一次「自动入库」提交，判断是否跳过抓取
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0   # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt opencc-python-reimplemented
+      - name: 取回运行状态
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9   # v6.1.0
+        with:
+          path: autonomous/state
+          key: cmlrs-state-${{ github.run_id }}
+          restore-keys: cmlrs-state-
+      - name: 编排
+        id: sched
+        continue-on-error: true
+        run: |
+          if [ -n "${{ inputs.stage }}" ]; then
+            python -m autonomous.scheduler --stage "${{ inputs.stage }}"
+          else
+            python -m autonomous.scheduler --due
+          fi
+      - name: 保存运行状态
+        if: always()
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9   # v6.1.0
+        with:
+          path: autonomous/state
+          key: cmlrs-state-${{ github.run_id }}
+      - name: 打包改动
+        id: diff
+        run: |
+          git add -A books cases knowledge knowledge_graph datasets docs yixue/model sources inbox experiments reports/daily
+          git diff --cached --binary > changes.patch
+          if [ -s changes.patch ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        if: always()
+        with:
+          name: cmlrs-run-${{ github.run_id }}
+          path: |
+            changes.patch
+            reports/runs
+            autonomous/state
+          retention-days: 30
+      - name: 编排结果
+        if: steps.sched.outcome == 'failure'
+        run: echo "有阶段失败或被阻断，详见日报与附件；依赖它的阶段未运行，稳定版不变。" && exit 1
+
+  commit:
+    needs: run
+    if: always() && needs.run.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0   # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt opencc-python-reimplemented
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333   # v8.0.2
+        with:
+          name: cmlrs-run-${{ github.run_id }}
+      - name: 套用改动并测试
+        run: |
+          git apply --index changes.patch
+          python -m pytest -q
+      - name: 提交
+        run: |
+          git config user.name "CMLRS 自主运行"
+          git config user.email "cmlrs-bot@users.noreply.github.com"
+          git commit -m "自主运行 $(TZ=America/New_York date +%F) $(TZ=America/New_York date +%H):00"
+          git pull --rebase -q && git push

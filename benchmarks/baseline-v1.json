@@ -1,0 +1,177 @@
+{
+ "version": "v1",
+ "git_sha": "8b69eda1275ee3c3e474af0ce407af22fbba11df",
+ "dataset_hash": "3c1e4a6e997b4639d40bded7ba431292f1b0d7614e4d8b4c9b49e5d35ee69ced",
+ "split_hash": "977f739b77cc71fa487c93259962453a5fbaf67f7a85b17cb0e1d1bb40a05166",
+ "tasks": {
+  "bazi_yongshen": {
+   "desc": "定用神：任铁樵明说的用神五行",
+   "stable": {
+    "id": "bazi-v03@0.3",
+    "artifact_hash": "1616944072b7febad099b5f3980569ff2e4fc7ee7e256325e5ad510db899245e"
+   },
+   "train": {
+    "n": 26,
+    "majority_label": "火",
+    "majority": {
+     "k": 9,
+     "acc": 0.346,
+     "ci95": [
+      0.194,
+      0.538
+     ]
+    },
+    "stable_model": {
+     "k": 9,
+     "acc": 0.346,
+     "ci95": [
+      0.194,
+      0.538
+     ]
+    }
+   },
+   "dev": {
+    "n": 7,
+    "majority_label": "火",
+    "majority": {
+     "k": 2,
+     "acc": 0.286,
+     "ci95": [
+      0.082,
+      0.641
+     ]
+    },
+    "stable_model": {
+     "k": 3,
+     "acc": 0.429,
+     "ci95": [
+      0.158,
+      0.75
+     ]
+    }
+   }
+  },
+  "bazi_yun": {
+   "desc": "大运吉凶：任铁樵评某步运吉 / 凶",
+   "stable": {
+    "id": "bazi-v03@0.3",
+    "artifact_hash": "1616944072b7febad099b5f3980569ff2e4fc7ee7e256325e5ad510db899245e"
+   },
+   "train": {
+    "n": 76,
+    "majority_label": "凶",
+    "majority": {
+     "k": 47,
+     "acc": 0.618,
+     "ci95": [
+      0.506,
+      0.719
+     ]
+    },
+    "stable_model": {
+     "k": 44,
+     "acc": 0.579,
+     "ci95": [
+      0.467,
+      0.684
+     ]
+    }
+   },
+   "dev": {
+    "n": 21,
+    "majority_label": "凶",
+    "majority": {
+     "k": 13,
+     "acc": 0.619,
+     "ci95": [
+      0.409,
+      0.792
+     ]
+    },
+    "stable_model": {
+     "k": 16,
+     "acc": 0.762,
+     "ci95": [
+      0.549,
+      0.894
+     ]
+    }
+   }
+  },
+  "bazi_wealth": {
+   "desc": "财富：古书明写的富 / 贫",
+   "stable": null,
+   "train": {
+    "n": 61,
+    "majority_label": "富",
+    "majority": {
+     "k": 38,
+     "acc": 0.623,
+     "ci95": [
+      0.497,
+      0.734
+     ]
+    }
+   },
+   "dev": {
+    "n": 27,
+    "majority_label": "富",
+    "majority": {
+     "k": 12,
+     "acc": 0.444,
+     "ci95": [
+      0.276,
+      0.627
+     ]
+    }
+   }
+  },
+  "liuyao_jixiong": {
+   "desc": "六爻吉凶：增删卜易等「果……」句",
+   "stable": {
+    "id": "liuyao-v01@0.1",
+    "artifact_hash": "21f66d99ee94e36f8026847aa9d0c8611460a2ff7435e38bade01497bb28cebd"
+   },
+   "train": {
+    "n": 35,
+    "majority_label": "吉",
+    "majority": {
+     "k": 24,
+     "acc": 0.686,
+     "ci95": [
+      0.52,
+      0.814
+     ]
+    },
+    "stable_model": {
+     "k": 26,
+     "acc": 0.743,
+     "ci95": [
+      0.579,
+      0.858
+     ]
+    }
+   },
+   "dev": {
+    "n": 21,
+    "majority_label": "吉",
+    "majority": {
+     "k": 15,
+     "acc": 0.714,
+     "ci95": [
+      0.5,
+      0.862
+     ]
+    },
+    "stable_model": {
+     "k": 13,
+     "acc": 0.619,
+     "ci95": [
+      0.409,
+      0.792
+     ]
+    }
+   }
+  }
+ }
+}

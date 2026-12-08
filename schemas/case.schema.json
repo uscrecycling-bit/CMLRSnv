@@ -1,0 +1,71 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Case",
+ "description": "一个案例：输入与结果分存；保留未知 / 无事件（设计 §6）",
+ "type": "object",
+ "properties": {
+  "case_id": {
+   "type": "string"
+  },
+  "pseudonymous_group_id": {
+   "type": "string"
+  },
+  "source_group": {
+   "type": "string"
+  },
+  "input_as_of": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "input_features": {
+   "type": "object"
+  },
+  "event_type": {
+   "type": "string"
+  },
+  "horizon": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "outcome": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "evidence_grade": {
+   "enum": [
+    "古籍记载",
+    "现实核实",
+    "合成"
+   ]
+  },
+  "consent": {
+   "enum": [
+    "公有领域古籍",
+    "已授权",
+    "不适用"
+   ]
+  },
+  "split": {
+   "enum": [
+    "train",
+    "dev",
+    "sealed"
+   ]
+  }
+ },
+ "required": [
+  "case_id",
+  "pseudonymous_group_id",
+  "source_group",
+  "event_type",
+  "evidence_grade",
+  "consent",
+  "split"
+ ]
+}

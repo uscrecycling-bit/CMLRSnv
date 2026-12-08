@@ -20,7 +20,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: cmlrs-llm-exam
+  group: cmlrs-write
   cancel-in-progress: false
 
 jobs:

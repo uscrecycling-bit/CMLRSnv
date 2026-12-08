@@ -1,0 +1,70 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Model",
+ "description": "注册表中的一个模型版本（设计 §6、§10）",
+ "type": "object",
+ "properties": {
+  "model_id": {
+   "type": "string"
+  },
+  "version": {
+   "type": "string"
+  },
+  "parent": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "artifact_hash": {
+   "type": "string"
+  },
+  "rule_hash": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "experiment_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "review": {
+   "type": "string"
+  },
+  "release_status": {
+   "enum": [
+    "proposed",
+    "trained",
+    "evaluated",
+    "reviewed",
+    "approved",
+    "released",
+    "rejected"
+   ]
+  },
+  "task": {
+   "type": "string"
+  },
+  "entry": {
+   "type": "string"
+  },
+  "artifacts": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "model_id",
+  "version",
+  "artifact_hash",
+  "release_status",
+  "task",
+  "entry",
+  "artifacts"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Rule",
+ "description": "一条推理规则：前提、例外、出处、权重、状态（设计 §6、§4.2）",
+ "type": "object",
+ "properties": {
+  "rule_id": {
+   "type": "string"
+  },
+  "domain": {
+   "enum": [
+    "bazi",
+    "ziwei",
+    "liuyao",
+    "meihua",
+    "qimen",
+    "liuren"
+   ]
+  },
+  "premises": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  },
+  "exceptions": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  },
+  "conclusion": {
+   "type": "object"
+  },
+  "source_id": {
+   "type": "string"
+  },
+  "locator": {
+   "type": "string"
+  },
+  "weight": {
+   "type": "number"
+  },
+  "status": {
+   "enum": [
+    "proposed",
+    "active",
+    "retired"
+   ]
+  },
+  "version": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "rule_id",
+  "domain",
+  "premises",
+  "source_id",
+  "status",
+  "version"
+ ]
+}

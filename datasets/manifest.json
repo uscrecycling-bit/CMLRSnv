@@ -1,0 +1,109 @@
+{
+ "dataset_hash": "3c1e4a6e997b4639d40bded7ba431292f1b0d7614e4d8b4c9b49e5d35ee69ced",
+ "files": {
+  "cases/bazi_cases.jsonl": {
+   "sha256": "74565d2e041710b2cbbcc1a1656d5b32893bcf3b8f67ebb793b66b3cb33166e9",
+   "lines": 409
+  },
+  "cases/bazi_cases_inline.jsonl": {
+   "sha256": "0138f446a1a753ea4f218f34e83e39d696766f6664fe8d6b9c3bb3ed9bd9cf1a",
+   "lines": 415
+  },
+  "cases/bazi_wealth_labels.jsonl": {
+   "sha256": "cbfcfc2a7020decf799700a2c2b5c47c9fd22ea001fe3291d44a1507e5ded43c",
+   "lines": 105
+  },
+  "cases/bazi_yongshen_labels.jsonl": {
+   "sha256": "641be720997e273f8bef5faf7c529a5755b1fb648788a08090d57f8fe76b8c50",
+   "lines": 43
+  },
+  "cases/bazi_yun_labels.jsonl": {
+   "sha256": "fd8da31ce0226b6676890e92efcc25da3dee7dbd234f012aa9be2f616c70e72c",
+   "lines": 117
+  },
+  "cases/liuyao_cases.jsonl": {
+   "sha256": "6657ff4ee22f083ee2a25f00f6f56036d84f577e4c4dbedc689eca36411435cc",
+   "lines": 291
+  },
+  "cases/meihua_cases.json": {
+   "sha256": "f5d43c4e7db14f83b6971fac0e3f334d9be0330770fecd8a2cb3dd62227fa45a",
+   "lines": 58
+  },
+  "knowledge/topics.json": {
+   "sha256": "be6f2a1b67add1e99e5f0fe759393370d920a9ff3b0e06abe24df5e5dc5b7310",
+   "lines": 4528
+  },
+  "knowledge/ziwei_geju.json": {
+   "sha256": "79ea7023041ca73ec0b1f9a2b7e80b95f99ce054f3dd864eb9c58438287f44b9",
+   "lines": 302
+  },
+  "knowledge/chapters.jsonl": {
+   "sha256": "c73f88b937f8723b4cd5143f6a5ef6c425d7d58e25d1a28e0edbc270b9f48368",
+   "lines": 2687
+  },
+  "yixue/data/bagua.json": {
+   "sha256": "0e00ad1f737b66bd88d3bb1dbe7ebcc168a5b02f37f650147c353ed0d3649a99",
+   "lines": 140
+  },
+  "yixue/data/ganzhi.json": {
+   "sha256": "046c7e29be4679546e815ada0ea4b441a7b50751925db19827a7524e7e38e137",
+   "lines": 445
+  },
+  "yixue/data/hexagrams.json": {
+   "sha256": "7d539489b18668bb21706a87e8c29e4ee587ec3f5ea1da9d6d84f09915de5869",
+   "lines": 1092
+  },
+  "yixue/data/renyuan.json": {
+   "sha256": "61f06c086c755179de9b59f3a663121710a5cde7a5a9773a87532d255480b6ba",
+   "lines": 157
+  },
+  "yixue/data/shishen.json": {
+   "sha256": "961d6a13aba6af7da83efc080e2dc92cefe13cdeb8bd9a6f8393ab6569e4d782",
+   "lines": 64
+  },
+  "yixue/data/wuxing.json": {
+   "sha256": "8416644a4e8cf9617736fb7de7f38220c9ee5a0a98e3267db080e513e7ca2387",
+   "lines": 102
+  },
+  "yixue/data/xiangfa.json": {
+   "sha256": "33704122d0bc304163195e05c2a951a48b61bf7804d306f48256ab6765a47d88",
+   "lines": 209
+  },
+  "yixue/data/zhouyi.json": {
+   "sha256": "4cb955d0fbe366695d7419ef19765d7d02297bd592397bf7d07a7d05c61f05ea",
+   "lines": 3667
+  },
+  "yixue/data/ziwei_brightness.json": {
+   "sha256": "ca47b5d16711a62fc7611f15d783f1f850f220785e342786de51881070b35985",
+   "lines": 303
+  },
+  "yixue/data/ziwei_stars.json": {
+   "sha256": "e28c96a2d9b41eace1871a7d7423018b3953cc30b0a3f87eeb47bca41e6e6d76",
+   "lines": 186
+  },
+  "books/index.json": {
+   "sha256": "1f834e244998643ef50d2bed10b0294a4be3e8b7090d57d741c5b8edb39fc675",
+   "lines": 1013
+  },
+  "datasets/splits-v1.json": {
+   "sha256": "977f739b77cc71fa487c93259962453a5fbaf67f7a85b17cb0e1d1bb40a05166",
+   "lines": 4479
+  },
+  "yixue/model/label_overrides.json": {
+   "sha256": "1deabb958fb0d2ee5df329a4c47fce18a795cf417fcf10bf660d1ece2040b87f",
+   "lines": 8
+  },
+  "yixue/model/rules_bazi.json": {
+   "sha256": "07e55ee9d83ae7beb2daa1931d05bb825154c0844a0ad39310164019f87bfe37",
+   "lines": 137
+  },
+  "yixue/model/rules_liuyao.json": {
+   "sha256": "b6905c99b3ad749936387520a98816680ea9f1f51203ca62c44a18e70cb93d3c",
+   "lines": 291
+  },
+  "yixue/model/weights_liuyao_learned.json": {
+   "sha256": "d77fab9fdb8db4dad221f806d81b92f9f93a4257261498968efa4374f1be99cd",
+   "lines": 25
+  }
+ }
+}
