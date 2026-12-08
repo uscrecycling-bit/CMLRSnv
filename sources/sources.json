@@ -1231,12 +1231,14 @@
    "found_by": "discover",
    "check": "自动发现，入库后核对内容与门类",
    "added": "2026-12-07"
-  },
+  }
+ ],
+ "last_requested": "2026-12-07 16:30",
+ "references": [
   {
    "id": "ziwei_renhuai_geju",
    "title": "紫微格局几何分析（定富贵贫贱局）",
    "category": "紫微",
-   "type": "reference",
    "url": "https://github.com/Renhuai123/ziwei-doushu",
    "license": "MIT",
    "status": "已入库",
@@ -1247,12 +1249,10 @@
    "id": "ziwei_iztro",
    "title": "iztro 紫微排盘库",
    "category": "紫微",
-   "type": "reference",
    "url": "https://github.com/SylarLong/iztro",
    "license": "MIT",
    "status": "仅参考",
    "note": "其十二宫庙旺全表出自后世别派，与《全书》卷三不全同；本库庙旺以《全书》为准，iztro 只作核对参考，未入库。"
   }
- ],
- "last_requested": "2026-12-07 16:30"
+ ]
 }
