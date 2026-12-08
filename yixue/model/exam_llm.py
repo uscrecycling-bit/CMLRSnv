@@ -83,9 +83,13 @@ def ask(provider, model, prompt):
         return "".join(c.get("text", "") for c in r.get("content", []))
     url, key = {"deepseek": ("https://api.deepseek.com/chat/completions", "DEEPSEEK_API_KEY"),
                 "openai": ("https://api.openai.com/v1/chat/completions", "OPENAI_API_KEY")}[provider]
-    r = _post(url, {"authorization": "Bearer " + os.environ[key]},
-              {"model": model, "temperature": 0, "max_tokens": 600,
-               "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]})
+    body = {"model": model, "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}]}
+    if provider == "openai":
+        # 新一代 GPT（推理模型）不接受 temperature，且用 max_completion_tokens（含推理用量，要留足）
+        body["max_completion_tokens"] = 8000
+    else:
+        body.update(temperature=0, max_tokens=600)
+    r = _post(url, {"authorization": "Bearer " + os.environ[key]}, body)
     return r["choices"][0]["message"]["content"]
 
 
@@ -157,7 +161,7 @@ def summarize(qs, picks):
 
 def write(res, provider, model):
     L = ["# 模型成绩单 · 大模型答算命师大赛题", "",
-         f"由 `python -m yixue.model.exam_llm` 生成。大模型：{provider} / {model}（温度 0）。"
+         f"由 `python -m yixue.model.exam_llm` 生成。大模型：{provider} / {model}（能设温度的设为 0）。"
          f"题目：MingLi-Bench {res['n']} 题，四选一，瞎猜 = 25%。", "",
          "| 条件 | 正确率 |", "|---|---|"]
     for c in CONDS:

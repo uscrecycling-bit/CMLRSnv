@@ -10,7 +10,7 @@ on:
         description: "anthropic / deepseek / openai"
         default: "anthropic"
       model:
-        description: "模型名"
+        description: "模型名（openai 例：gpt-6.2-sol；deepseek 例：deepseek-chat；anthropic 例：claude-sonnet-5-5）"
         default: "claude-sonnet-5-5"
       limit:
         description: "只考前几题（空 = 全部 160 题）"
