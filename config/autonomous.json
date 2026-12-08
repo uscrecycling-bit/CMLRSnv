@@ -1,28 +1,32 @@
 {
- "说明": "CMLRS V2.0 自主运行配置（设计 §8、§10）。改这里要走 PR 复查；研究任务不得改本文件。",
+ "说明": "CMLRS V2.0 自主运行配置。2026-12-08 用户决定：放手自动升级——候选过门槛→封存考试（只考一次）→不输稳定版且不输基准即自动上线；之后开发集变差自动回滚到上一版。研究任务不得改本文件。",
  "timezone": "America/New_York",
  "api_budget_usd": 0,
- "auto_release": false,
+ "auto_release": true,
  "max_retries": 2,
  "gate": {
-  "说明": "候选进入「待封存考试与人工批准」的门槛，考试前冻结，不得为了让某个候选通过而改",
-  "min_dev_gain": 0.05,
-  "max_sign_test_p": 0.05,
+  "说明": "候选进入封存考试的门槛（2026-12-08 用户要求放宽）；考试前冻结，不得为了让某个候选通过而改",
+  "min_dev_gain": 0.03,
+  "max_sign_test_p": 0.1,
   "min_dev_n": 15
  },
+ "rollback": {
+  "说明": "自动上线的版本，之后开发集（随新案例增长）成绩低于上一版超过此值即自动回滚",
+  "max_dev_drop": 0.0
+ },
  "stages": [
-  {"name": "discover",   "hour": 0,  "deps": [],             "timeout_min": 15, "desc": "发现新资料（维基文库分类、汉籍リポジトリ书目）"},
-  {"name": "clean",      "hour": 2,  "deps": ["discover"],   "timeout_min": 30, "desc": "抓取、许可 / 隐私 / 去重检查后入库"},
-  {"name": "kb",         "hour": 4,  "deps": ["clean"],      "timeout_min": 15, "desc": "重建知识库、案例、知识图谱，给新案例分配划分"},
-  {"name": "math",       "hour": 6,  "deps": ["kb"],         "timeout_min": 10, "desc": "数学研究：各任务 dev 成绩、区间、贝叶斯胜率"},
-  {"name": "rules",      "hour": 8,  "deps": ["kb"],         "timeout_min": 10, "desc": "规则研究：结构化规则在随机盘上的成立 / 不知道比例，查排不出的规则"},
-  {"name": "train",      "hour": 10, "deps": ["kb"],         "timeout_min": 30, "expensive": true, "desc": "重新学习（输入没变就跳过）"},
-  {"name": "dev_exam",   "hour": 12, "deps": ["train"],      "timeout_min": 15, "desc": "开发集考试，与冻结基线对比（不碰封存集）"},
-  {"name": "errors",     "hour": 14, "deps": ["dev_exam"],   "timeout_min": 10, "desc": "错误分析：开发集答错的题按任务列出"},
-  {"name": "candidates", "hour": 16, "deps": ["train"],      "timeout_min": 30, "expensive": true, "desc": "白名单候选实验：只在 train 上调参，dev 上评，登记实验"},
-  {"name": "review",     "hour": 18, "deps": [],             "timeout_min": 20, "desc": "独立自检：全部测试、注册表哈希、划分泄漏、合同校验"},
-  {"name": "gate",       "hour": 20, "deps": ["candidates", "review"], "timeout_min": 5, "desc": "升级门禁：只列出达标候选，不自动发布"},
-  {"name": "report",     "hour": 22, "deps": [],             "timeout_min": 5, "desc": "日报"}
+  {"name": "discover", "hour": 0, "deps": [], "timeout_min": 15, "desc": "发现新资料（维基文库分类、汉籍リポジトリ书目）"},
+  {"name": "clean", "hour": 2, "deps": ["discover"], "timeout_min": 30, "desc": "抓取、许可 / 隐私 / 去重检查后入库"},
+  {"name": "kb", "hour": 4, "deps": ["clean"], "timeout_min": 15, "desc": "重建知识库、案例、知识图谱，给新案例分配划分"},
+  {"name": "math", "hour": 6, "deps": ["kb"], "timeout_min": 10, "desc": "数学研究：各任务 dev 成绩、区间、贝叶斯胜率"},
+  {"name": "rules", "hour": 8, "deps": ["kb"], "timeout_min": 10, "desc": "规则研究：结构化规则在随机盘上的成立 / 不知道比例，查排不出的规则"},
+  {"name": "train", "hour": 10, "deps": ["kb"], "timeout_min": 30, "expensive": true, "desc": "重新学习（输入没变就跳过）"},
+  {"name": "dev_exam", "hour": 12, "deps": ["train"], "timeout_min": 15, "desc": "开发集考试，与冻结基线对比（不碰封存集）"},
+  {"name": "errors", "hour": 14, "deps": ["dev_exam"], "timeout_min": 10, "desc": "错误分析：开发集答错的题按任务列出"},
+  {"name": "candidates", "hour": 16, "deps": ["train"], "timeout_min": 30, "expensive": true, "desc": "白名单候选实验：只在 train 上调参，dev 上评，登记实验"},
+  {"name": "review", "hour": 18, "deps": [], "timeout_min": 20, "desc": "独立自检：全部测试、注册表哈希、划分泄漏、合同校验"},
+  {"name": "gate", "hour": 20, "deps": ["candidates", "review"], "timeout_min": 5, "desc": "升级门禁：达标候选进入封存考试，考过自动上线（auto_release 开）"},
+  {"name": "report", "hour": 22, "deps": [], "timeout_min": 5, "desc": "日报"}
  ],
  "paid_stages": ["llm_exam"]
 }

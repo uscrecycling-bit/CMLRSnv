@@ -72,10 +72,12 @@ def test_idempotent_and_skip_unchanged_inputs(env):
     assert st["d"]["status"] == "skipped" and calls.count("d") == 1
 
 
-def test_auto_release_must_stay_off(env, monkeypatch):
+def test_auto_release_requires_rollback(env, monkeypatch):
     cfg, _ = env
     monkeypatch.setattr(SCH, "load_config", lambda: {**cfg, "auto_release": True})
-    assert SCH.main(["--dry-run"]) == 3
+    assert SCH.main(["--dry-run"]) == 3                                  # 自动上线必须配自动回滚
+    monkeypatch.setattr(SCH, "load_config", lambda: {**cfg, "auto_release": True, "rollback": {"max_dev_drop": 0}})
+    assert SCH.main(["--dry-run"]) != 3
 
 
 def test_skip_exception_is_not_failure(env, monkeypatch):
@@ -90,14 +92,15 @@ def test_skip_exception_is_not_failure(env, monkeypatch):
 
 def test_real_config_is_safe():
     cfg = json.loads(open("config/autonomous.json", encoding="utf-8").read())
-    assert cfg["api_budget_usd"] == 0 and cfg["auto_release"] is False
+    assert cfg["api_budget_usd"] == 0
+    assert cfg["auto_release"] is True and "max_dev_drop" in cfg["rollback"]     # 2026-12-08 用户决定放手自动升级
     names = [s["name"] for s in cfg["stages"]]
     assert set(names) <= set(STG.REGISTRY) and [s["hour"] for s in cfg["stages"]] == sorted(s["hour"] for s in cfg["stages"])
     for s in cfg["stages"]:
         assert all(names.index(d) < names.index(s["name"]) for d in s["deps"])     # 依赖排在前面
 
 
-def test_gate_never_releases(tmp_path, monkeypatch):
+def test_gate_lists_candidates_without_touching_registry(tmp_path, monkeypatch):
     monkeypatch.setattr(STG, "ROOT", tmp_path)
     (tmp_path / "config").mkdir()
     (tmp_path / "config/autonomous.json").write_text(json.dumps(

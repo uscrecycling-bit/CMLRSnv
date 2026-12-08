@@ -37,7 +37,7 @@ def write(day: str) -> Path:
           f"n={v['dev_n']} → **{v['决定']}**" for v in (gate or [])] or ["- 今天没有候选实验"]
     up = _j(runs / "upgrade.json")
     if up:
-        L += [""] + [f"- 升级申请 {u['experiment_id']}：{'已自动开 PR，待人工批准' if u['open_pr'] else '未申请'}（{u['why']}）"
+        L += [""] + [f"- 升级申请 {u['experiment_id']}：{ {'auto': '已自动上线', 'rollback': '已自动回滚'}.get(u.get('mode'), '已自动开 PR，待人工批准' if u.get('open_pr') else '未上线') }（{u['why']}）"
                      for u in up]
     rules = _j(runs / "rules.json")
     if rules:
@@ -45,11 +45,11 @@ def write(day: str) -> Path:
               f"- 疑似按安星法排不出来：{'、'.join(rules.get('疑似排不出来', [])) or '无'}",
               f"- 因缺星只能答「不知道」（补星后再看）：{'、'.join(rules.get('缺星待补', [])) or '无'}"]
     L += ["", "## 预算", "", f"- API 预算 {cfg['api_budget_usd']} 美元；收费阶段（{'、'.join(cfg['paid_stages'])}）未运行。",
-          f"- 自动发布：{'开' if cfg['auto_release'] else '关'}（候选只列出，需封存考试与人工批准）。",
+          f"- 自动发布：{'开（考过封存自动上线，开发集变差自动回滚）' if cfg['auto_release'] else '关（候选需封存考试与人工批准）'}。",
           "", "## 下一步", ""]
     L += ["- 修复失败阶段：" + "、".join(fails)] if fails else ["- 无失败。"]
     if gate and any(v["决定"].startswith("待") for v in gate):
-        L.append("- 有达标候选：请审查后决定是否上封存考试（`python -m clpm.benchmarks.sealed`）。")
+        L.append("- 有达标候选：已进入封存考试流程（结果见上方升级记录）。")
     out = ROOT / "reports/daily" / f"{day}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(L) + "\n", encoding="utf-8")

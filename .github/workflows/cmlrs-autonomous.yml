@@ -136,15 +136,23 @@ jobs:
           if [ -z "$DAY" ]; then echo "[]" > up.json; else python -m autonomous.upgrade --day "$DAY" > up.json; fi
           cat up.json
           echo "open=$(python -c "import json;print(int(any(u['open_pr'] for u in json.load(open('up.json')))))")" >> "$GITHUB_OUTPUT"
-      - name: 提交封存考试记录（无论是否申请，保证同一候选只考一次）
+          echo "auto=$(python -c "import json;print(int(any(u.get('mode') in ('auto','rollback') for u in json.load(open('up.json')))))")" >> "$GITHUB_OUTPUT"
+      - name: 提交封存考试记录；auto_release 开时同时提交注册表 = 自动上线 / 自动回滚
         run: |
           git config user.name "CMLRS 自主运行"
           git config user.email "cmlrs-bot@users.noreply.github.com"
-          git stash push -q -- model_registry 2>/dev/null || true
+          if [ "${{ steps.up.outputs.auto }}" = "1" ]; then
+            git add model_registry
+            MSG="自动升级 ${{ steps.up.outputs.day }}：$(python -c "import json;print('；'.join(u['title'] for u in json.load(open('up.json')) if u.get('mode') in ('auto','rollback')))")"
+          else
+            git stash push -q -- model_registry 2>/dev/null || true
+            MSG="封存考试记录（升级申请）${{ steps.up.outputs.day }}"
+          fi
           git add benchmarks/sealed-log.jsonl 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            python -m pytest -q
-            git commit -qm "封存考试记录（升级申请）${{ steps.up.outputs.day }}"
+            python -m pytest -q          # 测试不过就不上线（set -e，失败即停）
+            python -c "from clpm.core import registry as R; p=R.verify(); assert not p, p"   # 注册表哈希、stable 指向都要对
+            git commit -qm "$MSG"
             git pull --rebase -q && git push
           fi
           git stash pop -q 2>/dev/null || true

@@ -1,11 +1,13 @@
-"""自动提出升级申请（不自动升级）。设计 §10：发布需独立审查；用户要求系统能**自己提出**升级。
+"""自动升级。2026-12-08 用户决定放手：config/autonomous.json 的 auto_release 为 true 时考过封存即自动上线，
+之后开发集变差自动回滚；auto_release 为 false 时退回「只开 PR、合并即批准」。
 
 流程（由工作流「申请」作业调用，有写权限）：
+0. 回滚检查：自动上线的稳定版，在开发集（随新案例增长）上低于上一版超过 rollback.max_dev_drop → stable 指回上一版；
 1. 读当天门禁结果（reports/runs/<日>/gate.json），只处理「待封存考试与人工批准」的候选；
 2. 同一个候选（参数 + 基础产物哈希相同）只上封存考试一次；考过的不再考（防止反复刷封存集）；
 3. 候选与现任稳定版用同一份封存题：候选 ≥ 稳定版，且 ≥ 多数类基准，才提出申请；否则记「封存未过」；
 4. 写好注册表改动（新版本 + 参数文件 + stable 指针改指新版本；旧版本保留，回滚 = 指回去）和申请说明；
-5. 工作流把改动推到 auto-upgrade/<实验号> 分支并开 PR。**合并 PR = 批准升级**；不合并则一切照旧。
+5. auto_release 开：工作流跑完全部测试后直接提交到 main = 上线；关：推到 auto-upgrade/<日> 分支开 PR，合并 = 批准。
 
 python -m autonomous.upgrade --day 2026-12-08   → 打印要开的申请（JSON），并在工作区写好改动
 """
@@ -15,6 +17,8 @@ import json
 from pathlib import Path
 
 from clpm.benchmarks import sealed as SL
+from clpm.benchmarks import tasks as T
+from clpm.core import data as D
 from clpm.core import registry as R
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,6 +42,45 @@ def candidate_entry(exp: dict) -> dict:
             "rule_hash": None, "experiment_id": exp["experiment_id"], "review": "自动升级申请，待人工批准（合并 PR）",
             "release_status": "released", "task": task, "entry": "yixue.model.learn_bazi:with_params",
             "artifacts": arts}
+
+
+def config() -> dict:
+    f = ROOT / "config" / "autonomous.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+
+
+def dev_acc(task: str, entry: dict):
+    rows = D.load(task, ("dev",))
+    if not rows:
+        return None
+    f = T.predictor(task, entry)
+    return sum(bool(f(r)) for r in rows) / len(rows)
+
+
+def rollback_check(cfg: dict) -> list:
+    """自动上线的稳定版，开发集成绩低于上一版（parent）超过 max_dev_drop → 自动回滚。人工上线的不动。"""
+    drop = cfg.get("rollback", {}).get("max_dev_drop", 0.0)
+    reg = R.load()
+    byid = {f"{m['model_id']}@{m['version']}": m for m in reg["models"]}
+    out, changed = [], False
+    for task, mid in list(reg["stable"].items()):
+        cur = byid.get(mid)
+        if not cur or not cur.get("auto_released") or cur.get("parent") not in byid:
+            continue
+        try:
+            a, b = dev_acc(task, cur), dev_acc(task, byid[cur["parent"]])
+        except (KeyError, ValueError, FileNotFoundError):
+            continue
+        if a is None or b is None or a >= b - drop:
+            continue
+        reg["stable"][task] = cur["parent"]
+        changed = True
+        out.append({"experiment_id": cur.get("experiment_id"), "mode": "rollback", "open_pr": False,
+                    "why": f"{task}：{mid} 开发集 {a:.0%} 低于上一版 {cur['parent']} {b:.0%}，已自动回滚",
+                    "title": f"自动回滚：{task} → {cur['parent']}"})
+    if changed:
+        R.REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return out
 
 
 def decide(cand_res: dict, stable_res: dict) -> tuple:
@@ -79,12 +122,14 @@ def body(exp, entry, cand, stab, why) -> str:
 
 
 def run(day: str) -> list:
+    cfg = config()
+    auto = bool(cfg.get("auto_release"))
+    out = rollback_check(cfg) if auto else []
     gate = ROOT / "reports" / "runs" / day / "gate.json"
     log = ROOT / "experiments" / "log.jsonl"
     if not gate.exists() or not log.exists():
-        return []
+        return out
     exps = {json.loads(x)["experiment_id"]: json.loads(x) for x in log.read_text(encoding="utf-8").splitlines()}
-    out = []
     for v in json.loads(gate.read_text(encoding="utf-8")):
         if not v["决定"].startswith("待") or v["experiment_id"] not in exps:
             continue
@@ -102,12 +147,17 @@ def run(day: str) -> list:
         rec = {"experiment_id": exp["experiment_id"], "open_pr": ok, "why": why,
                "branch": f"auto-upgrade/{exp['experiment_id']}",
                "title": f"自动升级申请：{exp['task']} {entry['model_id']}@{entry['version']}（待人工批准）"}
-        if ok:
+        if ok and auto:
+            entry.update(review=f"自动上线：{why}（考过封存，开发集变差会自动回滚）", auto_released=True)
+            apply_registry(entry)
+            rec.update(mode="auto", open_pr=False, title=f"自动上线：{exp['task']} {entry['model_id']}@{entry['version']}")
+        elif ok:
             apply_registry(entry)
             rec["body"] = body(exp, entry, cand, stab["result"], why)
         else:
             (ROOT / entry["artifacts"][-1]).unlink(missing_ok=True)     # 不申请就不留参数文件
         out.append(rec)
+    (ROOT / "reports" / "runs" / day).mkdir(parents=True, exist_ok=True)
     (ROOT / "reports" / "runs" / day / "upgrade.json").write_text(json.dumps(out, ensure_ascii=False, indent=1),
                                                                   encoding="utf-8")
     return out

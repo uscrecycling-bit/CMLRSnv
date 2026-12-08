@@ -219,8 +219,10 @@ def review(deadline):
 
 
 def gate(deadline):
-    """只把达标候选列为「待封存考试与人工批准」；auto_release 恒为 false，不改注册表。"""
-    cfg = json.loads((ROOT / "config/autonomous.json").read_text(encoding="utf-8"))["gate"]
+    """把达标候选列为「待封存考试…」；本阶段不改注册表（上线 / 回滚由 autonomous.upgrade 在有写权限的作业里做）。"""
+    full = json.loads((ROOT / "config/autonomous.json").read_text(encoding="utf-8"))
+    cfg = full["gate"]
+    wait = "待封存考试（考过自动上线）" if full.get("auto_release") else "待封存考试与人工批准"
     log = ROOT / "experiments" / "log.jsonl"
     todays = [json.loads(x) for x in (log.read_text(encoding="utf-8").splitlines() if log.exists() else [])
               if json.loads(x)["experiment_id"].startswith(f"EXP-{today()}")]
@@ -230,7 +232,7 @@ def gate(deadline):
         gain = m["dev_acc"] - e["baseline"]["dev_acc"]
         ok = gain >= cfg["min_dev_gain"] and m["sign_test_p"] <= cfg["max_sign_test_p"] and m["dev_n"] >= cfg["min_dev_n"]
         verdicts.append({"experiment_id": e["experiment_id"], "dev_gain": round(gain, 3), "sign_test_p": m["sign_test_p"],
-                         "dev_n": m["dev_n"], "决定": "待封存考试与人工批准" if ok else "不升级（未达门槛）"})
+                         "dev_n": m["dev_n"], "决定": wait if ok else "不升级（未达门槛）"})
     save("gate", verdicts)
     return "; ".join(f"{v['experiment_id']}：{v['决定']}" for v in verdicts) or "今天没有候选"
 
