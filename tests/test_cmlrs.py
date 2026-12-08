@@ -285,3 +285,17 @@ def test_celebrity_exam_helpers():
     assert E._pct(sc, 2001) == 1.0 and E._pct(sc, 2000) == 0.0 and E._pct(sc, 1999) is None
     rows = E.marriage_scores((1990, 5, 6, 12, 0), "男")            # 虚构生日
     assert min(rows) == 1990 + E.AGES[0] and max(rows) == 1990 + E.AGES[1]
+
+
+def test_mingli_exam_helpers():
+    from yixue.model import exam_mingli as E
+    birth = {"year": 1990, "month": 5, "day": 6, "hour": 8, "minute": 0}          # 虚构
+    q1 = {"question": "此命何年结婚？", "options": [{"letter": L, "text": t} for L, t in
+          zip("ABCD", ["2012", "2014", "2016", "至今未婚"])], "answer": "A", "birth_info": birth}
+    q2 = {"question": "此命2015年发生何事？", "options": [{"letter": L, "text": t} for L, t in
+          zip("ABCD", ["结婚", "升职加薪", "车祸受伤", "和朋友创业，被股东诈骗"])], "answer": "A", "birth_info": birth}
+    assert E.q_kind(q1) == ("年份", "结婚") and E.q_kind(q2) == ("何事", 2015)
+    assert [E.opt_class(o["text"]) for o in q2["options"]] == ["婚恋", "吉", "凶", "凶"]
+    for q in (q1, q2):
+        a = E.answer(q, E._birth(q), "男")
+        assert a and abs(sum(a.values()) - 1) < 1e-9 and "D" not in (a if q is q1 else {})
