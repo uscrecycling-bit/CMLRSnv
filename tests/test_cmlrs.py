@@ -299,3 +299,23 @@ def test_mingli_exam_helpers():
     for q in (q1, q2):
         a = E.answer(q, E._birth(q), "男")
         assert a and abs(sum(a.values()) - 1) < 1e-9 and "D" not in (a if q is q1 else {})
+
+
+def test_llm_exam_offline(monkeypatch, tmp_path):
+    from yixue.model import exam_llm as L
+    birth = {"raw": "男命：1990年5月6日上午8时 出生地点：中国", "year": 1990, "month": 5, "day": 6,
+             "hour": 8, "minute": 0, "gender": "男", "location": "中国"}            # 虚构
+    qs = [{"id": f"t{i}", "case_id": f"c{i % 2}", "birth_info": {**birth, "day": 6 + i % 2},
+           "question": "此命何年结婚？", "category": "婚姻", "answer": "B",
+           "options": [{"letter": x, "text": t} for x, t in zip("ABCD", ["2012", "2014", "2016", "2018"])]}
+          for i in range(4)]
+    monkeypatch.setattr(L.EM, "load_data", lambda: qs)
+    monkeypatch.setattr(L, "CACHE", tmp_path / "a.jsonl")
+    seen = []
+    fake = lambda p: (seen.append(p), "推理……\n答案：B" if "八字命盘" in p else "答案：A")[1]
+    q, picks = L.run("anthropic", "fake", asker=fake)
+    res = L.summarize(q, picks)
+    assert res["acc"] == {"只给生日": 0.0, "给排盘": 1.0, "打乱排盘": 1.0}
+    assert len(seen) == 12 and all("答案" not in p.split("题目")[0] for p in seen)
+    assert L.parse_answer("……\n答案：c") == "C" and L.parse_answer("无") is None
+    L.run("anthropic", "fake", asker=lambda p: 1 / 0)     # 全部命中缓存，不再请求
