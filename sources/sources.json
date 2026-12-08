@@ -1288,9 +1288,9 @@
     "search": "三世因果經"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "found_by": "用户要求",
-   "check": "前世今生；无法验证，只作文化知识，不进预测模型",
+   "check": "前世今生；无法验证，只作文化知识，不进预测模型；维基文库无此经（非大藏经正典，民间流传），先收轮转五道罪福报应经",
    "added": "2026-12-08",
    "last_error": "维基文库找不到这本书",
    "attempts": 1
@@ -1305,9 +1305,9 @@
     "search": "三世相"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "found_by": "用户要求",
-   "check": "按生辰推前世今生来世；只作文化知识",
+   "check": "按生辰推前世今生来世；只作文化知识；古本扫描见 sanshixiang_scan（京都大学、日本国会图书馆）",
    "added": "2026-12-08",
    "last_error": "维基文库找不到这本书",
    "attempts": 1
@@ -1322,9 +1322,9 @@
     "search": "稱骨歌"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "待找来源",
    "found_by": "用户要求",
-   "check": "称骨算命；只作文化知识",
+   "check": "称骨算命；只作文化知识；网上只有博客转录，无可靠公版底本，暂不入库（法与歌诀同正统八字无关，后人托名）",
    "added": "2026-12-08",
    "last_error": "维基文库找不到这本书",
    "attempts": 1
@@ -1640,6 +1640,34 @@
    "status": "待抓取",
    "found_by": "discover",
    "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "lunzhuan_wudao",
+   "title": "佛说轮转五道罪福报应经",
+   "category": "宿命因果",
+   "author": "刘宋·求那跋陀罗译",
+   "type": "wikisource",
+   "pages": {
+    "search": "佛說輪轉五道罪福報應經"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "Claude 检索",
+   "check": "「天地万物各有宿缘」：今生贫富寿夭与前世行为的对应，正典，可替代三世因果经",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sanshixiang_scan",
+   "title": "三世相（庆长版，覆刻明嘉靖十九年本，题唐袁天纲）",
+   "category": "宿命因果",
+   "author": "托名唐·袁天纲",
+   "type": "scan",
+   "url": "https://rmda.kulib.kyoto-u.ac.jp/en/item/rb00013437",
+   "license": "京都大学贵重资料数字档案：自由许可，须注明出处",
+   "status": "待OCR",
+   "found_by": "Claude 检索",
+   "check": "只有扫描图（上卷），需 OCR 后人工校对才能入库；另有日本国会图书馆《宋本三世相》影印本 info:ndljp/pid/2541771",
+   "added": "2026-12-08"
   }
  ],
  "last_requested": "2026-12-07 16:30",
