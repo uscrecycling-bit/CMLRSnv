@@ -47,6 +47,7 @@ jobs:
           python -m yixue.model.learn
           python -m yixue.model.learn_bazi
           python -m yixue.model.learn_wealth
+          python -m clpm.core.splits --extend
       - name: 测试
         id: tests
         continue-on-error: true
@@ -59,7 +60,7 @@ jobs:
           mkdir -p docs && cp /tmp/pytest.txt docs/入库失败-测试输出.txt
           b="cmlrs-ingest/failed-$(date -u +%Y%m%d-%H%M)"
           git checkout -b "$b"
-          git add -A books sources inbox docs cases knowledge yixue/model
+          git add -A books sources inbox docs cases knowledge yixue/model datasets
           git commit -m "自动入库测试未过，待检查" || true
           git push origin "$b"
           exit 1
@@ -68,7 +69,7 @@ jobs:
         run: |
           git config user.name "CMLRS 自动入库"
           git config user.email "cmlrs-bot@users.noreply.github.com"
-          git add -A books sources inbox docs cases knowledge yixue/model
+          git add -A books sources inbox docs cases knowledge yixue/model datasets
           if git diff --cached --quiet; then echo "没有变化"; exit 0; fi
           git commit -m "自动入库 $(date -u +%F)"
           git push

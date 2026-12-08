@@ -1,0 +1,75 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Prediction",
+ "description": "一次预测：先登记后观察，禁止回填（设计 §6）",
+ "type": "object",
+ "properties": {
+  "model_version": {
+   "type": "string"
+  },
+  "issued_at": {
+   "type": "string"
+  },
+  "input_hash": {
+   "type": "string"
+  },
+  "event_type": {
+   "type": "string"
+  },
+  "horizon": {
+   "type": "string"
+  },
+  "score": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "calibrated_probability": {
+   "type": [
+    "number",
+    "null"
+   ]
+  },
+  "abstain_reason": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "evidence_refs": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "rule_hits": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "conflicts": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "limitations": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "model_version",
+  "issued_at",
+  "input_hash",
+  "event_type",
+  "horizon",
+  "score",
+  "abstain_reason",
+  "evidence_refs"
+ ]
+}

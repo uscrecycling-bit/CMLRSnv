@@ -1,0 +1,34 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Source",
+ "description": "资料来源（设计 §6）",
+ "type": "object",
+ "properties": {
+  "source_id": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  },
+  "edition": {
+   "type": "string"
+  },
+  "url": {
+   "type": "string"
+  },
+  "license": {
+   "type": "string"
+  },
+  "checksum": {
+   "type": "string"
+  },
+  "retrieved_at": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "source_id",
+  "title",
+  "license"
+ ]
+}

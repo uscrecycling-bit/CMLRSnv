@@ -1,0 +1,121 @@
+{
+ "说明": "CLPM 模型注册表。stable 指向每个任务当前稳定版；回滚 = 把指针改回旧版本，历史不删。产物一改就要登记新版本。",
+ "stable": {
+  "bazi_yongshen": "bazi-v03@0.3",
+  "bazi_yun": "bazi-v03@0.3",
+  "liuyao_jixiong": "liuyao-v01@0.1",
+  "marriage_year": "hunyin@0.1",
+  "event_year": "liunian@0.1"
+ },
+ "models": [
+  {
+   "model_id": "bazi-v03",
+   "version": "0.3",
+   "parent": null,
+   "artifact_hash": "1616944072b7febad099b5f3980569ff2e4fc7ee7e256325e5ad510db899245e",
+   "rule_hash": null,
+   "experiment_id": null,
+   "review": "V1.0 既有正式版，P0-A 冻结登记",
+   "release_status": "released",
+   "task": "bazi_yongshen,bazi_yun",
+   "entry": "yixue.model.bazi_model:predict",
+   "artifacts": [
+    "yixue/model/bazi_model.py",
+    "yixue/model/rules_bazi.json",
+    "yixue/bazi.py"
+   ]
+  },
+  {
+   "model_id": "liuyao-v01",
+   "version": "0.1",
+   "parent": null,
+   "artifact_hash": "21f66d99ee94e36f8026847aa9d0c8611460a2ff7435e38bade01497bb28cebd",
+   "rule_hash": null,
+   "experiment_id": null,
+   "review": "V1.0 既有正式版，P0-A 冻结登记",
+   "release_status": "released",
+   "task": "liuyao_jixiong",
+   "entry": "yixue.model.liuyao_model:predict",
+   "artifacts": [
+    "yixue/model/liuyao_model.py",
+    "yixue/model/rules_liuyao.json",
+    "yixue/liuyao.py"
+   ]
+  },
+  {
+   "model_id": "hunyin",
+   "version": "0.1",
+   "parent": null,
+   "artifact_hash": "21665fb39994096bc08f0c92cf91664b378f695193ce9bf584f51ca02b3e66af",
+   "rule_hash": null,
+   "experiment_id": null,
+   "review": "V1.0 既有正式版，P0-A 冻结登记",
+   "release_status": "released",
+   "task": "marriage_year",
+   "entry": "yixue.hunyin:analyze",
+   "artifacts": [
+    "yixue/hunyin.py"
+   ]
+  },
+  {
+   "model_id": "liunian",
+   "version": "0.1",
+   "parent": null,
+   "artifact_hash": "9c1c39add41a38d10164e0ce271730c77fe059392cebacdb65f94f06b1ffd8d2",
+   "rule_hash": null,
+   "experiment_id": null,
+   "review": "V1.0 既有正式版，P0-A 冻结登记",
+   "release_status": "released",
+   "task": "event_year",
+   "entry": "yixue.liunian:analyze",
+   "artifacts": [
+    "yixue/liunian.py"
+   ]
+  },
+  {
+   "model_id": "liuyao-learned",
+   "version": "0.1-w",
+   "parent": null,
+   "artifact_hash": "b25792955bfbffe7756b7f5133079a36539270db858fb5adb6ba8d2f229605ea",
+   "rule_hash": null,
+   "experiment_id": null,
+   "review": "验证集 71% 未同时赢过古书默认权重 74% 与基准 76%，未启用",
+   "release_status": "rejected",
+   "task": "liuyao_jixiong",
+   "entry": "yixue.model.learn:fit_logistic",
+   "artifacts": [
+    "yixue/model/weights_liuyao_learned.json"
+   ]
+  },
+  {
+   "model_id": "bazi-v03-tuned",
+   "version": "0.3-t",
+   "parent": null,
+   "artifact_hash": "44389ff49bc2eec68d21a27e91b4b73555481dc66d2f119e964ee61a9795e704",
+   "rule_hash": null,
+   "experiment_id": null,
+   "review": "调参后验证集 64% 对基准 58%，但该验证集已被反复查看，按设计降为开发参考；待封存考试",
+   "release_status": "evaluated",
+   "task": "bazi_yun",
+   "entry": "yixue.model.learn_bazi:with_params",
+   "artifacts": [
+    "yixue/model/learn_bazi.py"
+   ]
+  },
+  {
+   "model_id": "wealth-combo",
+   "version": "0.1",
+   "parent": null,
+   "artifact_hash": "1f449552656563285e49d06bc5433977af325a34f9ba84388a4b7f7b26c10bd4",
+   "rule_hash": null,
+   "experiment_id": null,
+   "review": "组合验证集 44% 低于基准 52%",
+   "release_status": "rejected",
+   "task": "bazi_wealth",
+   "entry": "yixue.model.learn_wealth:run",
+   "artifacts": [
+    "yixue/model/learn_wealth.py"
+   ]
+  }
+ ]
+}

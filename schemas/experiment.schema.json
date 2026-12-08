@@ -1,0 +1,53 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Experiment",
+ "description": "一次实验登记（设计 §6）",
+ "type": "object",
+ "properties": {
+  "experiment_id": {
+   "type": "string"
+  },
+  "hypothesis": {
+   "type": "string"
+  },
+  "git_sha": {
+   "type": "string"
+  },
+  "dataset_hash": {
+   "type": "string"
+  },
+  "split_hash": {
+   "type": "string"
+  },
+  "seed": {
+   "type": "integer"
+  },
+  "baseline": {
+   "type": "object"
+  },
+  "metrics": {
+   "type": "object"
+  },
+  "cost": {
+   "type": "number"
+  },
+  "status": {
+   "enum": [
+    "registered",
+    "running",
+    "done",
+    "failed",
+    "abandoned"
+   ]
+  }
+ },
+ "required": [
+  "experiment_id",
+  "hypothesis",
+  "git_sha",
+  "dataset_hash",
+  "split_hash",
+  "seed",
+  "status"
+ ]
+}
