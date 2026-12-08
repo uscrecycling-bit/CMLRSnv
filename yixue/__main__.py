@@ -25,6 +25,13 @@ def main(argv=None):
         print(__doc__)
         return
     cmd = a[0]
+    if cmd == "eir":
+        import json
+        from .model.eir import symbols
+        if len(a) not in (5, 6):
+            raise SystemExit("用法: python -m yixue eir 年柱 月柱 日柱 时柱 [流年]")
+        print(json.dumps(symbols(a[1:5], a[5] if len(a) == 6 else None), ensure_ascii=False, indent=2))
+        return
     if cmd == "liuyao":
         from . import liuyao
         from .model import liuyao_model
@@ -70,6 +77,10 @@ def main(argv=None):
         this = datetime.now().year
         print()
         print(liunian.report(liunian.analyze(pil, pred.yongshen, bb.dayun, range(this - 1, this + 6), sex)))
+        from .model.eir import symbols
+        import json
+        print("\n## 亲密关系传统符号研究（非实际性欲预测）")
+        print(json.dumps(symbols(pil), ensure_ascii=False, indent=2))
         from . import hunyin, cite
         print()
         print(hunyin.report(hunyin.analyze(pil, bb.dayun, t.year, sex), pillars=pil))
