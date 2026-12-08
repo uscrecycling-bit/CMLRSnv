@@ -80,6 +80,16 @@ def strip_modern(text: str) -> str:
     return MODERN.sub("", text)
 
 
+def dup_ratio(text: str) -> float:
+    """长句（>20 字）里重复出现的比例。整本抓两遍时约 50%。"""
+    from collections import Counter
+    lines = [x.strip() for x in text.splitlines() if len(x.strip()) > 20]
+    if len(lines) < 50:
+        return 0.0
+    c = Counter(lines)
+    return sum(v - 1 for v in c.values() if v > 1) / len(lines)
+
+
 def check(text: str, title: str, index: dict):
     """返回 (是否通过, 原因)。"""
     body = re.sub(r"\s", "", text)
@@ -87,6 +97,9 @@ def check(text: str, title: str, index: dict):
         return False, f"太短（{len(body)} 字）"
     if SPAM.search(text):
         return False, f"有广告或网址：{SPAM.search(text).group(0)}"
+    dup = dup_ratio(text)
+    if dup > 0.4:
+        return False, f"内容重复（{dup:.0%} 的长句出现不止一次，可能抓了两遍）"
     h = hashlib.sha1(body.encode()).hexdigest()
     for k, v in index.items():
         if v.get("sha1") == h:

@@ -51,3 +51,13 @@ def test_discover_filters_and_guesses():
     assert d.relevant("柳莊相法") and d.relevant("六壬大全") and not d.relevant("紅樓夢")
     assert d.guess_category("柳莊相法") == "相法" and d.guess_category("遁甲演義") == "奇门遁甲"
     assert d.guess_category("命理約言") == "八字"
+
+
+def test_no_book_is_duplicated_and_dup_check():
+    import glob
+    from scripts.ingest import check, dup_ratio
+    for f in glob.glob("books/*.md"):
+        assert dup_ratio(open(f, encoding="utf-8").read()) <= 0.4, f
+    text = "\n".join(f"第{i}句：这是一段足够长的古籍原文用来测试重复检查是否有效" for i in range(60))
+    ok, why = check(text + "\n" + text, "测试", {})
+    assert not ok and "重复" in why

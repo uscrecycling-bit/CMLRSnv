@@ -319,3 +319,14 @@ def test_llm_exam_offline(monkeypatch, tmp_path):
     assert len(seen) == 12 and all("答案" not in p.split("题目")[0] for p in seen)
     assert L.parse_answer("……\n答案：c") == "C" and L.parse_answer("无") is None
     L.run("anthropic", "fake", asker=lambda p: 1 / 0)     # 全部命中缓存，不再请求
+
+
+def test_ziwei_brightness_and_geju():
+    import json
+    b = json.load(open("yixue/data/ziwei_brightness.json", encoding="utf-8"))["stars"]
+    assert len(b) == 20 and "贪狼" in b and "贪狠" not in b
+    assert b["紫微"]["宫"]["午"] == "庙" and b["紫微"]["宫"]["子"] == "平" and b["太阳"]["宫"]["子"] == "陷"
+    g = json.load(open("knowledge/ziwei_geju.json", encoding="utf-8"))["geju"]
+    cats = {x["类"] for x in g}
+    assert len(g) == 49 and cats == {"定富局", "定贵局", "定贫贱局", "定杂局"}
+    assert sum(x.get("安星可达") is False for x in g) == 2

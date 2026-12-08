@@ -325,9 +325,10 @@
   "author": "托名宋·陈抟",
   "license": "公有领域",
   "source": "维基文库（zh.wikisource.org）",
-  "chars": 135755,
-  "sha1": "2e5b27503dc15b896c6e568acf57379a0a5c279c",
-  "added": "2026-12-07"
+  "chars": 67886,
+  "sha1": "fc429eafaf29c75059d8e779a16ad838c3d8ab7e",
+  "added": "2026-12-07",
+  "note": "2026-12-07 去掉重复抓取的卷一（全览页与分卷页重复）"
  },
  "神相全编": {
   "file": "books/神相全编.md",

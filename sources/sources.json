@@ -1231,6 +1231,27 @@
    "found_by": "discover",
    "check": "自动发现，入库后核对内容与门类",
    "added": "2026-12-07"
+  },
+  {
+   "id": "ziwei_renhuai_geju",
+   "title": "紫微格局几何分析（定富贵贫贱局）",
+   "category": "紫微",
+   "type": "reference",
+   "url": "https://github.com/Renhuai123/ziwei-doushu",
+   "license": "MIT",
+   "status": "已入库",
+   "added": "2026-12-07",
+   "note": "只采用其对〈定富局〉两格安星不可达的分析，写入 knowledge/ziwei_geju.json 并署名。不采用：lib/classics/data/quanji.ts 所谓《紫微斗数全集》原文（读来是现代改写，非古籍）；倪海厦讲课原话（限非商用）及三家 AI 笔记（现代一派讲法）；67 万命盘解读数据集（AI 生成，非真实结果）；famous.ts 名人命例（真人生辰）。"
+  },
+  {
+   "id": "ziwei_iztro",
+   "title": "iztro 紫微排盘库",
+   "category": "紫微",
+   "type": "reference",
+   "url": "https://github.com/SylarLong/iztro",
+   "license": "MIT",
+   "status": "仅参考",
+   "note": "其十二宫庙旺全表出自后世别派，与《全书》卷三不全同；本库庙旺以《全书》为准，iztro 只作核对参考，未入库。"
   }
  ],
  "last_requested": "2026-12-07 16:30"
