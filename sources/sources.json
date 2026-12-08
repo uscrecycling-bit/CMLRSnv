@@ -1231,6 +1231,81 @@
    "found_by": "discover",
    "check": "自动发现，入库后核对内容与门类",
    "added": "2026-12-07"
+  },
+  {
+   "id": "karma_yanqin_sanshi_ming",
+   "title": "演禽三世相法（明抄本）",
+   "category": "宿世命理",
+   "type": "research_pending",
+   "license": "待核",
+   "status": "待找来源",
+   "reference_url": "https://www.ncc.com.tw/books/goods.php?id=7033",
+   "check": "仅书目登记；核对原始版本及许可后转换为受支持的抓取类型。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_guannannv",
+   "title": "观男女三世星命（清初抄本）",
+   "category": "宿世命理",
+   "type": "research_pending",
+   "license": "待核",
+   "status": "待找来源",
+   "reference_url": "https://www.ncc.com.tw/books/goods.php?id=7033",
+   "check": "仅书目登记；核对原始版本及许可后转换为受支持的抓取类型。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_yanqin_sanshi_1912",
+   "title": "演禽三世相法（1912石印本）",
+   "category": "宿世命理",
+   "type": "research_pending",
+   "license": "待核",
+   "status": "待找来源",
+   "reference_url": "https://www.ncc.com.tw/books/goods.php?id=7033",
+   "check": "仅书目登记；核对原始版本及许可后转换为受支持的抓取类型。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_yanqin_gushu",
+   "title": "三世演禽骨书（1788刊本线索）",
+   "category": "宿世命理",
+   "type": "research_pending",
+   "license": "待核",
+   "status": "待找来源",
+   "reference_url": "https://www.lamjinlab.com/zh-cn/blog/book-sanshi-yanqin",
+   "check": "仅书目登记；核对原始版本及许可后转换为受支持的抓取类型。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_sanshishu",
+   "title": "三世书（版本待考）",
+   "category": "宿世命理",
+   "type": "research_pending",
+   "license": "待核",
+   "status": "待找来源",
+   "check": "仅书目登记；核对原始版本及许可后转换为受支持的抓取类型。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_suyao",
+   "title": "宿曜经（术数部分）",
+   "category": "宿世命理",
+   "type": "research_pending",
+   "license": "待核",
+   "status": "待找来源",
+   "reference_url": "https://zh.wikisource.org/wiki/文殊師利菩薩及諸仙所說吉凶時日善惡宿曜經",
+   "check": "仅书目登记；核对原始版本及许可后转换为受支持的抓取类型。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_ziwei_laiyin",
+   "title": "紫微飞星来因宫（流派资料待查）",
+   "category": "宿世命理",
+   "type": "research_pending",
+   "license": "待核",
+   "status": "待找来源",
+   "check": "仅书目登记；核对原始版本及许可后转换为受支持的抓取类型。",
+   "added": "2026-12-08"
   }
  ],
  "last_requested": "2026-12-07 16:30",
