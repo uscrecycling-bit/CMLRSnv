@@ -275,3 +275,13 @@ def test_wealth_exam():
     assert W._label("交丙午运发财十余万")[0] == "富" and W._label("富贵双全")[0] is None
     f = W.features("丁巳 壬子 乙丑 丙子")                              # 虚构命盘
     assert set(W.METHODS) <= set(f) and f["调候"] == 1                 # 子月有丙丁火
+
+
+def test_celebrity_exam_helpers():
+    from yixue.model import exam_celebrity as E
+    ev = ["2001年：与某人结婚。", "1990年代：交往。", "2005年：订婚。", "2010年：举行婚礼。", "2012年：婚礼取消。"]
+    assert E._years(ev, E.MAR) == [2001, 2010]
+    sc = {2000: 1.0, 2001: 3.0, 2002: 2.0}
+    assert E._pct(sc, 2001) == 1.0 and E._pct(sc, 2000) == 0.0 and E._pct(sc, 1999) is None
+    rows = E.marriage_scores((1990, 5, 6, 12, 0), "男")            # 虚构生日
+    assert min(rows) == 1990 + E.AGES[0] and max(rows) == 1990 + E.AGES[1]
