@@ -1231,6 +1231,106 @@
    "found_by": "discover",
    "check": "自动发现，入库后核对内容与门类",
    "added": "2026-12-07"
+  },
+  {
+   "id": "karma_dizang",
+   "title": "地藏菩萨本愿经",
+   "category": "佛教因缘",
+   "type": "wikisource",
+   "pages": {
+    "prefix": "地藏菩薩本願經/"
+   },
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "核对上中下卷及十三品，避免只抓目录"
+  },
+  {
+   "id": "karma_liaofan",
+   "title": "了凡四训",
+   "category": "立命修身",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "了凡四訓"
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "核对四篇"
+  },
+  {
+   "id": "karma_taiping",
+   "title": "太平经（承负选篇）",
+   "category": "道教承负",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "太平經/02",
+     "太平經/05",
+     "太平經/07"
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "选篇非全本，核对各篇承负内容"
+  },
+  {
+   "id": "karma_ganying",
+   "title": "太上感应篇",
+   "category": "道教感应",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "太上感應篇"
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "古文正文"
+  },
+  {
+   "id": "karma_fayuan",
+   "title": "法苑珠林（因缘故事选卷）",
+   "category": "宿世故事",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "法苑珠林 (四庫全書本)/卷012",
+     "法苑珠林 (四庫全書本)/卷107",
+     "法苑珠林 (四庫全書本)/卷113"
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "选卷非全本，区分传说与史实"
+  },
+  {
+   "id": "karma_mingbao",
+   "title": "冥报记辑书",
+   "category": "宿世故事",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "冥報記輯書"
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "核对辑校者及现代注释许可；仅保留古文"
+  },
+  {
+   "id": "karma_ahan38",
+   "title": "中阿含经（卷38）",
+   "category": "佛教因缘",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "中阿含經/卷第 38"
+    ]
+   },
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "卷内含第152鹦鹉经；核对版本及经号"
   }
  ],
  "last_requested": "2026-12-07 16:30",
