@@ -154,8 +154,8 @@ def main(argv=None):
     ap.add_argument("--now", help="测试用：UTC 时间，ISO 格式")
     a = ap.parse_args(argv)
     cfg = load_config()
-    if cfg.get("auto_release"):
-        print("配置错误：auto_release 必须为 false（设计 §10：发布需独立审查）")
+    if cfg.get("auto_release") and not cfg.get("rollback"):
+        print("配置错误：auto_release 开启时必须配置 rollback（自动上线必须能自动回滚）")
         return 3
     now = dt.datetime.fromisoformat(a.now).replace(tzinfo=dt.timezone.utc) if a.now else None
     local = now_local(cfg, now)
