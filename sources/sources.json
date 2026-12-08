@@ -1245,6 +1245,68 @@
    "pages": {
     "search": "文殊師利菩薩及諸仙所說吉凶時日善惡宿曜經"
    }
+  },
+  {
+   "id": "karma_tang_old191",
+   "title": "旧唐书卷191（方伎）",
+   "pages": {
+    "list": [
+     "舊唐書/卷191"
+    ]
+   },
+   "author": "后晋·刘昫等",
+   "category": "术数史料",
+   "type": "wikisource",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "核对原典完整性；历史传记不等于预测准确率；鬼谷子原典与托名命书分开。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_tang_new204",
+   "title": "新唐书卷204（方技）",
+   "pages": {
+    "list": [
+     "新唐書/卷204"
+    ]
+   },
+   "author": "北宋·欧阳修、宋祁等",
+   "category": "术数史料",
+   "type": "wikisource",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "核对原典完整性；历史传记不等于预测准确率；鬼谷子原典与托名命书分开。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_lixuzhong_epitaph",
+   "title": "殿中侍御史李君墓志铭",
+   "pages": {
+    "list": [
+     "殿中侍御史李君墓誌銘"
+    ]
+   },
+   "author": "唐·韩愈",
+   "category": "术数史料",
+   "type": "wikisource",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "核对原典完整性；历史传记不等于预测准确率；鬼谷子原典与托名命书分开。",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "karma_guigu_original",
+   "title": "鬼谷子（纵横术原典）",
+   "pages": {
+    "search": "鬼谷子"
+   },
+   "author": "旧题鬼谷子",
+   "category": "术数史料",
+   "type": "wikisource",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "check": "核对原典完整性；历史传记不等于预测准确率；鬼谷子原典与托名命书分开。",
+   "added": "2026-12-08"
   }
  ],
  "last_requested": "2026-12-07 16:30",
