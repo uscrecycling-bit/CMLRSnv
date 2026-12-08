@@ -54,4 +54,4 @@ python -m pytest -q                         # 测试
 4. 解读时自动附上相关古籍原文。
 
 ## 独立研究领域：CMLRS-EIR
-与婚姻、财富、事业、子女并列。八字及综合 CLI 报告包含传统咸池符号；独立命令 `python -m yixue eir 甲子 丙寅 戊辰 壬子 癸酉`。研究状态，不推断实际性欲、性生活质量或吸引力，不修改稳定预测权重。参见 `knowledge/eir_research.md`。
+与婚姻、财富、事业、子女并列。`python -m yixue eir 甲子 丙寅 戊辰 壬子 [癸酉] [男|女]`；双盘 `python -m yixue eir-dual A四柱 B四柱 [流年] [男 女]`。研究状态，不推断实际性欲、性生活质量、吸引力或忠诚，不修改稳定预测权重。参见 `knowledge/eir_research.md`。

@@ -25,12 +25,25 @@ def main(argv=None):
         print(__doc__)
         return
     cmd = a[0]
-    if cmd == "eir":
+    if cmd in ("eir", "eir-dual"):
         import json
-        from .model.eir import symbols
-        if len(a) not in (5, 6):
-            raise SystemExit("用法: python -m yixue eir 年柱 月柱 日柱 时柱 [流年]")
-        print(json.dumps(symbols(a[1:5], a[5] if len(a) == 6 else None), ensure_ascii=False, indent=2))
+        from .model import eir as EIR
+        args = [x for x in a[1:] if x not in ("男", "女")]
+        sexes = [x for x in a[1:] if x in ("男", "女")]
+        if cmd == "eir":
+            if len(args) not in (4, 5):
+                raise SystemExit("用法: python -m yixue eir 年柱 月柱 日柱 时柱 [流年] [男|女]")
+            out = {"单盘": EIR.single(args[:4], sexes[0] if sexes else None)}
+            if len(args) == 5:
+                out["流年"] = EIR.annual(args[:4], args[4], sexes[0] if sexes else None)
+        else:
+            if len(args) not in (8, 9):
+                raise SystemExit("用法: python -m yixue eir-dual A四柱 B四柱 [流年] [A性别 B性别]")
+            ga, gb = (sexes + [None, None])[:2]
+            out = {"双盘": EIR.compare(args[:4], args[4:8], ga, gb)}
+            if len(args) == 9:
+                out["同年引动"] = EIR.dual_annual(args[:4], args[4:8], args[8], ga, gb)
+        print(json.dumps(out, ensure_ascii=False, indent=1))
         return
     if cmd == "liuyao":
         from . import liuyao
@@ -77,10 +90,15 @@ def main(argv=None):
         this = datetime.now().year
         print()
         print(liunian.report(liunian.analyze(pil, pred.yongshen, bb.dayun, range(this - 1, this + 6), sex)))
-        from .model.eir import symbols
-        import json
-        print("\n## 亲密关系传统符号研究（非实际性欲预测）")
-        print(json.dumps(symbols(pil), ensure_ascii=False, indent=2))
+        from .model import eir as EIR
+        e = EIR.single(pil, sex)
+        print("\n## 情感与夫妻关系·传统符号（CMLRS-EIR，研究用；不推断真实性欲、吸引力或关系质量）")
+        sp = e["配偶星"]
+        print(f"配偶星：{sp['五行'] + '（透干 ' + str(sp['透干数']) + '，本气 ' + str(sp['本气数']) + '）' if sp else '性别不详'}；"
+              f"夫妻宫 {e['夫妻宫']['日支']}：{'、'.join(r['关系'] + r['符号'] for r in e['夫妻宫']['本盘关系']) or '本盘无刑冲合害'}")
+        print(f"咸池：{'；'.join(x['起'] + '见于' + x['见于'] for x in e['咸池']) or '无'}；"
+              f"红艳：{'各派一致' if e['红艳']['流派一致'] else '各派不一'} {e['红艳']['各派']}；日坐沐浴：{e['沐浴']['裸形']}")
+        print("（神煞类仅参考：滴天髓·女命章「咸池驿马半推详」。出处见 knowledge/eir_rules.json）")
         from . import hunyin, cite
         print()
         print(hunyin.report(hunyin.analyze(pil, bb.dayun, t.year, sex), pillars=pil))
