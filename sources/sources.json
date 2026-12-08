@@ -1257,7 +1257,7 @@
     "search": "太上感應篇"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "用户要求",
    "check": "因果报应",
    "added": "2026-12-08",
@@ -1433,9 +1433,10 @@
    "type": "kanripo",
    "repo": "KR1a0152",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-08"
   },
   {
    "id": "kr1a0015",
@@ -1445,9 +1446,10 @@
    "type": "kanripo",
    "repo": "KR1a0015",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-08"
   },
   {
    "id": "kr1a0069",
@@ -1457,9 +1459,10 @@
    "type": "kanripo",
    "repo": "KR1a0069",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-08"
   },
   {
    "id": "kr1a0148",
@@ -1469,9 +1472,10 @@
    "type": "kanripo",
    "repo": "KR1a0148",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-08"
   },
   {
    "id": "kr1a0045",
@@ -1668,6 +1672,246 @@
    "found_by": "Claude 检索",
    "check": "只有扫描图（上卷），需 OCR 后人工校对才能入库；另有日本国会图书馆《宋本三世相》影印本 info:ndljp/pid/2541771",
    "added": "2026-12-08"
+  },
+  {
+   "id": "kr1a0133",
+   "title": "周易觀彖",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0133",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0005",
+   "title": "陸氏易解",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0005",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0019",
+   "title": "吳園周易解",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0019",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0037",
+   "title": "楊氏易傳",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0037",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0108",
+   "title": "周易像象述",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0108",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0044",
+   "title": "易傳燈",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0044",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0073",
+   "title": "易源奧義",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0073",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0096",
+   "title": "周易辯錄",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0096",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0097",
+   "title": "易像鈔",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0097",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0098",
+   "title": "周易象旨決錄",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0098",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0138",
+   "title": "易圖明辨",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0138",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0162",
+   "title": "周易章句證異",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0162",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0003",
+   "title": "周易鄭康成註",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0003",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0048",
+   "title": "周易總義",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0048",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0063",
+   "title": "三易備遺",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0063",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0149",
+   "title": "易翼說",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0149",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0006",
+   "title": "周易註",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0006",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0020",
+   "title": "周易新講義",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0020",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0058",
+   "title": "周易輯聞",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0058",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0085",
+   "title": "易學變通",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0085",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
   }
  ],
  "last_requested": "2026-12-07 16:30",
