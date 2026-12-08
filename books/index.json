@@ -1090,5 +1090,55 @@
   "chars": 15487,
   "sha1": "720dac647c38b727f333af852d0f3919ed19ea8d",
   "added": "2026-12-08"
+ },
+ "太上感应篇": {
+  "file": "books/太上感应篇.md",
+  "category": "道教善书",
+  "author": "宋·佚名（托名太上老君）",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 1705,
+  "sha1": "db901291ad1e4828554887bcfc5e2f177db12e92",
+  "added": "2026-12-08"
+ },
+ "周易淺釋": {
+  "file": "books/周易淺釋.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0152",
+  "chars": 102118,
+  "sha1": "208e91d11c42c412db7ba322d236073be47a6ee1",
+  "added": "2026-12-08"
+ },
+ "東坡易傳": {
+  "file": "books/東坡易傳.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0015",
+  "chars": 78951,
+  "sha1": "fa803278f105948f8a6b6c71e4fbd171cffbeaec",
+  "added": "2026-12-08"
+ },
+ "易附錄纂註": {
+  "file": "books/易附錄纂註.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0069",
+  "chars": 218623,
+  "sha1": "1b1e3a6d62975e78d9e5c03441ea3066ff9903a4",
+  "added": "2026-12-08"
+ },
+ "易翼宗": {
+  "file": "books/易翼宗.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0148",
+  "chars": 96896,
+  "sha1": "e1a97740170240560ecd126fbd2d977ffce354c4",
+  "added": "2026-12-08"
  }
 }
