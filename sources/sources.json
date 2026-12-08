@@ -1242,7 +1242,7 @@
     "search": "了凡四訓"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "用户要求",
    "check": "带结局的命例：孔先生皇极数推命前半生应验，后行善改命",
    "added": "2026-12-08"
@@ -1260,7 +1260,9 @@
    "status": "待抓取",
    "found_by": "用户要求",
    "check": "因果报应",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "last_error": "The page you specified doesn't exist.",
+   "attempts": 1
   },
   {
    "id": "yinzhiwen",
@@ -1272,7 +1274,7 @@
     "search": "文昌帝君陰騭文"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "用户要求",
    "check": "积阴德改命",
    "added": "2026-12-08"
@@ -1290,7 +1292,9 @@
    "status": "待抓取",
    "found_by": "用户要求",
    "check": "前世今生；无法验证，只作文化知识，不进预测模型",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "sanshixiang",
@@ -1305,7 +1309,9 @@
    "status": "待抓取",
    "found_by": "用户要求",
    "check": "按生辰推前世今生来世；只作文化知识",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "chenggu_ge",
@@ -1320,7 +1326,9 @@
    "status": "待抓取",
    "found_by": "用户要求",
    "check": "称骨算命；只作文化知识",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "last_error": "维基文库找不到这本书",
+   "attempts": 1
   },
   {
    "id": "dizang_benyuan",
@@ -1332,7 +1340,7 @@
     "search": "地藏菩薩本願經"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "ChatGPT 书目（PR #15）",
    "check": "业报轮回；ChatGPT 书目 K01，链接已核",
    "added": "2026-12-08"
@@ -1351,7 +1359,7 @@
     ]
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "ChatGPT 书目（PR #15）",
    "check": "道教承负说；ChatGPT 书目 K03",
    "added": "2026-12-08"
@@ -1368,7 +1376,7 @@
     ]
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "ChatGPT 书目（PR #15）",
    "check": "前世今生感应故事；ChatGPT 书目 K06",
    "added": "2026-12-08"
@@ -1383,10 +1391,256 @@
     "search": "文殊師利菩薩及諸仙所說吉凶時日善惡宿曜經"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "ChatGPT 书目（PR #15）",
    "check": "本命宿、命业胎三九；可计算，ChatGPT 书目",
    "added": "2026-12-08"
+  },
+  {
+   "id": "ws_f9056f0f",
+   "title": "周易鄭康成註 (維基文庫點校本)",
+   "category": "易经",
+   "author": "",
+   "type": "wikisource",
+   "pages": {
+    "search": "周易鄭康成註 (維基文庫點校本)"
+   },
+   "license": "公有领域",
+   "status": "已入库",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "ws_de92566c",
+   "title": "新本鄭氏周易 (維基文庫點校本)",
+   "category": "易经",
+   "author": "",
+   "type": "wikisource",
+   "pages": {
+    "search": "新本鄭氏周易 (維基文庫點校本)"
+   },
+   "license": "公有领域",
+   "status": "已入库",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "kr1a0152",
+   "title": "周易淺釋",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0152",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0015",
+   "title": "東坡易傳",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0015",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0069",
+   "title": "易附錄纂註",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0069",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0148",
+   "title": "易翼宗",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0148",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0045",
+   "title": "易裨傳",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0045",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0053",
+   "title": "易象意言",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0053",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0056",
+   "title": "文公易說",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0056",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0110",
+   "title": "易象正",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0110",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0126",
+   "title": "仲氏易",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0126",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0111",
+   "title": "兒易內儀以",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0111",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0026",
+   "title": "易璇璣",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0026",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0080",
+   "title": "大易象數鈎深圖",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0080",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0156",
+   "title": "易漢學",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0156",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0170",
+   "title": "易緯坤靈圖",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0170",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0082",
+   "title": "周易集傳",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0082",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0092",
+   "title": "易經蒙引",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0092",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0103",
+   "title": "讀易述",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0103",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "kr1a0116",
+   "title": "日講易經解義",
+   "category": "易经",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR1a0116",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "discover",
+   "check": "自动发现，入库后核对内容与门类"
   }
  ],
  "last_requested": "2026-12-07 16:30",
