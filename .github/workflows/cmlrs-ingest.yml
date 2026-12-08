@@ -43,6 +43,7 @@ jobs:
       - name: 重建案例、知识库与成绩单
         run: |
           python scripts/build_kb.py
+          python scripts/learn_karma.py
           python scripts/build_cases.py
           python -m yixue.model.learn
           python -m yixue.model.learn_bazi

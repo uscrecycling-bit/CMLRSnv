@@ -1231,6 +1231,20 @@
    "found_by": "discover",
    "check": "自动发现，入库后核对内容与门类",
    "added": "2026-12-07"
+  },
+  {
+   "id": "karma_suyao",
+   "title": "宿曜经（术数部分）",
+   "category": "宿世命理",
+   "type": "wikisource",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "reference_url": "https://zh.wikisource.org/wiki/文殊師利菩薩及諸仙所說吉凶時日善惡宿曜經",
+   "check": "核对卷一、卷二及三九秘宿品；抓取后校验完整性，术数章节供研究。",
+   "added": "2026-12-08",
+   "pages": {
+    "search": "文殊師利菩薩及諸仙所說吉凶時日善惡宿曜經"
+   }
   }
  ],
  "last_requested": "2026-12-07 16:30",
