@@ -1010,5 +1010,15 @@
   "chars": 219181,
   "sha1": "2a2da5862076e834c660300035145f124500b447",
   "added": "2026-12-07"
+ },
+ "宿曜经（术数部分）": {
+  "file": "books/宿曜经-术数部分.md",
+  "category": "宿世命理",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 19181,
+  "sha1": "2231d9729bcd0f6d7e0241ed9c4c2ec9394c145f",
+  "added": "2026-12-08"
  }
 }
