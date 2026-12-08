@@ -1249,19 +1249,18 @@
   },
   {
    "id": "taishang_ganying",
-   "title": "太上感应篇（李昌龄注、郑清之赞）",
+   "title": "太上感应篇",
    "category": "道教善书",
    "author": "宋·佚名（托名太上老君）",
    "type": "wikisource",
    "pages": {
-    "prefix": "太上感應篇_(李昌齡註鄭清之讚)/"
+    "search": "太上感應篇"
    },
    "license": "公有领域",
    "status": "待抓取",
    "found_by": "用户要求",
    "check": "因果报应",
    "added": "2026-12-08",
-   "last_error": "The page you specified doesn't exist.",
    "attempts": 1
   },
   {
