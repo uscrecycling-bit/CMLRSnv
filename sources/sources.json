@@ -1231,6 +1231,162 @@
    "found_by": "discover",
    "check": "自动发现，入库后核对内容与门类",
    "added": "2026-12-07"
+  },
+  {
+   "id": "liaofan_sixun",
+   "title": "了凡四训",
+   "category": "道教善书",
+   "author": "明·袁黄",
+   "type": "wikisource",
+   "pages": {
+    "search": "了凡四訓"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "用户要求",
+   "check": "带结局的命例：孔先生皇极数推命前半生应验，后行善改命",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "taishang_ganying",
+   "title": "太上感应篇（李昌龄注、郑清之赞）",
+   "category": "道教善书",
+   "author": "宋·佚名（托名太上老君）",
+   "type": "wikisource",
+   "pages": {
+    "prefix": "太上感應篇_(李昌齡註鄭清之讚)/"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "用户要求",
+   "check": "因果报应",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "yinzhiwen",
+   "title": "文昌帝君阴骘文",
+   "category": "道教善书",
+   "author": "托名文昌帝君",
+   "type": "wikisource",
+   "pages": {
+    "search": "文昌帝君陰騭文"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "用户要求",
+   "check": "积阴德改命",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sanshi_yinguo",
+   "title": "三世因果经",
+   "category": "宿命因果",
+   "author": "托名佛说（民间经文）",
+   "type": "wikisource",
+   "pages": {
+    "search": "三世因果經"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "用户要求",
+   "check": "前世今生；无法验证，只作文化知识，不进预测模型",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sanshixiang",
+   "title": "三世相",
+   "category": "宿命因果",
+   "author": "托名鬼谷子 / 袁天罡",
+   "type": "wikisource",
+   "pages": {
+    "search": "三世相"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "用户要求",
+   "check": "按生辰推前世今生来世；只作文化知识",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "chenggu_ge",
+   "title": "袁天罡称骨歌",
+   "category": "宿命因果",
+   "author": "托名唐·袁天罡",
+   "type": "wikisource",
+   "pages": {
+    "search": "稱骨歌"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "用户要求",
+   "check": "称骨算命；只作文化知识",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "dizang_benyuan",
+   "title": "地藏菩萨本愿经",
+   "category": "宿命因果",
+   "author": "唐·实叉难陀译",
+   "type": "wikisource",
+   "pages": {
+    "search": "地藏菩薩本願經"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "ChatGPT 书目（PR #15）",
+   "check": "业报轮回；ChatGPT 书目 K01，链接已核",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "taiping_jing_chengfu",
+   "title": "太平经（承负诸篇）",
+   "category": "宿命因果",
+   "author": "东汉·佚名",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "太平經/02",
+     "太平經/05",
+     "太平經/07"
+    ]
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "ChatGPT 书目（PR #15）",
+   "check": "道教承负说；ChatGPT 书目 K03",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "fayuan_zhulin_113",
+   "title": "法苑珠林·卷一百一十三（引冥报记）",
+   "category": "宿命因果",
+   "author": "唐·道世",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "法苑珠林_(四部叢刊本)/卷第一百一十三"
+    ]
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "ChatGPT 书目（PR #15）",
+   "check": "前世今生感应故事；ChatGPT 书目 K06",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "xiuyao_jing",
+   "title": "宿曜经（文殊师利菩萨及诸仙所说吉凶时日善恶宿曜经）",
+   "category": "宿命因果",
+   "author": "唐·不空译",
+   "type": "wikisource",
+   "pages": {
+    "search": "文殊師利菩薩及諸仙所說吉凶時日善惡宿曜經"
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "ChatGPT 书目（PR #15）",
+   "check": "本命宿、命业胎三九；可计算，ChatGPT 书目",
+   "added": "2026-12-08"
   }
  ],
  "last_requested": "2026-12-07 16:30",
