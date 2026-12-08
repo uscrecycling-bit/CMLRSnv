@@ -35,6 +35,10 @@ def write(day: str) -> Path:
     L += ["", "## 候选与门禁", ""]
     L += [f"- {v['experiment_id']}：dev 提升 {v['dev_gain']:+.1%}，符号检验 p={v['sign_test_p']:.3f}，"
           f"n={v['dev_n']} → **{v['决定']}**" for v in (gate or [])] or ["- 今天没有候选实验"]
+    up = _j(runs / "upgrade.json")
+    if up:
+        L += [""] + [f"- 升级申请 {u['experiment_id']}：{'已自动开 PR，待人工批准' if u['open_pr'] else '未申请'}（{u['why']}）"
+                     for u in up]
     rules = _j(runs / "rules.json")
     if rules:
         L += ["", "## 规则研究", "", f"- 随机 {rules['charts']} 盘。",

@@ -19,6 +19,40 @@ def _liuyao(r):
 
 
 PREDICT = {"bazi_yongshen": _yongshen, "bazi_yun": _yun, "liuyao_jixiong": _liuyao}
+PARAM_TASKS = {"bazi_yongshen", "bazi_yun"}          # 八字模型可以带一组参数（learn_bazi.with_params）
+
+
+def model_params(entry):
+    """注册表条目里的参数文件（model_registry/params/*.json）；没有返回 None。"""
+    import json
+    from clpm.core.registry import ROOT as RR
+    for a in (entry or {}).get("artifacts", []):
+        if a.startswith("model_registry/params/"):
+            return json.loads((RR / a).read_text(encoding="utf-8"))["params"]
+    return None
+
+
+def predictor(task, entry=None):
+    """返回逐题判对错的函数。entry 为注册表条目（默认 = 该任务稳定版）；带参数的版本自动套用参数，用完恢复。"""
+    from clpm.core import registry as R
+    if entry is None:
+        try:
+            entry = R.stable(task)
+        except KeyError:
+            entry = None
+    params = model_params(entry) if task in PARAM_TASKS else None
+    base = PREDICT[task]
+    if not params:
+        return base
+    from yixue.model import learn_bazi as LB
+
+    def fn(r):
+        saved = LB.with_params(params)
+        try:
+            return base(r)
+        finally:
+            LB.restore(saved)
+    return fn
 LABEL = {"bazi_yongshen": "yongshen", "bazi_yun": "label", "bazi_wealth": "label", "liuyao_jixiong": "label"}
 
 
@@ -33,12 +67,13 @@ def wilson(k, n, z=1.96):
     return (round(max(0, c - h), 3), round(min(1, c + h), 3))
 
 
-def score(task, rows, train_rows):
+def score(task, rows, train_rows, entry=None):
     major = Counter(r[LABEL[task]] for r in train_rows).most_common(1)[0][0]
     out = {"n": len(rows), "majority_label": major}
     k = sum(r[LABEL[task]] == major for r in rows)
     out["majority"] = {"k": k, "acc": round(k / len(rows), 3) if rows else None, "ci95": wilson(k, len(rows))}
     if task in PREDICT:
-        k = sum(PREDICT[task](r) for r in rows)
+        f = predictor(task, entry)
+        k = sum(f(r) for r in rows)
         out["stable_model"] = {"k": k, "acc": round(k / len(rows), 3) if rows else None, "ci95": wilson(k, len(rows))}
     return out

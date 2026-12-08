@@ -145,7 +145,7 @@ def dev_exam(deadline):
 def errors(deadline):
     from clpm.benchmarks import tasks as T
     from clpm.core import data as D
-    wrong = {t: [r["id"] for r in D.load(t, ("dev",)) if not T.PREDICT[t](r)] for t in T.PREDICT}
+    wrong = {t: [r["id"] for r in D.load(t, ("dev",)) if not T.predictor(t)(r)] for t in T.PREDICT}
     save("errors", wrong)
     return "; ".join(f"{t} 错 {len(v)}" for t, v in wrong.items())
 
@@ -158,9 +158,13 @@ def candidates(deadline):
     from yixue.model import learn_bazi as LB
     train, dev = D.load("bazi_yun", ("train",)), D.load("bazi_yun", ("dev",))
 
+    from clpm.benchmarks import tasks as T
+    from clpm.core import registry as R
+
     def correct(rows):
         return [(("吉" if M.predict(r["bazi"], r["yun"]).dayun[0][1] >= 0 else "凶") == r["label"]) for r in rows]
-    base_dev = correct(dev)
+    stable_fn = T.predictor("bazi_yun")                    # 现任稳定版（可能已带参数）
+    base_dev = [stable_fn(r) for r in dev]
     best, best_acc = None, -1.0
     grid = [dict(strong_kewo=k, zhi=z, cong_strong=c, cong_weak=w) for k, z, c, w in itertools.product(
         [-0.5, 0.0, 0.4, 0.8], [1.0, 1.2, 1.5], [0.65, 0.75, 1.01], [-0.01, 0.2, 0.25])]
@@ -185,7 +189,7 @@ def candidates(deadline):
     exp = {"experiment_id": f"EXP-{today()}-bazi_yun-grid", "hypothesis": "八字大运参数网格（train 选参）能在 dev 上胜过稳定版",
            "git_sha": sha, "dataset_hash": MF.dataset_hash(),
            "split_hash": MF.files()["datasets/splits-v1.json"]["sha256"], "seed": 0,
-           "baseline": {"model": "bazi-v03@0.3", "dev_acc": sum(base_dev) / len(dev)},
+           "baseline": {"model": R.load()["stable"]["bazi_yun"], "dev_acc": sum(base_dev) / len(dev)},
            "metrics": {"params": best, "train_acc": best_acc, "dev_acc": sum(cand_dev) / len(dev), "dev_n": len(dev),
                        "candidate_only_right": a_only, "stable_only_right": b_only, "sign_test_p": sign_test(a_only, b_only)},
            "cost": 0, "status": "done", "task": "bazi_yun"}

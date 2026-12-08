@@ -103,3 +103,67 @@ jobs:
           git config user.email "cmlrs-bot@users.noreply.github.com"
           git commit -m "自主运行 $(TZ=America/New_York date +%F) $(TZ=America/New_York date +%H):00"
           git pull --rebase -q && git push
+
+  # 自动提出升级申请（不自动升级）：门禁通过的候选上一次封存考试；不比稳定版差才开 PR，合并 = 人工批准。
+  request:
+    needs: [run, commit]
+    if: always() && needs.run.result == 'success' && (needs.commit.result == 'success' || needs.commit.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0   # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt opencc-python-reimplemented
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333   # v8.0.2
+        with:
+          name: cmlrs-run-${{ github.run_id }}
+          path: _run
+      - name: 准备升级申请
+        id: up
+        run: |
+          mkdir -p reports/runs && cp -r _run/reports/runs/* reports/runs/ 2>/dev/null || true
+          DAY=$(ls reports/runs | sort | tail -1)
+          echo "day=$DAY" >> "$GITHUB_OUTPUT"
+          if [ -z "$DAY" ]; then echo "[]" > up.json; else python -m autonomous.upgrade --day "$DAY" > up.json; fi
+          cat up.json
+          echo "open=$(python -c "import json;print(int(any(u['open_pr'] for u in json.load(open('up.json')))))")" >> "$GITHUB_OUTPUT"
+      - name: 提交封存考试记录（无论是否申请，保证同一候选只考一次）
+        run: |
+          git config user.name "CMLRS 自主运行"
+          git config user.email "cmlrs-bot@users.noreply.github.com"
+          git stash push -q -- model_registry 2>/dev/null || true
+          git add benchmarks/sealed-log.jsonl 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            python -m pytest -q
+            git commit -qm "封存考试记录（升级申请）${{ steps.up.outputs.day }}"
+            git pull --rebase -q && git push
+          fi
+          git stash pop -q 2>/dev/null || true
+      - name: 开升级申请 PR
+        if: steps.up.outputs.open == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BR="auto-upgrade/${{ steps.up.outputs.day }}"
+          if git ls-remote --exit-code --heads origin "$BR" >/dev/null; then echo "今天的申请分支已存在，不覆盖"; exit 0; fi
+          git checkout -b "$BR"
+          git add model_registry
+          python -m pytest -q
+          git commit -qm "自动升级申请 ${{ steps.up.outputs.day }}（待人工批准）"
+          git push origin "$BR"
+          python -c "import json;print('\n\n---\n\n'.join(u['body'] for u in json.load(open('up.json')) if u['open_pr']))" > body.md
+          TITLE=$(python -c "import json;print('；'.join(u['title'] for u in json.load(open('up.json')) if u['open_pr']))")
+          if ! gh pr create --base main --head "$BR" --title "$TITLE" --body-file body.md; then
+            gh issue create --title "请批准：$TITLE" --body "系统已把升级改动推到分支 \`$BR\`，但仓库设置不允许 GitHub Actions 开 PR。请在 Settings → Actions → General 勾选「Allow GitHub Actions to create and approve pull requests」，或手动从该分支开 PR。
+
+          $(cat body.md)"
+          fi
