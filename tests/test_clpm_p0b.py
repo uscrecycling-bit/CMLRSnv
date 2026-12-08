@@ -124,8 +124,8 @@ def test_ziwei_rules_valid_and_three_valued_on_real_charts():
         for h in E.evaluate(rules, F.facts_from_chart(c)):
             seen[h.value].add(h.rule_id)
     assert "ZW-FU-01" not in seen[True]                 # 财荫夹印：安星法下排不出来
-    assert "ZW-FU-03" not in seen[True]                 # 天马未计算，不会被判成立
-    assert {"ZW-GUI-17", "ZW-PIN-01"} <= seen[None]     # 火星、空亡未计算 → 不知道
+    assert "ZW-PIN-01" in seen[True]                    # P1-A 补了截空 / 旬空后，空亡可判
+    assert "ZW-PIN-06" in seen[None]                    # 破军落在全书未论庙旺的宫 → 仍为「不知道」
     assert "ZW-GUI-09" in seen[True]
 
 

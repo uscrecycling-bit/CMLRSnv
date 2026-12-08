@@ -1,7 +1,7 @@
 """紫微斗数事实与谓词：把 yixue.ziwei 的盘变成规则引擎能问的事实。
 
-排盘目前**没有**天马、火星、铃星、地空、地劫、天刑、空亡（旬空 / 截空）——问到这些一律回答 None（不知道），
-不当作「没有」。庙旺用《全书》卷三（yixue/data/ziwei_brightness.json），书中未论的宫位也回答 None。
+P1-A 起排盘已有天马、火星、铃星、地劫、天空（后世称地空）、天刑、天姚、截空、旬空；
+「空亡」= 该宫有截空或旬空。仍未计算的星问到时回答 None（不知道），不当作「没有」。庙旺用《全书》卷三（yixue/data/ziwei_brightness.json），书中未论的宫位也回答 None。
 """
 import json
 from pathlib import Path
@@ -13,14 +13,20 @@ from .engine import predicate
 
 ROOT = Path(__file__).resolve().parents[2]
 BRIGHT = json.loads((ROOT / "yixue/data/ziwei_brightness.json").read_text(encoding="utf-8"))["stars"]
-NOT_COMPUTED = {"天马", "火星", "铃星", "地空", "地劫", "天刑", "天空", "空亡"}
+NOT_COMPUTED = set()                     # P1-A 已补齐规则用到的星；新规则用到未计算的星时加在这里
+ALIAS = {"地空": "天空"}                  # 全书作天空
 SHA = ("擎羊", "陀罗", "火星", "铃星")
 
 
 def facts_from_chart(c: "Z.Chart") -> dict:
     star_at = {s: b for b, ss in c.stars.items() for s in ss}
+    multi = {}
+    for b, ss in c.stars.items():
+        for s in ss:
+            if s in ("截空", "旬空"):
+                multi.setdefault(s, set()).add(b)
     pal = {name: b for b, name in c.palace_of.items()}
-    return {"star_at": star_at, "palace": pal, "shen": c.shen, "sihua": c.sihua, "ming": c.ming}
+    return {"star_at": star_at, "palace": pal, "shen": c.shen, "sihua": c.sihua, "ming": c.ming, "multi": multi}
 
 
 def _palace(f, name):
@@ -28,7 +34,9 @@ def _palace(f, name):
 
 
 def _where(f, star):
-    """星所在宫位序号；未计算的星返回 None（不知道）；已计算但盘上没有返回 -1。"""
+    """星所在宫位序号；未计算的星返回 None（不知道）；已计算但盘上没有返回 -1。
+    截空、旬空各占两宫，用「星在宫」判断（见 star_in）。"""
+    star = ALIAS.get(star, star)
     if star in NOT_COMPUTED:
         return None
     return f["star_at"].get(star, -1)
@@ -36,8 +44,11 @@ def _where(f, star):
 
 @predicate("星在宫")
 def star_in(f, star, palace):
+    p = _palace(f, palace)
+    if star == "空亡":                               # 截空或旬空落在该宫
+        return any(p in f["multi"].get(k, ()) for k in ("截空", "旬空"))
     w = _where(f, star)
-    return None if w is None else w == _palace(f, palace)
+    return None if w is None else w == p
 
 
 @predicate("星在地支")
@@ -104,8 +115,6 @@ def star_xian(f, star):
 
 @predicate("宫有煞星")
 def palace_has_sha(f, palace):
-    """擎羊、陀罗、火星、铃星任一在该宫。羊陀已算，火铃未算：羊陀在则 True；否则 None。"""
+    """擎羊、陀罗、火星、铃星任一在该宫（四杀）。"""
     p = _palace(f, palace)
-    if any(f["star_at"].get(s) == p for s in ("擎羊", "陀罗")):
-        return True
-    return None
+    return any(f["star_at"].get(s) == p for s in SHA)

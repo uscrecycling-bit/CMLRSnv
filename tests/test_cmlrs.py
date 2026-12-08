@@ -44,7 +44,7 @@ def test_ziwei_hand_checked_chart():
     assert (where["文昌"], where["文曲"]) == ("巳", "酉")
     assert c.sihua["太阳"] == "化禄" and c.sihua["天同"] == "化忌"
     assert c.daxian[c.ming] == (2, 11)
-    assert sum(len(v) for v in c.stars.values()) == 14 + 9
+    assert sum(len(v) for v in c.stars.values()) == 14 + 9 + 11 + 4   # P1-A 补 11 颗单星，截空、旬空各占两宫
 
 
 def test_ziwei_star_position_table():

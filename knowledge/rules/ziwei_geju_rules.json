@@ -159,8 +159,7 @@
    "weight": 1.0,
    "priority": 0,
    "status": "active",
-   "version": "0.1",
-   "说明": "天马未计算，恒为「不知道」。"
+   "version": "0.2"
   },
   {
    "rule_id": "ZW-FU-05",
@@ -264,8 +263,7 @@
    "weight": 1.0,
    "priority": 0,
    "status": "active",
-   "version": "0.1",
-   "说明": "空亡未计算：前提成立时结果为「不知道」。"
+   "version": "0.2"
   },
   {
    "rule_id": "ZW-GUI-02",
@@ -591,8 +589,7 @@
    "weight": 1.0,
    "priority": 0,
    "status": "active",
-   "version": "0.1",
-   "说明": "火星未计算，恒为「不知道」或「不成立」。"
+   "version": "0.2"
   },
   {
    "rule_id": "ZW-GUI-18",
@@ -1110,8 +1107,7 @@
    "weight": 1.0,
    "priority": 0,
    "status": "active",
-   "version": "0.1",
-   "说明": "空亡未计算。"
+   "version": "0.2"
   },
   {
    "rule_id": "ZW-PIN-05",
@@ -1300,6 +1296,40 @@
          ]
         }
        ]
+      },
+      {
+       "all": [
+        {
+         "pred": "星在宫",
+         "args": [
+          "火星",
+          "命宫"
+         ]
+        },
+        {
+         "pred": "星落陷",
+         "args": [
+          "火星"
+         ]
+        }
+       ]
+      },
+      {
+       "all": [
+        {
+         "pred": "星在宫",
+         "args": [
+          "铃星",
+          "命宫"
+         ]
+        },
+        {
+         "pred": "星落陷",
+         "args": [
+          "铃星"
+         ]
+        }
+       ]
       }
      ]
     }
@@ -1315,8 +1345,7 @@
    "weight": 1.0,
    "priority": 0,
    "status": "active",
-   "version": "0.1",
-   "说明": "火铃未计算：只有羊陀守命且陷时才能判「成立」。"
+   "version": "0.2"
   }
  ]
 }
