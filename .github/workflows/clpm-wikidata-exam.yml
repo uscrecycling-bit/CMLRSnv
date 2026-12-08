@@ -1,0 +1,40 @@
+# CLPM 维基数据考试：Wikidata（CC0）已故名人的结婚年、去世年。数据运行时下载，不入仓库；只提交汇总成绩单。
+# 与 SQRC / 中医系统无关。P0-C 编排器上线后改由编排器调度。
+name: CLPM 维基数据考试
+
+on:
+  schedule:
+    - cron: "23 8 * * 2"          # 每周二 UTC 8:23（美东凌晨 3:23）
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "最多取多少人"
+        default: "3000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cmlrs-write          # 与其他会提交的工作流串行，避免并发写冲突
+  cancel-in-progress: false
+
+jobs:
+  exam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 考试
+        run: python -m clpm.benchmarks.wikidata --limit "${{ inputs.limit || '3000' }}"
+      - name: 提交成绩单（只提交汇总）
+        run: |
+          git config user.name "CLPM 自动考试"
+          git config user.email "cmlrs-bot@users.noreply.github.com"
+          git add docs/模型成绩单-维基数据考试.md
+          if git diff --cached --quiet; then echo "没有变化"; exit 0; fi
+          git commit -m "维基数据考试 $(date -u +%F)"
+          git pull --rebase -q && git push
