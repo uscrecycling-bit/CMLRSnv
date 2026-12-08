@@ -1,0 +1,19 @@
+....................................F...                                 [100%]
+=================================== FAILURES ===================================
+_____________________________ test_registry_valid ______________________________
+
+    def test_registry_valid():
+        import json
+        reg = json.loads((Path(__file__).resolve().parent.parent / "sources/sources.json").read_text(encoding="utf-8"))
+        ids = [s["id"] for s in reg["sources"]]
+        assert len(ids) == len(set(ids))
+        for s in reg["sources"]:
+>           assert s["type"] in ingest.FETCH and s["license"] in reg["allowed_licenses"]
+E           AssertionError: assert ('reference' in {'wikisource': <function fetch_wikisource at 0x7f2357f642c0>, 'kanripo': <function fetch_kanripo at 0x7f2357f64360>})
+E            +  where {'wikisource': <function fetch_wikisource at 0x7f2357f642c0>, 'kanripo': <function fetch_kanripo at 0x7f2357f64360>} = ingest.FETCH
+
+tests/test_ingest.py:39: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_ingest.py::test_registry_valid - AssertionError: assert ('reference' in {'wikisource': <function fetch_wikisource at 0x7f2357f642c0>, 'kanripo': <function fetch_kanripo at 0x7f2357f64360>})
+ +  where {'wikisource': <function fetch_wikisource at 0x7f2357f642c0>, 'kanripo': <function fetch_kanripo at 0x7f2357f64360>} = ingest.FETCH
+1 failed, 39 passed in 2.47s
