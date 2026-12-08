@@ -17,28 +17,42 @@ ROOT = Path(__file__).resolve().parents[2]
 LOG = ROOT / "benchmarks" / "sealed-log.jsonl"
 
 
-def run(task: str, reason: str) -> dict:
+def times_seen(task: str, model_hash: str) -> int:
+    if not LOG.exists():
+        return 0
+    return sum(1 for x in LOG.read_text(encoding="utf-8").splitlines()
+               if json.loads(x).get("model_hash") == model_hash and json.loads(x)["task"] == task)
+
+
+def latest(task: str, model_hash: str):
+    """该模型在该任务上最近一次封存成绩（没有返回 None）。"""
+    if not LOG.exists():
+        return None
+    hits = [json.loads(x) for x in LOG.read_text(encoding="utf-8").splitlines()
+            if json.loads(x).get("model_hash") == model_hash and json.loads(x)["task"] == task]
+    return hits[-1] if hits else None
+
+
+def run(task: str, reason: str, entry: dict = None) -> dict:
+    """entry：要考的模型（注册表条目格式）；默认考该任务稳定版。候选模型还没登记时也可以考。"""
     sealed = D.load(task, ("sealed",), _token=D._SEALED_TOKEN)
     train = D.load(task, ("train",))
-    res = T.score(task, sealed, train)
-    try:
-        m = R.stable(task)
-        mid, mhash = f"{m['model_id']}@{m['version']}", m["artifact_hash"]
-    except KeyError:
-        mid, mhash = None, None
-    prior = 0
-    if LOG.exists():
-        prior = sum(1 for x in LOG.read_text(encoding="utf-8").splitlines()
-                    if json.loads(x).get("model_hash") == mhash and json.loads(x)["task"] == task)
+    if entry is None:
+        try:
+            entry = R.stable(task)
+        except KeyError:
+            entry = None
+    res = T.score(task, sealed, train, entry)
+    mid = f"{entry['model_id']}@{entry['version']}" if entry else None
+    mhash = entry["artifact_hash"] if entry else None
     sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-    entry = {"time": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "task": task,
-             "model": mid, "model_hash": mhash, "git_sha": sha, "reason": reason,
-             "times_this_model_seen_sealed": prior + 1, "result": res}
+    entry_log = {"time": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "task": task,
+                 "model": mid, "model_hash": mhash, "git_sha": sha, "reason": reason,
+                 "times_this_model_seen_sealed": times_seen(task, mhash) + 1, "result": res}
     LOG.parent.mkdir(exist_ok=True)
     with LOG.open("a", encoding="utf-8") as f:
-        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
-    return entry
-
+        f.write(json.dumps(entry_log, ensure_ascii=False) + "\n")
+    return entry_log
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
