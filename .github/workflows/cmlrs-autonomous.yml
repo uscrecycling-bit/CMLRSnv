@@ -58,7 +58,10 @@ jobs:
       - name: 打包改动
         id: diff
         run: |
-          git add -A books cases knowledge knowledge_graph datasets docs yixue/model sources inbox experiments reports/daily
+          # 只加已存在的路径：候选实验（16 点）、日报（22 点）没到点时 experiments/、reports/daily/ 还不存在
+          for p in books cases knowledge knowledge_graph datasets docs yixue/model sources inbox experiments reports/daily; do
+            if [ -e "$p" ]; then git add -A "$p"; fi
+          done
           git diff --cached --binary > changes.patch
           if [ -s changes.patch ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
