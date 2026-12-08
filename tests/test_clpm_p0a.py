@@ -78,7 +78,8 @@ def test_baseline_frozen_without_sealed():
 
 def test_independent_of_other_systems():
     bad = re.compile(r"SQRC|quant_lab|alpaca|APCA_|FINNHUB|TCM|中医|股票", re.I)
-    for f in list((ROOT / "clpm").rglob("*.py")) + list((ROOT / "schemas").glob("*.json")):
+    files = [f for d in ("clpm", "mathematics", "knowledge_graph") for f in (ROOT / d).rglob("*.py")]
+    for f in files + list((ROOT / "schemas").glob("*.json")):
         text = f.read_text(encoding="utf-8")
         hits = [m.group(0) for m in bad.finditer(text)]
         assert not hits or f.name == "__init__.py", (f, hits)   # __init__ 只写了「无交叉」声明
