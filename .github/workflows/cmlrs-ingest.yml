@@ -48,6 +48,7 @@ jobs:
           python -m yixue.model.learn_bazi
           python -m yixue.model.learn_wealth
           python -m clpm.core.splits --extend
+          python scripts/eir_research.py
       - name: 测试
         id: tests
         continue-on-error: true
