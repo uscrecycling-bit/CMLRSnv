@@ -1258,9 +1258,9 @@
    "category": "术数史料",
    "type": "wikisource",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "check": "核对原典完整性；历史传记不等于预测准确率；鬼谷子原典与托名命书分开。",
-   "added": "2026-12-08"
+   "added": "2026-12-09"
   },
   {
    "id": "karma_tang_new204",
@@ -1274,9 +1274,9 @@
    "category": "术数史料",
    "type": "wikisource",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "check": "核对原典完整性；历史传记不等于预测准确率；鬼谷子原典与托名命书分开。",
-   "added": "2026-12-08"
+   "added": "2026-12-09"
   },
   {
    "id": "karma_lixuzhong_epitaph",
@@ -1290,9 +1290,9 @@
    "category": "术数史料",
    "type": "wikisource",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "check": "核对原典完整性；历史传记不等于预测准确率；鬼谷子原典与托名命书分开。",
-   "added": "2026-12-08"
+   "added": "2026-12-09"
   },
   {
    "id": "karma_guigu_original",
@@ -1304,9 +1304,9 @@
    "category": "术数史料",
    "type": "wikisource",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "check": "核对原典完整性；历史传记不等于预测准确率；鬼谷子原典与托名命书分开。",
-   "added": "2026-12-08"
+   "added": "2026-12-09"
   },
   {
    "id": "liaofan_sixun",
@@ -1561,9 +1561,10 @@
    "type": "kanripo",
    "repo": "KR1a0045",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0053",
@@ -1573,9 +1574,10 @@
    "type": "kanripo",
    "repo": "KR1a0053",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0056",
@@ -1585,9 +1587,10 @@
    "type": "kanripo",
    "repo": "KR1a0056",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0110",
@@ -1597,9 +1600,10 @@
    "type": "kanripo",
    "repo": "KR1a0110",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0126",
@@ -1609,9 +1613,10 @@
    "type": "kanripo",
    "repo": "KR1a0126",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0111",
@@ -1621,9 +1626,10 @@
    "type": "kanripo",
    "repo": "KR1a0111",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0026",
@@ -1633,9 +1639,10 @@
    "type": "kanripo",
    "repo": "KR1a0026",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0080",
@@ -1645,9 +1652,10 @@
    "type": "kanripo",
    "repo": "KR1a0080",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0156",
@@ -1657,9 +1665,10 @@
    "type": "kanripo",
    "repo": "KR1a0156",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0170",
@@ -1669,9 +1678,10 @@
    "type": "kanripo",
    "repo": "KR1a0170",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0082",
@@ -1681,9 +1691,10 @@
    "type": "kanripo",
    "repo": "KR1a0082",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0092",
@@ -1693,9 +1704,10 @@
    "type": "kanripo",
    "repo": "KR1a0092",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0103",
@@ -1705,9 +1717,10 @@
    "type": "kanripo",
    "repo": "KR1a0103",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0116",
@@ -1717,9 +1730,10 @@
    "type": "kanripo",
    "repo": "KR1a0116",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "lunzhuan_wudao",
@@ -1731,10 +1745,10 @@
     "search": "佛說輪轉五道罪福報應經"
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude 检索",
    "check": "「天地万物各有宿缘」：今生贫富寿夭与前世行为的对应，正典，可替代三世因果经",
-   "added": "2026-12-08"
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0133",
@@ -1744,9 +1758,10 @@
    "type": "kanripo",
    "repo": "KR1a0133",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0005",
@@ -1756,9 +1771,10 @@
    "type": "kanripo",
    "repo": "KR1a0005",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0019",
@@ -1768,9 +1784,10 @@
    "type": "kanripo",
    "repo": "KR1a0019",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0037",
@@ -1780,9 +1797,10 @@
    "type": "kanripo",
    "repo": "KR1a0037",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0108",
@@ -1792,9 +1810,10 @@
    "type": "kanripo",
    "repo": "KR1a0108",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0044",
@@ -1804,9 +1823,10 @@
    "type": "kanripo",
    "repo": "KR1a0044",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0073",
@@ -1816,9 +1836,10 @@
    "type": "kanripo",
    "repo": "KR1a0073",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0096",
@@ -1828,9 +1849,10 @@
    "type": "kanripo",
    "repo": "KR1a0096",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0097",
@@ -1840,9 +1862,10 @@
    "type": "kanripo",
    "repo": "KR1a0097",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0098",
@@ -1852,9 +1875,10 @@
    "type": "kanripo",
    "repo": "KR1a0098",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0138",
@@ -1864,9 +1888,10 @@
    "type": "kanripo",
    "repo": "KR1a0138",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "discover",
-   "check": "自动发现，入库后核对内容与门类"
+   "check": "自动发现，入库后核对内容与门类",
+   "added": "2026-12-09"
   },
   {
    "id": "kr1a0162",
