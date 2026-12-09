@@ -127,3 +127,15 @@ def test_without_auto_release_only_opens_pr(tmp_path, monkeypatch):
     monkeypatch.setattr(U, "body", lambda *a: "说明")
     out = U.run("2026-12-09")
     assert out[0]["open_pr"] is True and "mode" not in out[0]
+
+
+def test_stable_reexamined_when_sealed_set_grew(tmp_path, monkeypatch):
+    _candidate_day(tmp_path, monkeypatch, True)
+    calls = []
+    monkeypatch.setattr(SL, "latest", lambda t, h: {"result": {**_res(0.5, 0.4), "n": 20}})
+    def run(task, reason, entry=None):
+        calls.append(reason)
+        return {"result": {**_res(0.6, 0.4), "n": 24}}
+    monkeypatch.setattr(SL, "run", run)
+    U.run("2026-12-09")
+    assert calls[-1] == "封存集扩充后稳定版对照重考"
