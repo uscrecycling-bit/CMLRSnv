@@ -137,6 +137,24 @@
       "origin": "ChatGPT公开研究方法摘要",
       "status": "unverified_research",
       "training_label": null
+    },
+    {
+      "id": "GPT-016",
+      "topic": "通根与从格",
+      "method": "对照基线与独立GPT判断：保留原始比例、藏干本气通根证据；本气通根作为从弱反证候选。",
+      "limit": "不等于身强；需考虑合化破根并用独立古籍案例检验。",
+      "origin": "ChatGPT独立研究方法摘要",
+      "status": "unverified_research",
+      "training_label": null
+    },
+    {
+      "id": "GPT-017",
+      "topic": "岁运评分复核",
+      "method": "逐项复算运干、运支与用神关系，保留原始权重及差异；测试阈值舍入、合冲与制化。",
+      "limit": "GPT手算也可能错误；不把意见当作真实结局。",
+      "origin": "ChatGPT独立研究方法摘要",
+      "status": "unverified_research",
+      "training_label": null
     }
   ]
 }
