@@ -143,6 +143,8 @@ def run(day: str) -> list:
         stable = R.stable(exp["task"])
         stab = SL.latest(exp["task"], stable["artifact_hash"]) or SL.run(exp["task"], "升级申请：现任稳定版对照")
         cand = SL.run(exp["task"], f"升级申请：{exp['experiment_id']}", entry)["result"]
+        if stab["result"].get("n") != cand.get("n"):     # 封存集扩充过：稳定版在同一批题上重考，才可比
+            stab = SL.run(exp["task"], "封存集扩充后稳定版对照重考")
         ok, why = decide(cand, stab["result"])
         rec = {"experiment_id": exp["experiment_id"], "open_pr": ok, "why": why,
                "branch": f"auto-upgrade/{exp['experiment_id']}",
