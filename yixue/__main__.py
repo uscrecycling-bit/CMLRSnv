@@ -8,6 +8,8 @@
   python -m yixue search 七杀 [书名]       # 古籍原文检索
   python -m yixue kb 调候 辛 子            # 知识库：调候 / 日时 / 格局 / 紫微 / 相法
   python -m yixue liuyao 明夷之小过 申 丙子 占出门   # 六爻排盘 + 模型预测（卦、月建、日辰、所问）
+  python -m yixue multi 1990-05-15 10:30 男 [经度]    # 多方法分析：扶抑、调候、格局、神煞、各法看大运（不投票）
+  python -m yixue multi 丁卯 己酉 甲子 庚午           # 直接给四柱（不排大运）
 """
 import sys
 from datetime import datetime
@@ -25,6 +27,16 @@ def main(argv=None):
         print(__doc__)
         return
     cmd = a[0]
+    if cmd == "multi":
+        from .model import multi as MU
+        if len(a) >= 4 and "-" in a[1]:
+            d = _dt(a[1], a[2])
+            lng = float(a[4]) if len(a) > 4 else None
+            b = bazi.paipan(d.year, d.month, d.day, d.hour, d.minute, gender=a[3], **({"lng": lng} if lng else {}))
+            print(MU.report(b.text.split(), [y for _, _, y in b.dayun]))
+        else:
+            print(MU.report(a[1:5]))
+        return
     if cmd in ("eir", "eir-dual"):
         import json
         from .model import eir as EIR
