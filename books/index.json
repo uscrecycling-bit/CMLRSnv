@@ -1020,5 +1020,135 @@
   "chars": 19181,
   "sha1": "2231d9729bcd0f6d7e0241ed9c4c2ec9394c145f",
   "added": "2026-12-08"
+ },
+ "了凡四训": {
+  "file": "books/了凡四训.md",
+  "category": "道教善书",
+  "author": "明·袁黄",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 11748,
+  "sha1": "6aa63577b93405206f82fc726f97cfb26f643b9b",
+  "added": "2026-12-08"
+ },
+ "文昌帝君阴骘文": {
+  "file": "books/文昌帝君阴骘文.md",
+  "category": "道教善书",
+  "author": "托名文昌帝君",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 890,
+  "sha1": "0e6a2e9b715f71302adb37beb0426f7bba4dff07",
+  "added": "2026-12-08"
+ },
+ "地藏菩萨本愿经": {
+  "file": "books/地藏菩萨本愿经.md",
+  "category": "宿命因果",
+  "author": "唐·实叉难陀译",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 22431,
+  "sha1": "6f4f78e784837ff00d1ffa4af770b3355ca630f7",
+  "added": "2026-12-08"
+ },
+ "太平经（承负诸篇）": {
+  "file": "books/太平经-承负诸篇.md",
+  "category": "宿命因果",
+  "author": "东汉·佚名",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 12498,
+  "sha1": "6d7abbff70a2781d2fd91e96ae022795fcd66264",
+  "added": "2026-12-08"
+ },
+ "法苑珠林·卷一百一十三（引冥报记）": {
+  "file": "books/法苑珠林卷一百一十三-引冥报记.md",
+  "category": "宿命因果",
+  "author": "唐·道世",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 9095,
+  "sha1": "1fffef85bb62e459bccf70485631a8ab7fad72d5",
+  "added": "2026-12-08"
+ },
+ "宿曜经（文殊师利菩萨及诸仙所说吉凶时日善恶宿曜经）": {
+  "file": "books/宿曜经-文殊师利菩萨及诸仙所说吉凶时日善恶宿曜经.md",
+  "category": "宿命因果",
+  "author": "唐·不空译",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 19181,
+  "sha1": "2231d9729bcd0f6d7e0241ed9c4c2ec9394c145f",
+  "added": "2026-12-08"
+ },
+ "周易鄭康成註 (維基文庫點校本)": {
+  "file": "books/周易鄭康成註-維基文庫點校本.md",
+  "category": "易经",
+  "author": "",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 11075,
+  "sha1": "f349b7dbdd69e22ccdae0ea28d2f282c061c246d",
+  "added": "2026-12-08"
+ },
+ "新本鄭氏周易 (維基文庫點校本)": {
+  "file": "books/新本鄭氏周易-維基文庫點校本.md",
+  "category": "易经",
+  "author": "",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 15487,
+  "sha1": "720dac647c38b727f333af852d0f3919ed19ea8d",
+  "added": "2026-12-08"
+ },
+ "太上感应篇": {
+  "file": "books/太上感应篇.md",
+  "category": "道教善书",
+  "author": "宋·佚名（托名太上老君）",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 1705,
+  "sha1": "db901291ad1e4828554887bcfc5e2f177db12e92",
+  "added": "2026-12-08"
+ },
+ "周易淺釋": {
+  "file": "books/周易淺釋.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0152",
+  "chars": 102118,
+  "sha1": "208e91d11c42c412db7ba322d236073be47a6ee1",
+  "added": "2026-12-08"
+ },
+ "東坡易傳": {
+  "file": "books/東坡易傳.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0015",
+  "chars": 78951,
+  "sha1": "fa803278f105948f8a6b6c71e4fbd171cffbeaec",
+  "added": "2026-12-08"
+ },
+ "易附錄纂註": {
+  "file": "books/易附錄纂註.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0069",
+  "chars": 218623,
+  "sha1": "1b1e3a6d62975e78d9e5c03441ea3066ff9903a4",
+  "added": "2026-12-08"
+ },
+ "易翼宗": {
+  "file": "books/易翼宗.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0148",
+  "chars": 96896,
+  "sha1": "e1a97740170240560ecd126fbd2d977ffce354c4",
+  "added": "2026-12-08"
  }
 }
