@@ -1,0 +1,471 @@
+{
+  "gpt_count": 20,
+  "family_count": 7,
+  "promoted_rules": 0,
+  "fusion": {
+    "topics": {
+      "人生剧本": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "整合时间轴和传统主题，保持周易变化、个人选择与环境条件的区别。"
+        ],
+        "evidence": [
+          {
+            "topic": "人生剧本",
+            "value": "整合时间轴和传统主题，保持周易变化、个人选择与环境条件的区别。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-012",
+            "limit": "不得将主题写成确定命运。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "人生剧本多路径": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "将普通身弱、假从儿、从势及调候分别推演；按原局、大运、流年形成阶段主题，保留相反解释与未知项。"
+        ],
+        "evidence": [
+          {
+            "topic": "人生剧本多路径",
+            "value": "将普通身弱、假从儿、从势及调候分别推演；按原局、大运、流年形成阶段主题，保留相反解释与未知项。",
+            "source": "ChatGPT独立研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-LIFE-001",
+            "limit": "主题非已发生事件；起运和四柱须先独立核验。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "八字排盘": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "先核对公历、时区、节气、日界及真太阳时；边界保留候选盘。"
+        ],
+        "evidence": [
+          {
+            "topic": "八字排盘",
+            "value": "先核对公历、时区、节气、日界及真太阳时；边界保留候选盘。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-001",
+            "limit": "不以未经复核的四柱继续推演。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "六亲": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "偏财父、正印母，结合岁运、冲克衰旺；月为父母门户。"
+        ],
+        "evidence": [
+          {
+            "topic": "六亲",
+            "value": "偏财父、正印母，结合岁运、冲克衰旺；月为父母门户。",
+            "source": "books/渊海子平-维基文库本.md:[1070, 1086]",
+            "kind": "interpretation",
+            "rule_id": "FAM-P03"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "六亲父母": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "财印定位与年月宫位并列；任铁樵与通行偏财父正印母法分别记录。"
+        ],
+        "evidence": [
+          {
+            "topic": "六亲父母",
+            "value": "财印定位与年月宫位并列；任铁樵与通行偏财父正印母法分别记录。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-010",
+            "limit": "父星受冲不是父亲死亡；不可事后反推冒充预测。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "双人因缘": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "分别记录同类、生扶、互补、夫妻宫关系及跨盘合冲；区分恩缘、感情、合作和精神交流的传统取象。"
+        ],
+        "evidence": [
+          {
+            "topic": "双人因缘",
+            "value": "分别记录同类、生扶、互补、夫妻宫关系及跨盘合冲；区分恩缘、感情、合作和精神交流的传统取象。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-008",
+            "limit": "不能由命盘确定真人感情、缘分深浅或前世身份。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "喜用神": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "扶抑、调候、通关、病药及从格分别研究。"
+        ],
+        "evidence": [
+          {
+            "topic": "喜用神",
+            "value": "扶抑、调候、通关、病药及从格分别研究。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-003",
+            "limit": "不同取法冲突时保留分歧。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "婚姻": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "配偶星、夫妻宫、喜忌、岁运及紫微夫妻宫联合研究。"
+        ],
+        "evidence": [
+          {
+            "topic": "婚姻",
+            "value": "配偶星、夫妻宫、喜忌、岁运及紫微夫妻宫联合研究。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-007",
+            "limit": "区分认识、恋爱、结婚与关系变化。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "子女": {
+        "status": "解释分歧",
+        "computed": [],
+        "views": [
+          "原注以官星为主；任氏改以食伤为主，且随旺衰喜忌变通。两派不能混为一法。",
+          "官杀法、食伤法与紫微子女宫分别研究，记录文本差异。"
+        ],
+        "evidence": [
+          {
+            "topic": "子女",
+            "value": "官杀法、食伤法与紫微子女宫分别研究，记录文本差异。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-011",
+            "limit": "不将星曜数量等同真实子女数量或性别。"
+          },
+          {
+            "topic": "子女",
+            "value": "原注以官星为主；任氏改以食伤为主，且随旺衰喜忌变通。两派不能混为一法。",
+            "source": "books/滴天髓阐微.md:[5410, 5414]",
+            "kind": "interpretation",
+            "rule_id": "FAM-C01"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "子女性别": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "传统文本男命七杀为男正官为女，女命食神为男伤官为女。仅历史理论，未经验证。"
+        ],
+        "evidence": [
+          {
+            "topic": "子女性别",
+            "value": "传统文本男命七杀为男正官为女，女命食神为男伤官为女。仅历史理论，未经验证。",
+            "source": "books/渊海子平-维基文库本.md:[1070, 1076]",
+            "kind": "interpretation",
+            "rule_id": "FAM-C02"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "子女数量及男女": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "古文以子女宫本宫、对宫、三方四正及主辅星组合论子女数量、男女及先后；未证实预测能力。"
+        ],
+        "evidence": [
+          {
+            "topic": "子女数量及男女",
+            "value": "古文以子女宫本宫、对宫、三方四正及主辅星组合论子女数量、男女及先后；未证实预测能力。",
+            "source": "books/紫微斗数全书.md:[3088, 3103]",
+            "kind": "interpretation",
+            "rule_id": "FAM-C03"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "宿曜": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "三九关系保留双向方向、命业胎及历法来源。"
+        ],
+        "evidence": [
+          {
+            "topic": "宿曜",
+            "value": "三九关系保留双向方向、命业胎及历法来源。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-009",
+            "limit": "核对农历和闰月处理，不将荣亲等符号视为现实关系标签。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "岁运": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "原局、大运、流年联合分析，分别列出生扶、克泄、合冲刑害及反证。"
+        ],
+        "evidence": [
+          {
+            "topic": "岁运",
+            "value": "原局、大运、流年联合分析，分别列出生扶、克泄、合冲刑害及反证。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-005",
+            "limit": "合不等于化，齐支不等于成局。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "岁运评分复核": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "逐项复算运干、运支与用神关系，保留原始权重及差异；测试阈值舍入、合冲与制化。"
+        ],
+        "evidence": [
+          {
+            "topic": "岁运评分复核",
+            "value": "逐项复算运干、运支与用神关系，保留原始权重及差异；测试阈值舍入、合冲与制化。",
+            "source": "ChatGPT独立研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-017",
+            "limit": "GPT手算也可能错误；不把意见当作真实结局。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "旺衰": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "月令、透干、藏干、通根与生克制化分层；五行计数不是实际旺衰。"
+        ],
+        "evidence": [
+          {
+            "topic": "旺衰",
+            "value": "月令、透干、藏干、通根与生克制化分层；五行计数不是实际旺衰。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-002",
+            "limit": "检查不同流派与权重敏感性。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "模型纠错": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "保留失败、未知、反例和计算冲突；核实历法后才检查推理。"
+        ],
+        "evidence": [
+          {
+            "topic": "模型纠错",
+            "value": "保留失败、未知、反例和计算冲突；核实历法后才检查推理。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-013",
+            "limit": "已知结局的样本不能进入独立盲测。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "父亲": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "父星受制、旺衰及丙丁生助、庚申救应同参；古文列出离异不睦等不同解释，不能等同死亡。"
+        ],
+        "evidence": [
+          {
+            "topic": "父亲",
+            "value": "父星受制、旺衰及丙丁生助、庚申救应同参；古文列出离异不睦等不同解释，不能等同死亡。",
+            "source": "books/渊海子平-维基文库本.md:[1092, 1104]",
+            "kind": "interpretation",
+            "rule_id": "FAM-P04"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "父母": {
+        "status": "解释分歧",
+        "computed": [],
+        "views": [
+          "反对机械以财印分别定位父母，着重年月官印财、日时冲犯与全局喜忌。",
+          "财印与年月、喜神及全局大势同参，不可专论财印。"
+        ],
+        "evidence": [
+          {
+            "topic": "父母",
+            "value": "财印与年月、喜神及全局大势同参，不可专论财印。",
+            "source": "books/滴天髓阐微.md:[5560, 5562]",
+            "kind": "interpretation",
+            "rule_id": "FAM-P01"
+          },
+          {
+            "topic": "父母",
+            "value": "反对机械以财印分别定位父母，着重年月官印财、日时冲犯与全局喜忌。",
+            "source": "books/滴天髓阐微.md:[5564, 5564]",
+            "kind": "interpretation",
+            "rule_id": "FAM-P02"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "神煞": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "保留起查干支、命中位置、来源及流派；动态神煞使用原局锚点。"
+        ],
+        "evidence": [
+          {
+            "topic": "神煞",
+            "value": "保留起查干支、命中位置、来源及流派；动态神煞使用原局锚点。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-004",
+            "limit": "不以神煞单独确定事件。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "紫微斗数": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "核对农历、命身宫、五行局、主辅星、四化及大限；缺星明确标记。"
+        ],
+        "evidence": [
+          {
+            "topic": "紫微斗数",
+            "value": "核对农历、命身宫、五行局、主辅星、四化及大限；缺星明确标记。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-015",
+            "limit": "不得借用未计算的宫位冒充正式结果。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "自主学习": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "候选知识按来源、版本、内容去重，独立验证后进入正式规则。"
+        ],
+        "evidence": [
+          {
+            "topic": "自主学习",
+            "value": "候选知识按来源、版本、内容去重，独立验证后进入正式规则。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-014",
+            "limit": "GPT判断不是真值标签，不自动晋升。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "财印与三合岁运": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "对甲己合、亥卯未三合、子未害、偏印生扶分别记录条件、反证及相互作用；比较身弱与从格假设，不能直接把合视为化。"
+        ],
+        "evidence": [
+          {
+            "topic": "财印与三合岁运",
+            "value": "对甲己合、亥卯未三合、子未害、偏印生扶分别记录条件、反证及相互作用；比较身弱与从格假设，不能直接把合视为化。",
+            "source": "ChatGPT独立研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-LIFE-002",
+            "limit": "某步大运最佳仅是待检验假设，不保存真实个人生辰或命盘，不设真实结局标签。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "财富": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "分开研究财星、承财能力、食伤生财、财印关系和岁运变化。"
+        ],
+        "evidence": [
+          {
+            "topic": "财富",
+            "value": "分开研究财星、承财能力、食伤生财、财印关系和岁运变化。",
+            "source": "ChatGPT公开研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-006",
+            "limit": "不把传统符号等同实际财富或投资收益。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "财富等级研究": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "提出 S/A/B/C/D 五级候选分类，先分别评估财星、食伤生财、日主承财、制化及岁运；展示证据和冲突，不将等级对应资产金额。"
+        ],
+        "evidence": [
+          {
+            "topic": "财富等级研究",
+            "value": "提出 S/A/B/C/D 五级候选分类，先分别评估财星、食伤生财、日主承财、制化及岁运；展示证据和冲突，不将等级对应资产金额。",
+            "source": "ChatGPT独立研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-LIFE-003",
+            "limit": "等级尚无操作化阈值、独立验证或现实预测效度；不得当作正式评分或投资依据。"
+          }
+        ],
+        "prediction_probability": null
+      },
+      "通根与从格": {
+        "status": "仅研究假设",
+        "computed": [],
+        "views": [
+          "对照基线与独立GPT判断：保留原始比例、藏干本气通根证据；本气通根作为从弱反证候选。"
+        ],
+        "evidence": [
+          {
+            "topic": "通根与从格",
+            "value": "对照基线与独立GPT判断：保留原始比例、藏干本气通根证据；本气通根作为从弱反证候选。",
+            "source": "ChatGPT独立研究方法摘要",
+            "kind": "hypothesis",
+            "rule_id": "GPT-016",
+            "limit": "不等于身强；需考虑合化破根并用独立古籍案例检验。"
+          }
+        ],
+        "prediction_probability": null
+      }
+    },
+    "notice": "传统术数，仅供学习研究，不作人生、医疗、投资决策依据。"
+  }
+}
