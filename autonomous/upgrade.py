@@ -22,22 +22,24 @@ from clpm.core import data as D
 from clpm.core import registry as R
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE_ARTIFACTS = {"bazi_yun": ["yixue/model/bazi_model.py", "yixue/model/rules_bazi.json", "yixue/bazi.py"]}
+BASE_ARTIFACTS = {task: ["yixue/model/bazi_model.py", "yixue/model/rules_bazi.json", "yixue/bazi.py"]
+                  for task in ("bazi_yun", "bazi_yongshen")}
 
 
 def candidate_entry(exp: dict) -> dict:
     """把实验变成一个（尚未登记的）注册表条目；参数写成文件，算进产物哈希。"""
     task = exp["task"]
-    pfile = f"model_registry/params/{exp['experiment_id']}.json"
+    params = exp["metrics"]["params"]
+    key = hashlib.sha256(json.dumps(params, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    pfile = f"model_registry/params/{task}-{key}.json"
     p = ROOT / pfile
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps({"experiment_id": exp["experiment_id"], "task": task,
-                             "params": exp["metrics"]["params"]}, ensure_ascii=False, indent=1) + "\n",
+    p.write_text(json.dumps({"task": task, "params": params}, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                  encoding="utf-8")
     arts = BASE_ARTIFACTS[task] + [pfile]
     stable = R.stable(task)
     day = exp["experiment_id"].split("-")[1:4]
-    return {"model_id": f"{stable['model_id'].split('@')[0]}-tuned", "version": f"{stable['version']}-{''.join(day)}",
+    return {"model_id": f"{stable['model_id'].split('@')[0]}-tuned", "version": f"{stable['version']}-{''.join(day)}-{task}-{key[:10]}",
             "parent": f"{stable['model_id']}@{stable['version']}", "artifact_hash": R.artifact_hash(arts),
             "rule_hash": None, "experiment_id": exp["experiment_id"], "review": "自动升级申请，待人工批准（合并 PR）",
             "release_status": "released", "task": task, "entry": "yixue.model.learn_bazi:with_params",
@@ -136,6 +138,9 @@ def run(day: str) -> list:
         exp = exps[v["experiment_id"]]
         if exp.get("task") not in BASE_ARTIFACTS:
             continue
+        if R.load()["stable"].get(exp["task"]) != exp.get("baseline", {}).get("model"):
+            out.append({"experiment_id": exp["experiment_id"], "open_pr": False, "why": "基线已变化，重新训练后再考试"})
+            continue
         entry = candidate_entry(exp)
         if SL.times_seen(exp["task"], entry["artifact_hash"]) > 0:
             out.append({"experiment_id": exp["experiment_id"], "open_pr": False, "why": "该候选已上过封存考试，不重考"})
@@ -157,7 +162,8 @@ def run(day: str) -> list:
             apply_registry(entry)
             rec["body"] = body(exp, entry, cand, stab["result"], why)
         else:
-            (ROOT / entry["artifacts"][-1]).unlink(missing_ok=True)     # 不申请就不留参数文件
+            if not any(entry["artifacts"][-1] in m["artifacts"] for m in R.load()["models"]):
+                (ROOT / entry["artifacts"][-1]).unlink(missing_ok=True) # 不删除历史版本依赖
         out.append(rec)
     (ROOT / "reports" / "runs" / day).mkdir(parents=True, exist_ok=True)
     (ROOT / "reports" / "runs" / day / "upgrade.json").write_text(json.dumps(out, ensure_ascii=False, indent=1),

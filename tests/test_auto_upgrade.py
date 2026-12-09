@@ -101,7 +101,7 @@ def _candidate_day(tmp_path, monkeypatch, auto):
     (tmp_path / "experiments").mkdir()
     eid = "EXP-2026-12-09-bazi_yun-grid"
     (tmp_path / "reports/runs/2026-12-09/gate.json").write_text(json.dumps([{"experiment_id": eid, "决定": "待封存考试"}]))
-    (tmp_path / "experiments/log.jsonl").write_text(json.dumps({"experiment_id": eid, "task": "bazi_yun"}) + "\n")
+    (tmp_path / "experiments/log.jsonl").write_text(json.dumps({"experiment_id": eid, "task": "bazi_yun", "baseline": {"model": "bazi-v03@0.3"}}) + "\n")
     stable = {"model_id": "bazi-v03", "version": "0.3", "artifact_hash": "s", "release_status": "released"}
     f = _reg(tmp_path, monkeypatch, [stable], {"bazi_yun": "bazi-v03@0.3"})
     monkeypatch.setattr(U, "candidate_entry", lambda e: {"model_id": "bazi-v03-tuned", "version": "0.3-x",
@@ -139,3 +139,14 @@ def test_stable_reexamined_when_sealed_set_grew(tmp_path, monkeypatch):
     monkeypatch.setattr(SL, "run", run)
     U.run("2026-12-09")
     assert calls[-1] == "封存集扩充后稳定版对照重考"
+
+
+def test_missing_baseline_blocks_release(tmp_path, monkeypatch):
+    f = _candidate_day(tmp_path, monkeypatch, True)
+    p = tmp_path / "experiments/log.jsonl"
+    e = json.loads(p.read_text())
+    del e["baseline"]
+    p.write_text(json.dumps(e)+"\n")
+    out = U.run("2026-12-09")
+    assert not out[0]["open_pr"]
+    assert json.loads(f.read_text())["stable"]["bazi_yun"] == "bazi-v03@0.3"

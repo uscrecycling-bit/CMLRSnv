@@ -117,9 +117,10 @@ def rules(deadline):
     waiting = [k for k in never if cnt[k]["unknown"] > 0]           # 因缺星只能答「不知道」：补星后可能成立
     eir = sh(["scripts/eir_research.py"], deadline).strip().splitlines()[-1]     # EIR 候选原文（只抽取、待审）
     karma = sh(["scripts/learn_karma.py"], deadline).strip().splitlines()[-1]
+    ire = sh(["-m", "yixue.model.ire_research"], deadline).strip().splitlines()[-1]
     save("rules", {"charts": n, "counts": cnt, "never_true": never, "疑似排不出来": unreachable, "缺星待补": waiting,
-                   "EIR": eir, "Karma": karma})
-    return f"{n} 盘；疑似排不出来 {len(unreachable)} 条，缺星待补 {len(waiting)} 条；{eir}；{karma}"
+                   "EIR": eir, "Karma": karma, "IRE": ire})
+    return f"{n} 盘；疑似排不出来 {len(unreachable)} 条，缺星待补 {len(waiting)} 条；{eir}；{karma}；{ire}"
 
 
 TRAIN_INPUTS = ["cases/*.jsonl", "cases/*.json", "yixue/model/*.py", "yixue/model/rules_*.json"]
@@ -154,55 +155,38 @@ def errors(deadline):
 
 
 def candidates(deadline):
-    """白名单实验：八字大运参数网格，只在 train 上选，dev 上评；登记到 experiments/log.jsonl。"""
-    from clpm.core import data as D, manifest as MF
-    from mathematics.statistics import sign_test
-    from yixue.model import bazi_model as M
-    from yixue.model import learn_bazi as LB
-    train, dev = D.load("bazi_yun", ("train",)), D.load("bazi_yun", ("dev",))
-
+    """各已接入任务独立选参；覆盖报告包含未接入原因。"""
+    from clpm.core import data as D, manifest as MF, registry as R
     from clpm.benchmarks import tasks as T
-    from clpm.core import registry as R
-
-    def correct(rows):
-        return [(("吉" if M.predict(r["bazi"], r["yun"]).dayun[0][1] >= 0 else "凶") == r["label"]) for r in rows]
-    stable_fn = T.predictor("bazi_yun")                    # 现任稳定版（可能已带参数）
-    base_dev = [stable_fn(r) for r in dev]
-    best, best_acc = None, -1.0
-    grid = [dict(strong_kewo=k, zhi=z, cong_strong=c, cong_weak=w) for k, z, c, w in itertools.product(
-        [-0.5, 0.0, 0.4, 0.8], [1.0, 1.2, 1.5], [0.65, 0.75, 1.01], [-0.01, 0.2, 0.25])]
-    for p in grid:
-        if time.time() > deadline - 30:
-            break
-        saved = LB.with_params(p)
-        try:
-            acc = sum(correct(train)) / len(train)
-        finally:
-            LB.restore(saved)
-        if acc > best_acc + 1e-9:
-            best, best_acc = p, acc
-    saved = LB.with_params(best)
-    try:
-        cand_dev = correct(dev)
-    finally:
-        LB.restore(saved)
-    a_only = sum(c and not b for c, b in zip(cand_dev, base_dev))
-    b_only = sum(b and not c for c, b in zip(cand_dev, base_dev))
-    sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-    exp = {"experiment_id": f"EXP-{today()}-bazi_yun-grid", "hypothesis": "八字大运参数网格（train 选参）能在 dev 上胜过稳定版",
-           "git_sha": sha, "dataset_hash": MF.dataset_hash(),
-           "split_hash": MF.files()["datasets/splits-v1.json"]["sha256"], "seed": 0,
-           "baseline": {"model": R.load()["stable"]["bazi_yun"], "dev_acc": sum(base_dev) / len(dev)},
-           "metrics": {"params": best, "train_acc": best_acc, "dev_acc": sum(cand_dev) / len(dev), "dev_n": len(dev),
-                       "candidate_only_right": a_only, "stable_only_right": b_only, "sign_test_p": sign_test(a_only, b_only)},
-           "cost": 0, "status": "done", "task": "bazi_yun"}
+    from mathematics.statistics import sign_test
+    from . import evolution as EV
+    day = today()
     log = ROOT / "experiments" / "log.jsonl"
     log.parent.mkdir(exist_ok=True)
     lines = [x for x in (log.read_text(encoding="utf-8").splitlines() if log.exists() else [])
-             if json.loads(x)["experiment_id"] != exp["experiment_id"]]       # 同日重跑覆盖，幂等
-    log.write_text("\n".join(lines + [json.dumps(exp, ensure_ascii=False)]) + "\n", encoding="utf-8")
-    save("candidates", exp)
-    return f"候选 dev {exp['metrics']['dev_acc']:.0%} 对稳定版 {exp['baseline']['dev_acc']:.0%}"
+             if not (json.loads(x)["experiment_id"].startswith(f"EXP-{day}-")
+                     and json.loads(x).get("task") in EV.AUTO_TASKS)]
+    report = EV.coverage()
+    report["results"] = {}
+    sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+    for task in EV.AUTO_TASKS:
+        train, dev = D.load(task, ("train",)), D.load(task, ("dev",))
+        m = EV.select_candidate(task, train, dev, T.predictor(task), T.PREDICT[task], deadline-15, time.time)
+        if m is None:
+            report["results"][task] = {"status": "skipped", "reason": "空数据或时间不足"}
+            continue
+        base = m.pop("baseline_acc")
+        m["sign_test_p"] = sign_test(m["candidate_only_right"], m["stable_only_right"])
+        exp = {"experiment_id": f"EXP-{day}-{task}-grid", "hypothesis": "train选参、dev独立评估",
+               "git_sha": sha, "dataset_hash": MF.dataset_hash(),
+               "split_hash": MF.files()["datasets/splits-v1.json"]["sha256"], "seed": 0,
+               "baseline": {"model": R.load()["stable"][task], "dev_acc": base},
+               "metrics": m, "cost": 0, "status": "done", "task": task}
+        lines.append(json.dumps(exp, ensure_ascii=False))
+        report["results"][task] = exp
+    log.write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
+    save("candidates", report)
+    return "; ".join(f"{t}: {v.get('status')}" for t,v in report["results"].items())
 
 
 def review(deadline):
