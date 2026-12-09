@@ -7,13 +7,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = {
+    "周易变化": ("陰陽", "阴阳", "時位", "时位", "變則通", "变则通", "吉凶悔吝", "卦變", "卦变", "動爻", "动爻", "元會運世", "元会运世"),
     "三世命理": ("三世", "前生", "前世", "宿世", "来世", "來世"),
     "演禽": ("演禽", "禽星", "禽宿", "起禽", "二十八宿"),
     "宿曜": ("本命宿", "命宿", "業宿", "业宿", "胎宿", "三九", "安壞", "安坏", "榮親", "荣亲"),
     "紫微因缘": ("來因宮", "来因宫", "福德宮", "福德宫", "飛化", "飞化"),
     "八字合盘": ("六合", "三合", "三會", "三会", "刑沖", "刑冲", "十干合"),
 }
-TITLE_TERMS = ("演禽", "三世", "宿曜", "星平", "星學", "星学", "星命", "五行精紀",
+TITLE_TERMS = ("周易", "易傳", "易传", "皇極經世", "皇极经世", "焦氏易林", "梅花易數", "梅花易数", "了凡四訓", "了凡四训", "演禽", "三世", "宿曜", "星平", "星學", "星学", "星命", "五行精紀",
                "五行精纪", "玉匣", "紫微斗數", "紫微斗数", "三命通會", "三命通会",
                "淵海子平", "渊海子平", "滴天髓", "子平真詮", "子平真诠", "來因", "来因")
 LICENSES = {"公有领域", "CC BY-SA 4.0", "MIT"}
@@ -50,7 +51,7 @@ def scan(root):
                                        "section": section, "line": n, "topic": topic,
                                        "terms": found, "status": "待规则核对",
                                        "id": hashlib.sha256(f"{title}|{topic}|{section}|{n}|{line}".encode()).hexdigest()})
-    return {"version": "0.1", "scanned": scanned, "skipped": skipped,
+    return {"version": "0.2", "scanned": scanned, "skipped": skipped,
             "candidates": candidates, "candidate_count": len(candidates),
             "promoted_rules": 0, "past_life_prediction": None}
 
