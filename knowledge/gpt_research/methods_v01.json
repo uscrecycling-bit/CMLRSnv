@@ -137,6 +137,33 @@
       "origin": "ChatGPT公开研究方法摘要",
       "status": "unverified_research",
       "training_label": null
+    },
+    {
+      "id": "GPT-LIFE-001",
+      "topic": "人生剧本多路径",
+      "method": "将普通身弱、假从儿、从势及调候分别推演；按原局、大运、流年形成阶段主题，保留相反解释与未知项。",
+      "limit": "主题非已发生事件；起运和四柱须先独立核验。",
+      "origin": "ChatGPT独立研究方法摘要",
+      "status": "unverified_research",
+      "training_label": null
+    },
+    {
+      "id": "GPT-LIFE-002",
+      "topic": "财印与三合岁运",
+      "method": "对甲己合、亥卯未三合、子未害、偏印生扶分别记录条件、反证及相互作用；比较身弱与从格假设，不能直接把合视为化。",
+      "limit": "某步大运最佳仅是待检验假设，不保存真实个人生辰或命盘，不设真实结局标签。",
+      "origin": "ChatGPT独立研究方法摘要",
+      "status": "unverified_research",
+      "training_label": null
+    },
+    {
+      "id": "GPT-LIFE-003",
+      "topic": "财富等级研究",
+      "method": "提出 S/A/B/C/D 五级候选分类，先分别评估财星、食伤生财、日主承财、制化及岁运；展示证据和冲突，不将等级对应资产金额。",
+      "limit": "等级尚无操作化阈值、独立验证或现实预测效度；不得当作正式评分或投资依据。",
+      "origin": "ChatGPT独立研究方法摘要",
+      "status": "unverified_research",
+      "training_label": null
     }
   ]
 }
