@@ -34,7 +34,7 @@ def candidate_entry(exp: dict) -> dict:
     pfile = f"model_registry/params/{task}-{key}.json"
     p = ROOT / pfile
     p.parent.mkdir(parents=True, exist_ok=True)
-    p.write_text(json.dumps({"task": task, "params": params}, ensure_ascii=False, indent=1) + "\n",
+    p.write_text(json.dumps({"task": task, "params": params}, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                  encoding="utf-8")
     arts = BASE_ARTIFACTS[task] + [pfile]
     stable = R.stable(task)
@@ -138,7 +138,7 @@ def run(day: str) -> list:
         exp = exps[v["experiment_id"]]
         if exp.get("task") not in BASE_ARTIFACTS:
             continue
-        if R.load()["stable"].get(exp["task"]) != exp["baseline"]["model"]:
+        if R.load()["stable"].get(exp["task"]) != exp.get("baseline", {}).get("model"):
             out.append({"experiment_id": exp["experiment_id"], "open_pr": False, "why": "基线已变化，重新训练后再考试"})
             continue
         entry = candidate_entry(exp)
