@@ -117,9 +117,10 @@ def rules(deadline):
     waiting = [k for k in never if cnt[k]["unknown"] > 0]           # 因缺星只能答「不知道」：补星后可能成立
     eir = sh(["scripts/eir_research.py"], deadline).strip().splitlines()[-1]     # EIR 候选原文（只抽取、待审）
     karma = sh(["scripts/learn_karma.py"], deadline).strip().splitlines()[-1]
+    ire = sh(["-m", "yixue.model.ire_research"], deadline).strip().splitlines()[-1]
     save("rules", {"charts": n, "counts": cnt, "never_true": never, "疑似排不出来": unreachable, "缺星待补": waiting,
-                   "EIR": eir, "Karma": karma})
-    return f"{n} 盘；疑似排不出来 {len(unreachable)} 条，缺星待补 {len(waiting)} 条；{eir}；{karma}"
+                   "EIR": eir, "Karma": karma, "IRE": ire})
+    return f"{n} 盘；疑似排不出来 {len(unreachable)} 条，缺星待补 {len(waiting)} 条；{eir}；{karma}；{ire}"
 
 
 TRAIN_INPUTS = ["cases/*.jsonl", "cases/*.json", "yixue/model/*.py", "yixue/model/rules_*.json"]
