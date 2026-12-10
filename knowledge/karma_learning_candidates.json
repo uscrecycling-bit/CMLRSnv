@@ -50,6 +50,10 @@
       "sha256": "3a8e9750458ce1e7c3fe4b4576ebaceeb29d6c4c4496e24b2a183dfb00fd5f3a"
     },
     {
+      "title": "周易新講義",
+      "sha256": "1cbd5560679f16f900caa6b0fb3755b257481803b67934444b232738b8be9b91"
+    },
+    {
       "title": "周易本义",
       "sha256": "b283f83a6277abf152b1e0a735095331ea07adfd6c762107db1713d8c68efc7a"
     },
@@ -66,16 +70,36 @@
       "sha256": "2eebed6f3a05a535ae7375716717253bdc6f76e2d94c406d2375769896cb230e"
     },
     {
+      "title": "周易章句證異",
+      "sha256": "f7c14299d3ca4b6c8e8fdc806ed585e9da221c0911565cc37931a4a469633195"
+    },
+    {
+      "title": "周易總義",
+      "sha256": "2e522c25670ea3c0e45c29ed74524dcf2dfa176145be58763afb8246b8935d52"
+    },
+    {
       "title": "周易觀彖",
       "sha256": "36bf957496d847e938fec5d8b5e4f43d693c8a320be39fc6d677263038499e16"
+    },
+    {
+      "title": "周易註",
+      "sha256": "e242efd055a17779a8483dee50d2ad81997038d2b86976271250264febd6b519"
     },
     {
       "title": "周易象旨決錄",
       "sha256": "5c65ef4719cbf4d1702dbb7bd6633e007ded32ada847afc5bc94b64d0ea40cf2"
     },
     {
+      "title": "周易輯聞",
+      "sha256": "0bde904adf3fac5141f52be2ed72a31227e092e5611af37b34b8bee2ba1755ee"
+    },
+    {
       "title": "周易辯錄",
       "sha256": "35c075ebfab0bee1db43526ac67f2f3f24b991c792b596e741d15c68e18bc0e7"
+    },
+    {
+      "title": "周易鄭康成註",
+      "sha256": "d6849028e0717b1bc05189b8240589f60f14946da193574dfdda844003dcdbd1"
     },
     {
       "title": "周易鄭康成註 (維基文庫點校本)",
@@ -13897,6 +13921,90 @@
       "id": "79be8cb291efe953952e9c902f591a59143b51ab97296a03ba52001a36012191"
     },
     {
+      "title": "周易新講義",
+      "file": "books/周易新講義.md",
+      "section": "卷提要",
+      "line": 57,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "4d672986beedb7f956e16f41e81c271391774f42eb43554a6b5e0c115f8ebe66"
+    },
+    {
+      "title": "周易新講義",
+      "file": "books/周易新講義.md",
+      "section": "卷一",
+      "line": 339,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "fedf070baffc7333e06091eee19edfcfe989f726f9ef1222741597f62f8d2066"
+    },
+    {
+      "title": "周易新講義",
+      "file": "books/周易新講義.md",
+      "section": "卷一",
+      "line": 424,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "26495fde5ad6aa8006308fdf3880c530d49eff024c2020adce631667417e6524"
+    },
+    {
+      "title": "周易新講義",
+      "file": "books/周易新講義.md",
+      "section": "卷一",
+      "line": 499,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "25e4b8b034f816c6412152a4c5c9bccfe970be2febc12a9393a653ab0dfe2a59"
+    },
+    {
+      "title": "周易新講義",
+      "file": "books/周易新講義.md",
+      "section": "卷四",
+      "line": 2768,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "49b791ccf78057626a6ba391faf7b342cf86af0fd53323f625095b5d3b6672cf"
+    },
+    {
+      "title": "周易新講義",
+      "file": "books/周易新講義.md",
+      "section": "卷四",
+      "line": 2923,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "9be569073b6f2f04ae99be97c93159f8ab8d12966bb23520dbb03afb392c2264"
+    },
+    {
+      "title": "周易新講義",
+      "file": "books/周易新講義.md",
+      "section": "卷六",
+      "line": 4417,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "ec0b529e1c5f556999648063bd56dece877cd618d0dc09f061d1d9911f4025ee"
+    },
+    {
       "title": "周易本义",
       "file": "books/周易本义.md",
       "section": "卷提要",
@@ -16069,6 +16177,1170 @@
       "id": "c5c072131cad7d4c2071d9fb8986656ccb2f70b5433af8115cdadff5fa2bc077"
     },
     {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 137,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "e3f93e9a513ae49417db573718c4163151f20b489fee9e45d4d13f9af096a1cb"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 164,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "f63734f33d3147cce39d5c1beac60505d1094709d4f2aed2900f70e898497ba1"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 259,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "78bc3be6f220c42dfe51a0cef235ae0644d5fdb680db4e045757beafcba995ac"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 357,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "bde1a21ae7c5ad39d3c50332067342ed18d8507890563a74f8a667d4905c5eb3"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 474,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "ebd5652bb6b5ef185ed141922cfa290af60e5d75a43e4fa4810ac37f32b854cf"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 521,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "14c38449ddae473f277beb7f36ba46255a2ac81c127b6b6eb0955f2cb5ef6fba"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 523,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "d1d36ff41f5d4fa34040d0b143e217b8b2d5151d85778af5161e576e87077261"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 641,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "f796aa04bdf7b8c116e5351d763a966531848ea8b928d74e501dc5ed2db9450b"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 737,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "100897fa704f31cac42101251de154e3e95ab1fc1e953c97636470bff9072a25"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 960,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "cb9d334807b41ab1d57750d20d2d5c7bf6960220b99c182ec2204430b637f1ed"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 980,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "4c612e386b7c1e9f9119ae9d08d343f5d986d56053dd24de27cf56828d24919e"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 1073,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "b205a8ff5c1577fa4f07f00be004ad38ff58106588e4e83a8bcae323204df97a"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷一",
+      "line": 1106,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "fae2f8b7541072b9493277b3a133c9a2ebed9f4bb8d32e3ac7701fc25fe72cb4"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1173,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "0242c8afb006de3f8851e3dfef6f58254120355ca66886c71bedae3759a2a673"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1313,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "4109f9d112681797d96b6cf03c1d3b5cd178410afc516088250213ab277b338d"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1390,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "3f01245e317f6db1e27a27f0c0058ab945f86c6f21b6c5fed2febd2a484572e8"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1422,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "07e0284b42ba1ebcb0423877202ed064532749ea93853f293605d17ccb11c970"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1480,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "69b535acf5abb609e2ccf75fb8d3340225a437fed5ab0123baacb3d29705b3e0"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1491,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "8efeaed4e2b338564b6895e44987af96fe1ff570d0ed2bfb9dd88fbfa5a1b3ea"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1501,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "1546df2f9d26fcd316b69727dcea3b7b4f6d9e0aa01026418e365442f58410e2"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1516,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "c1303c57210c5d884fa142d1d61a65d885b96369ba49ec479668ed6fb6e4d079"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1556,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "46a910249cbc7ed21db62cfbe503034c7fc0e6249d5da6eb2151615fc8aae6c2"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1583,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "1a300ebadae1554a690f206cca8b132bdf0fd5e570ba41efe2cf3e81d442da28"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1626,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "9f56d5ef2160b117a4bb4958161805a1d7e11bf535c4de2e95b090728b6d3d0b"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1665,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "6ad579fff88f2bf072097aa896ed3d90b50473bb06eafa623fc0651a33fb7419"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1693,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "1f2ce305c143a018b4db75af276eefc80789a6206bdf201a90c26f88377fa918"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1760,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "b3f326aa942450aedde338649ee290573ac74069f8f003fc6367f455da5d190f"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1786,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "38095520b26d1c0f4007162821dadddb265986311e53f51d0269192548a29642"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1804,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "fe88f218f0fd54f2ae3288895179a3a76cce820ee92375fd60bd9e79ae9d9662"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1926,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "c69f32a9d4b5e592c6e1e3f1c3a4d32036b4784806aa58b04e174f05e81f6101"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1944,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "e5bdfb887302007937fbda05adf654451a2f225c53489e33fd713939e1833596"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1966,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "028ec25b97e84b315ac8014b56d247d95d92dda6c04824defe5ed1fccc5d4807"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1969,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "b599266528b2c627c3bbede6e712a382f9d980c9eba1bc9965b903dff175221f"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 1990,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "4a26d21482ae3d463826eca01727fb2836c4ce5c89f3cc49ce1b586dccd53e4c"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 2019,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "6447b9561db4815d2b01206789a71e7b4d9ca5b9ca6d07fbba65cc6b1dafe579"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 2046,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "b42f254f7792ffd7b5bcb545f9e1cb237bd71ee96f7777a1360328937a71cbeb"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 2107,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "8be3bd835bc4cb1e2f282bbe9e28a036866a66d99c52d93167861dc39700863e"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 2128,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "97521bd7cadd2326c8fb894d328b99cf990164768176710c369a40d249864d24"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 2140,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "9b6700b2161635fef4cc3808d318be34ef4bc2ce95cd5b90601d3248dfd3027b"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 2154,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "cea568c9d4a2cafd8f40199ed02f0e44906fdbc83278c443f1b87f572b69cd83"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 2181,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "09c7383de364ae5a72e78ca7da008f08e48e2704dbb4f770b9b1eae821e664c6"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷二",
+      "line": 2201,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "8bed0485ab35ac2da6029857c7d4b8048aadd575a73b8bab84970c3f5b8c9ce3"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2297,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "3a1df22e908e24f2faac2160a06b74a6eb518ddcc766f2a23f54940579de83bc"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2311,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "51cc5361e01be570061d7470bfb5a9ebc54f104e3596b2efacbb4b9cfa049749"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2314,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "ea7fd3adddc95a5734b14e4dffb4ef1a8c733b305a1a86c931d819fd3e9505f1"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2360,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "c0eeb14ffd914e2a8ff7998c004f914b803261a88c49896fa90d87f1d0d37e64"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2397,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "643724507fbf6a0619b5e619249a154fef64a29566d2a78789213c6380cb110c"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2426,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "4f0aa8762fcb0e6c4578a3e694fed40d9786c52f99299edefcdd211815941488"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2435,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "33e0bf4119876a61a5fead26535ad3aa436eca99a78fb4b412564b55f93e130e"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2442,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "a67956a6ad37a70fb8ef58bbcf08bbe571f8d9acb196e6607989469e27ab4158"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2454,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "bd09bb5573128dc6cc33f5a9e3538c1693154324080a0af7df730b28eb89b198"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷三",
+      "line": 2505,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "562646ae1420f13162ee9c3ff3a2af7cc9fc77915ca2576501ae766036e368eb"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2545,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "80fe4ebc68908c96e30d226f76ee4120c05bb3d63e71e7307b0e0865578a11bd"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2548,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "4c4a56b4fd11466441cc22cb7e5b68327fa93da6f45c08318278c6ae772b2d39"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2556,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "758dc6406211583bdf48138c1f6abc410d782fd70d7ebe8413752b4f9f8a6beb"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2567,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "ea819c4c7c7c501398e6577d8b7292ffff56d0ea94a7fae15b0484708e2b34cd"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2575,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "fa602824e13f25054a561b6affff9e0579ff387109b449a0b041ca7a1b5f0710"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2627,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "6a77062d9a94945a07af87f1f00cc0615a59df8bcae6955f72d88191a664e9f9"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2664,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "8f003327bef7bb7f13925692f92ea05e8cdad1646b5bf60fda618bfcf3273500"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2668,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "8b4b7104de93d1ef328671cffe48cb8af1b17627114ed1de255153b057548531"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2686,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "6fb28f4188cbe07db162f9ed2f27264aac3b7f7188da8daf52b6bcdebaac5e79"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2693,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "9227f2a80a49a4494bc0698b54f8f4b3ba620aa7483817d8b72bc186d77a44c1"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2705,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "9b45e9fdd5a2ff7cec40ef748e2c578db058a9cd815da5f3e117e4b6a16c4e04"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2726,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "71943ef1334c7b31d632c42e13a9b99bbef0a7bf5172ea5cb8bf751a25841ced"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2735,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "f5297c6d8255e520cc1580066b8900c8f09c09c1a1b6bb6f99549bbe009870b4"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2747,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "0a2d2ab67b5feb914773abd9f0022b1ba13d9bbe89e0792ec1791645eba926af"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷四",
+      "line": 2750,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "29c969714e4fe855d13ce9ec6e38bcb4636b356ce7916c731359a34ad8054221"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷五",
+      "line": 2895,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "aee7fa834a4b037d9d3d0a9898c2f649b62863804f0deb0c0a5d43e1b10b753c"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷五",
+      "line": 2953,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "5764e0be2952c8d88e3d0e90bff464f7410116b47f7cfa5c347bee4f247ceed3"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷六",
+      "line": 3370,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "4de9fd368c29e3cafe0f8130c9bf2030af8e91cef4db6806c029ec9a953bfab3"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷六",
+      "line": 3474,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "deb2ce763ad502d57ba5b675d9bf6355228bd4a62a7478322a028c929ef6da86"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷七",
+      "line": 3806,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "f6fef34fd788f9428ab1e0c415ec2b1e9a17636e2563588c352bf6b8de56641a"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷八",
+      "line": 4166,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "46d2286feaff8d2c161d3fa3ec66405a81e2cd176501a67fdf7c8d4941da44f7"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷八",
+      "line": 4225,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "8184ff9700ffbcb1cdcd505cb665f771b0e2cc6f876483963028ab13dcd32304"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷九",
+      "line": 4712,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "5e91b53ef2088233a969814d63b7290adda4d8645098998dd76ed2e21ee53663"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷九",
+      "line": 4730,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "b2fda807d355878fe7eb5be07ab421d044bcc7a331ca237bb13ea43f1cb139f9"
+    },
+    {
+      "title": "周易章句證異",
+      "file": "books/周易章句證異.md",
+      "section": "卷十二",
+      "line": 5212,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "d6a27ce9721f88fd92a0eaf47cc147bffec4fa1702ad4d72cf5f57bae40e6d14"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷一",
+      "line": 205,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "89bf8dedf63fad84be1acfc32940a76ade41d243a0b2d8bc1b755314d164661d"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷八",
+      "line": 3030,
+      "topic": "八字合盘",
+      "terms": [
+        "三合"
+      ],
+      "status": "待规则核对",
+      "id": "25976276c120ab0924519b7f29cfc50697bf7ae7060e9996a23e1d1a3bdf0335"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷八",
+      "line": 3071,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "b222649b7bcf43b2eba0117e87b2cc6befa0d3e66a7577dcd6fc6f815acca570"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十一",
+      "line": 4306,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "c1b6702c7259df9143af4d20125001d5e767fb24f7dcf207e459378a2bb12a3c"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十五",
+      "line": 5973,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "da0e2fde645c6895c8070ae436ff5051a2866d95d49e5b9611ac4db1c1687de7"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十五",
+      "line": 6144,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "5fc72a30025e691c2c585d75ddd158d9c9ab181ab661736d824611321746451c"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十六",
+      "line": 6396,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "ffb341795b50937ee0d392a13d209148aed9bfa564be7e66c6fb8b9fb63a3e7b"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十七",
+      "line": 6941,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "138918701c8884c34dd7d0440f321d9558f0a93ee2fecee8b57410a0d55f65eb"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十八",
+      "line": 7423,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "e1a4bd8302aa87c3ac6bb8e5a1eca351dd706df3520aba0f41362b130f8c7dad"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十八",
+      "line": 7430,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "293930a43113c51c19c00d953721106614affebf91743b529b806fc4ddfe27ac"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十八",
+      "line": 7439,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "e0f34f9616d46a4c52e929dfc3844ffd932642e445f75832f3a767af2ceb5d11"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十八",
+      "line": 7625,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "9e2a2a5e792490b96037aed824b8ea6c8d46eccf67e95679e8000d1c89e1e782"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十九",
+      "line": 7736,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "c97f49cd04249ba0dd84339472c31213fd0bbee1605fe1990e03dcccca21672f"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十九",
+      "line": 7788,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "ff745c0b1a7420b9a4bbee7564cde2b342f31d5eb5f602ced171b965826bf5a3"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷十九",
+      "line": 7994,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "396612bc27388f8117503e69937296179bda9215ebd0d347fc1ea5d6725a5503"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷二十",
+      "line": 8155,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "b4d5ed2687d9f1e65ad64e00c83caf2397478c102bb1517a83bb6ef6a0f7c48e"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷二十",
+      "line": 8160,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "7445b88f3c9d4ae358fd65aa87d6f875633de2cf36deb659cb62330937a181ea"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷二十",
+      "line": 8162,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "55e6219998ffbd3a9a9cb1f4458ac86e8cbd180825c2d93cde1c9dbc0d682d85"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷二十",
+      "line": 8181,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "ccf6519d9f1d286aa1206ea852667dd8b2460e13a662116200f5a16441a406b1"
+    },
+    {
+      "title": "周易總義",
+      "file": "books/周易總義.md",
+      "section": "卷二十",
+      "line": 8219,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "0420aea055fbeec29ba7a0e4897812963d367d7178891bf5986336f3ab9d8634"
+    },
+    {
       "title": "周易觀彖",
       "file": "books/周易觀彖.md",
       "section": "卷一",
@@ -16223,6 +17495,90 @@
       ],
       "status": "待规则核对",
       "id": "7e69041b24c25fdd431f43cb090088f3ef6cea6683e993f9c9149f52b282acb4"
+    },
+    {
+      "title": "周易註",
+      "file": "books/周易註.md",
+      "section": "卷5",
+      "line": 1283,
+      "topic": "八字合盘",
+      "terms": [
+        "三合"
+      ],
+      "status": "待规则核对",
+      "id": "5aaa7fa390822461a20dbe2d109b30726ccc2d3560645db483b8f1417e1d8eb3"
+    },
+    {
+      "title": "周易註",
+      "file": "books/周易註.md",
+      "section": "卷7",
+      "line": 1831,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "85e80e93433089f8ac67c8bd962be44b3deb3b2afcc133ff12b5c53843b81b3c"
+    },
+    {
+      "title": "周易註",
+      "file": "books/周易註.md",
+      "section": "卷7",
+      "line": 2005,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "b9d9dbf375404ff66f4511fe2cc4307c6c5f2a53c761373a4c67486b807c1709"
+    },
+    {
+      "title": "周易註",
+      "file": "books/周易註.md",
+      "section": "卷8",
+      "line": 2062,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "0871924353788746e09cdc329fafcbd1029b6eec1adc7bd46391d05e59448446"
+    },
+    {
+      "title": "周易註",
+      "file": "books/周易註.md",
+      "section": "卷10",
+      "line": 2478,
+      "topic": "八字合盘",
+      "terms": [
+        "六合"
+      ],
+      "status": "待规则核对",
+      "id": "3ea449481f173b8011a463d5ad1f07ddd00c895b2102209bb01468786592c3a4"
+    },
+    {
+      "title": "周易註",
+      "file": "books/周易註.md",
+      "section": "卷10",
+      "line": 2479,
+      "topic": "八字合盘",
+      "terms": [
+        "六合"
+      ],
+      "status": "待规则核对",
+      "id": "855f8941e435fa4e0f15f7a0ee029e8269b5462edfa50c11f6488e647f9dd740"
+    },
+    {
+      "title": "周易註",
+      "file": "books/周易註.md",
+      "section": "卷10",
+      "line": 2637,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "58cc4a132cf1ce35638c72a250249f42a77e9b2b1524af1064f412b94c5f89c7"
     },
     {
       "title": "周易象旨決錄",
@@ -17436,6 +18792,1494 @@
       ],
       "status": "待规则核对",
       "id": "7db3a9373c194ab8ab386760a84ec265d24150c32631a60b3a19d351f65481a8"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 109,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "9fe7533e473c7c00774f44bd81186473c9bf1de44e1b13dde8df303fc069b58f"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 288,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "e80c3efd63d755753f04abc20b47c8bf1b9cd5fedaac2a0075fac6da4cc48bde"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 300,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "7731486b4ae6cd9c56f217bba353d026ad8db28c77608f2e017d863e65d7745d"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 333,
+      "topic": "周易变化",
+      "terms": [
+        "動爻"
+      ],
+      "status": "待规则核对",
+      "id": "642f98b70194f76b9391f1bd2f6fdd56c3c0d2b697e4152398d737f767133aa3"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 508,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "bcd3aef8b2979737e1d58e6d95605e069581cc5251816995d6433e1b15712d34"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 519,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "56bdad22e41ac00085c5996c96392fb3520856307ba0e8aebcbae2cc9b7d15ca"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 521,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "c33e5dbdd4f2418343b58fd9e575d98994ab85da8174716b002e2f3a3a9c8f4c"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 693,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "5e58ad3005df86db64d93c3b41d7190561980b58c70e62223123906c7cd478ce"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 703,
+      "topic": "八字合盘",
+      "terms": [
+        "六合"
+      ],
+      "status": "待规则核对",
+      "id": "d83d97eb7c532c5390dba35fa4f00a69fff8f1ee5fe39a4a760990d4cff2d300"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 930,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "09e24f10c9576565be65253a7b60c9d6aef8def630f1a7afca5038968ab441a0"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 965,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "c568c06239a0b554027213b7aba36a2bff0d19a347afb56d72a8ede79fc7447a"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 968,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "5d1f4029c934ba4f749a29fbac2516a212c1aa148a05a8f0f64f5413b86ede4a"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 983,
+      "topic": "八字合盘",
+      "terms": [
+        "六合"
+      ],
+      "status": "待规则核对",
+      "id": "ce510f6d6ccc951a281390a0d810756c76b92437957969fd9681cc876b91542a"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1121,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "80af90033db130a1f69b59ef877b4cdee2c47a4d0627500959c607911be6214a"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1286,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "854450f76391a0169d9216809d761a7217d9a4aec116f1e6da7b38d73ae25a9a"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1316,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "16995a0022d030d753e66a7e7fd1172289d3ec5659a263df33e1c1810c805738"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1406,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "0a50de0158504b670240a0e176c17322c051a3f3644aea961aecf5385cce78e7"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1409,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "fdcf7afe69cbb55480d1f30a80f2d4059320fc87ee249911ef084d96a8c614d2"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1441,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "e7acfb263cf0241ceb2c57959e60f40d5f71c1b05ba1bc4f071c694b44641fec"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1533,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "757b69611de8f6555e14528a3f2095b7c7f8dad459c5ccc51a15c93fbbf799d4"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1557,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "96a2d6da92dafa3c70c4df998599561464bb63858b075697093f90fb01c04419"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1675,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "198057a30c2bba21a049e754a2a612edad72cdc48fd12d03e42a2a1f1dc5d5cd"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1817,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "46a7aba5e7ac1669bb0d2354878765a950086a31084ae82b3ff28a43f9b8be24"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1844,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "8de439557cea362413319b6ad2ca898c6d2c82aff74fab068375e3cbd0623d54"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1943,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "621cba1933544a7ac5ce473b9ca771b996658ac79e58d0cdd0455472657418ba"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1968,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "59aa2f413dc3f3837445a02dc409a866af7a44bc629347b3b84f9504ec98ba98"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷一上",
+      "line": 1970,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "3c702d5cbc2ff146a52da6e396d739bc5f962035805f14ef1537aab9116cd84b"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2084,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "2cd1da7fc66458149ce5ba8fbe9c9cd4e11b741482724c9db009eb4fdf5d9bae"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2095,
+      "topic": "八字合盘",
+      "terms": [
+        "六合"
+      ],
+      "status": "待规则核对",
+      "id": "3a5ecd23415bdd521b7ee32822e706cfa7c2698176c793bae39044c486943a00"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2280,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "09a4320c72edd9fe0820d5cf9499f96a6b519603a367cf608e116a3be69f3605"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2387,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "23da287ed75120d39e923d60149e0fdb7e08f36ceba5e528b134ddd8032723b4"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2519,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "aba20bc68be60ac88f8115a43304edab6ac6cb27e394137646a4fb5c23227675"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2567,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "0df659374265d54d2fbf13d44cf446dd7367af9be0d379247715acf76a3e6d47"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2636,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "7d389a2711c00aab6a89251d73b4128e804e52fb5ca4ab310ca737c28bfd83a2"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2767,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "e9a79e1db9f3514b0e64d3ecad96c30b6cc23403325d72407227ccdde7065a0e"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 2909,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "d118b7dd7ddb19777fbf036a0f840d68946742d134fb2ba427d2c8870b2d3c1b"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 3027,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "75f2ee8f4377022cf8eaf80390bf3ec1511f0096bd0169ec9b26cb7bd49ab975"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 3075,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "8132ea74b5aae28bdeb1b24c6a57ee228b832bfb5821e3e65acf9a77cc7e00a3"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 3180,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "b472dfd564d7414274f472580482dffec791378cfc89b771e8bfaf695baf4ff3"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 3315,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "b594b6b639753d883d9a360de9bb49121e5a04a92cbb4ca45d5851d88779589e"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 3445,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "b11e67a98fc5865046fd83d9bb6ba36edb3dd7269413e8ff52293dbca0f45ae6"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 3460,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "4c5308f73c65be723770b784d38e5644b84e4f2d7e5bf3df9403d720849cb65a"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷二",
+      "line": 3589,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "8c480efb2b264160909e0fdc142c6a30954642ea6475f67b07de3f008c3dc1d1"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 3724,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "242e976578d534451b2517f86100fb6c42a455e28852ae882b6512efec8f7b38"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 3859,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "b6a780fd2dd06472e6a9feae798a328367eb3c650f03032f8bc1ba6c55ae88f2"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 3923,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "036f0dc3cf2cf930dd6cdd0ca34875fa96ccd3cd0c8e19995eda875eeff406e3"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4020,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "f86e14a716ab4a1bcace8e412c657fab97aa943d3e26c41f9b24e6a278ac0a4f"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4036,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "e21145b05c7c695f4d73166fc9b9f3735eb589831df16bed63c52d02f4e3b865"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4123,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "b48ab96e70e0e6c06bc4cdecdb57de1a9faa44be5ea1b63f21d60effdc95f56f"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4269,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "cc54ff7fde6b4a87aba0cb0efede08fdc950e83e048ca2f12e649833669fa062"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4323,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "220a76dd53d8526645a9f1a6732e94a3dc20d1f4d200b0fb02a78a6711301178"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4410,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "cf030a05404f82c3c8c5c3b0504eb08f665f2cfd084451f02909b1c257b1f88e"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4544,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "e842f67e112af521f7dfa1df2353db1fef166ffe0fb16cbfe71babce77bbf380"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4617,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "a6327d784c65cba9a8cd99585e7f0bc9ad211438a0dd0517a1e9c32e56664ce2"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷三",
+      "line": 4693,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "0083626486aa4d7f1625d126f1e19db4c9a32330bf77214e0c08194698e8ec6f"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 4824,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "fa3f7150a81b68eb81934355ff1f8e0f92f477277cda2ebe2421d9b70ac11eef"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 4958,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "08d86d78d05a8ad1e70ac03d00dd0663b04f152dd15491d58af127be6b16339c"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 4968,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "44f3e08e4968d6fdb939c0db4c20b9a2f344a75edcdb01fc413e1df080d5f518"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5012,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "fc3353ab765e9573e6cfa389cf193042a9a4391e8bfb1c1ddb19615682e29e67"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5085,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "55c8898681b1c073c7f0a45215274992d2f56652fb21156a13fb713b995145b2"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5198,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "a93c90e13b99269065e44a2412a1a861414f40a7a7092c8ad342b770a72558d5"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5319,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "dc5b5027e2fd3b80cf00f38301c9dda164cc730cfac1d17ec301bbc27978e7da"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5325,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "40181bbc41b3877444c8301cadd80fc119b75c3818b4b1ab50cbf316084d0f59"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5373,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "54d6a594e15ebf29622ad5939f7889e19da8df6ae21103d16cc35b104e818fc3"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5466,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "347727d6fe2b7332fa8db33fe1fbc57d8c800bab9acbaf9a7176c38128d77caa"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5603,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "9c45576b612da6e611a71dcd8c936ce519bf13367800c5a988135ea4df1d471b"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5745,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "bb1ac37e76d2eaf02371d8e766243d22d7438d9b6b1eae0e2c90302173dad5a1"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5748,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "20bf5c504f82ea4fce5124b4097c9ae1db7a7dd5dc4309d4d8324c9ec848e334"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 5916,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "aacd1b8a3494e50fc9119b340e28d59d855703690c3300601e71be366a8991a8"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 6057,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "a18197f95b36aa66042902805ec8613bda43eae28bb33e157a3a8896d05064c6"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 6184,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "22011a9327f0cad6938aa17b92b542c855ee6e9d3c8fd1f875ab7b67786cc5dd"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 6203,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "70ad0b911d3e10cb5908cda3ef12c6f66000291db92e520bb0fdea2b7c608948"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷四",
+      "line": 6307,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "f491ea7dfbbd173a242d2b3d31e1702bf55cafddf4257e1b54b9e2fdc56c4fb6"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 6446,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "5f67e8d4c857903830cfdf4c42bfca9333b7eeb3d46343ddd911e8e283bb8875"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 6581,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "58a749ed25d75d92a4cc3591c6983b219df7c66beead840af950445a81f67ba1"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 6692,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "91e6936e47d21e3e93b799c3c4ee0ea12ff4afcc1914fbbf609f03d05f9609a6"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 6699,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "a8c75cc680df39979bde6b5def3dbdc65b2470a95d9b00c58a917750720caff9"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 6822,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "c429e4a5b40576cb38847c1e49ebe5cd4bf2ede0f431abeef6c952c78efd36b4"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 6826,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "2b25d066b314eddb8e3295061c9be5e434bcd1f24d785866f55882d6283b52bb"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 6924,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "b68c5290b7b9f8166691a5b3011ddf31fc032d29f7b8b38d912e1f6c799f32ae"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7061,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "2b18b8bc1d3a2bef1ed3918f1887c96314e5425935a0d6f1fd053fc37eeb14ec"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7184,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "621d8aa4084a503b9b4eb04f971bc6c4f6ad2aadbe154db1e73cfb127ff2cbf4"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7231,
+      "topic": "周易变化",
+      "terms": [
+        "變則通"
+      ],
+      "status": "待规则核对",
+      "id": "0c04527ffee8e0702219539e3de4d6ebeb833f2d798a40135261847c8ca6106d"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7333,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "6ee0ef29f4f2981467245c12447cc89b2a6fa5e736c05e89476f0389b76ec11b"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7390,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "bf401928429939656c4faffe0fe136e5599d7383603a6a7f20dc673d4e04dfe1"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7468,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "e327ae0a32d964559929acbda826abedc199e24d1f74425ba02ae38f4b1a6f54"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7599,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "e29df642ca50db5161da9758d9664c4675e4d4b9f9e456e743b44c1f9c2572b0"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7738,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "e1a3685de72484d7fad90f7cc5b67df73d6700eb6f00af5dd88ce68894dfdc7c"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷五",
+      "line": 7875,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "040b8a76831c2069f2c4ff48395b1d40c4f1e6bed9ce9339094acb95f640b5a1"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8014,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "ac863ae55efdee6374e86174d5e9c9ba8c1b9fa40d9131ead5b74b7ef06501bc"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8051,
+      "topic": "八字合盘",
+      "terms": [
+        "六合"
+      ],
+      "status": "待规则核对",
+      "id": "117bdc2a15799497afa62c16afd17d1b156c5389357d71e6a9c07761d8f25e55"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8150,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "7635a41c43a498034a862cce0c753dd996cbaa18c590a13eb904bdde9843f254"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8266,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "5ac96eb4dfb4ecadc91f9b5d5aee4e8d8ce656f1acf2efbb7d694a6f4388d700"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8371,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "d1920d3f52a3f4bbc81e925538f6bb8b80247c5d5bea3ed05a10d4541420ea57"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8476,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "dd403cd0a99a93b53683daf5efc59ca7f04c0499d21f151333855b782ea26930"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8588,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "e17f0a15959a5ab40f3d5f7dc3a0537db7fa0d347edfb9c075adffb55da8bfcc"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8716,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "f0bdbabf3b2fd5b111a5cb72f0e979ac72f979f0731c103cee54eeef624a1d00"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8863,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "bddebd913d62f5982bedb8c4c331faf7de62c9a085460398b6a31789498eb264"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8913,
+      "topic": "周易变化",
+      "terms": [
+        "動爻"
+      ],
+      "status": "待规则核对",
+      "id": "7a021712bd8ee9a03d3701b9d0046a26c174ea127a27233f1b85bcc54d6982ae"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 8926,
+      "topic": "周易变化",
+      "terms": [
+        "動爻"
+      ],
+      "status": "待规则核对",
+      "id": "fc552e824788436f205a27299f5f00c017d3f0d7328fb31d4737f39d79a15f37"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 9000,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "31f3574ce0cb030dd4e29744c0f90df98f8074ab5442796ec2d5f708abebbfe0"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 9068,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "79231dd61c070a01c3b9ba3d60810cedf4e8cece70d7bba12c73fd3384f7552b"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷六",
+      "line": 9122,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "105f92fdbe72f69d8ff843ae591d2e2d1957158e59321f152b1bdf886a37b6ec"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9458,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "4757f4d789a1cee9b6db50a279d4e06ae513eda86ec09d0adf316d109bf9dea2"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9460,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "cbcf3b2496c5699fb220c1b7bb0ae3b4e55e7778d9fbe3dfacfc01dbb22f6876"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9593,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "af6026137c01cac69915a11bd016a4a789e6bc5a14ed594da29d3598bd998942"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9717,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "dddae886b90d4365e04b27a5d99fb1dd02f71336a20eba8ebd98728bd3d3afe1"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9724,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "958228ec45555d4da934d5759790558265a01c3063cef3b80f21b3c3429f4d16"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9733,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "ade009f8a6d7a5217d1754f27765240f43c6564da19a5896b579973c55812b36"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9734,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "36ffb2edd640fa68752cbfc08d2045d38e4b6b9302e799dbad7338c6d9d0f3a9"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9738,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "a7ef76d8ff188f433445d76545c822ea46ed8338fabf628a1751f053a8779cc6"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9752,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "e7f8268512949e518b999874a449858b22306757bfb675c9bb8ea5dc459fae10"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9755,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "91d0b8e910d09450e5b3f2119e060323bd8b5ceebbb355e7fb950b99855e2c07"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9779,
+      "topic": "周易变化",
+      "terms": [
+        "時位"
+      ],
+      "status": "待规则核对",
+      "id": "b2eca4e7c58eb0cbd60020d9661bb9f8564218eb6a0a737ef4b747a67de40239"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9852,
+      "topic": "周易变化",
+      "terms": [
+        "吉凶悔吝"
+      ],
+      "status": "待规则核对",
+      "id": "7cc1a3df08a69f983bb672727413ccac4e289562f5ef188a85c154ff9f23ebb4"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9856,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "d66ee58a62055fb9f02346f123f3d6144b5bbb135fff9999c677fc684cecef81"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9857,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "9f15c8ba6d1bd2896823fa56f93f2561b74aae1326d70d411675d5dcc3c1e00e"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 9873,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "774326d1583f28467ccca2548863d2e9c1933f521303dc1a14069c1240a24d98"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 10209,
+      "topic": "宿曜",
+      "terms": [
+        "三九"
+      ],
+      "status": "待规则核对",
+      "id": "94752a523ad37ecc292c6d3d9f90d2c53334736ee84decdd97b8c0d920e1d14e"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷易雅易雅",
+      "line": 10209,
+      "topic": "八字合盘",
+      "terms": [
+        "六合"
+      ],
+      "status": "待规则核对",
+      "id": "b0c11e62730b8917826f9a171c5832a7b1bb286397ee473db497b68ee04758a7"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷筮宗筮宗",
+      "line": 10380,
+      "topic": "八字合盘",
+      "terms": [
+        "三合"
+      ],
+      "status": "待规则核对",
+      "id": "585b652579a53846b62e9a0c5b1fe1ea9f6109cdc57bb75de6b76454f2cf3945"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷筮宗筮宗",
+      "line": 10652,
+      "topic": "周易变化",
+      "terms": [
+        "動爻"
+      ],
+      "status": "待规则核对",
+      "id": "24df9969adb53d7755788de4c9c4ad78dcb278a5c8f553ec4df220f4cdfa92bc"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷筮宗筮宗",
+      "line": 10756,
+      "topic": "八字合盘",
+      "terms": [
+        "六合"
+      ],
+      "status": "待规则核对",
+      "id": "1589175dea9a2624f7d08f5b985a32e83938bbfc272adb80ba4b50a2e406d1a7"
+    },
+    {
+      "title": "周易輯聞",
+      "file": "books/周易輯聞.md",
+      "section": "卷筮宗筮宗",
+      "line": 11135,
+      "topic": "周易变化",
+      "terms": [
+        "卦變"
+      ],
+      "status": "待规则核对",
+      "id": "8e6a7237eb91f0732b5ed4dae88ba3ea484d0c5f850a466b5b8863fec0fc8568"
     },
     {
       "title": "周易辯錄",
@@ -33049,7 +35893,7 @@
       "id": "b8c0eff24d62bdd73ea21b1052b2dac6207958f8dcc949e249b6e9f049b04790"
     }
   ],
-  "candidate_count": 2726,
+  "candidate_count": 2961,
   "promoted_rules": 0,
   "past_life_prediction": null
 }

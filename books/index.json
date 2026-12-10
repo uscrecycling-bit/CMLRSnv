@@ -1450,5 +1450,105 @@
   "chars": 101810,
   "sha1": "87bf945b113c78e204586453adbbe665caf1526e",
   "added": "2026-12-09"
+ },
+ "周易章句證異": {
+  "file": "books/周易章句證異.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0162",
+  "chars": 87653,
+  "sha1": "b4a75d46df28da3de2acf826179a2f0a965d7b2c",
+  "added": "2026-12-10"
+ },
+ "周易鄭康成註": {
+  "file": "books/周易鄭康成註.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0003",
+  "chars": 8945,
+  "sha1": "878b8da1f11caec219099c3e1d95d9f083c32d38",
+  "added": "2026-12-10"
+ },
+ "周易總義": {
+  "file": "books/周易總義.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0048",
+  "chars": 124288,
+  "sha1": "29b182e54c840a72744bdf0597da19d1d32f4ed5",
+  "added": "2026-12-10"
+ },
+ "三易備遺": {
+  "file": "books/三易備遺.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0063",
+  "chars": 28006,
+  "sha1": "c4c4592da5b61f2e5d9515ce375bd4897d807fc7",
+  "added": "2026-12-10"
+ },
+ "易翼說": {
+  "file": "books/易翼說.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0149",
+  "chars": 112166,
+  "sha1": "48d2bfaa7b210cdbfea9991bafa1209cb2646eaa",
+  "added": "2026-12-10"
+ },
+ "周易註": {
+  "file": "books/周易註.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0006",
+  "chars": 72515,
+  "sha1": "8feb41ea9f86d7f153fb2b13103a7e72156c57e2",
+  "added": "2026-12-10"
+ },
+ "周易新講義": {
+  "file": "books/周易新講義.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0020",
+  "chars": 71253,
+  "sha1": "b34a99557b765fc15d87244af654fa3935e3b9e5",
+  "added": "2026-12-10"
+ },
+ "周易輯聞": {
+  "file": "books/周易輯聞.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0058",
+  "chars": 171758,
+  "sha1": "00abaaba3d3f4ef917b2e4b9ee0b97b48b7399da",
+  "added": "2026-12-10"
+ },
+ "易學變通": {
+  "file": "books/易學變通.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0085",
+  "chars": 38022,
+  "sha1": "169a5dc5322d5469c931609ff4790b2861f13e30",
+  "added": "2026-12-10"
+ },
+ "五行大义": {
+  "file": "books/五行大义.md",
+  "category": "八字",
+  "author": "隋·萧吉",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 66400,
+  "sha1": "3e68d6f78ebc541547a905c674f14dcc40368378",
+  "added": "2026-12-10"
  }
 }
