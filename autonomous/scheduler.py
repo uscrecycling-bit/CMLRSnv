@@ -1,7 +1,10 @@
 """CMLRS V2.0 自主运行编排器（设计 §8、§9、§10；P0-C）。
 
 由 GitHub Actions 每 2 小时触发一次（UTC cron），在程序里换算美东本地时间（自动处理夏令时）：
-- 当天到点、还没跑过的阶段按顺序补跑（漏跑、延迟都会补上）；当天已失败、重试用完的不再自动重跑，第二天重来；
+- 当天到点、还没跑过的阶段按顺序补跑（漏跑、延迟都会补上）；
+- 隔天补跑（2026-12-10）：GitHub 定时器常常一天只触发一两次，下午的候选 / 门槛 / 日报会跑不到。
+  每次 --due 先看前 catchup_days 天（默认 1）：那天有运行记录、但还有阶段没走完，就按那一天的日期把剩下的全部补完，
+  再跑今天到点的；补跑时阶段产物仍记在那一天（环境变量 CMLRS_DAY）；当天已失败、重试用完的不再自动重跑，第二天重来；
 - 同一天同一阶段只跑一次（run_id = 美东日期:阶段名，幂等）；
 - 依赖失败 → 本阶段记「blocked」不跑；依赖「跳过」视同成功；
 - 阶段可声明输入；输入哈希与上次成功时相同 → 记「skipped」（无新数据不跑昂贵训练）；
@@ -18,6 +21,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -166,6 +170,38 @@ def main(argv=None):
         print(f"  {s['hour']:02d}点 {s['name']:<11} {d:<8} {why}")
     if a.dry_run:
         return 0
+    worst = 0
+    if a.due:
+        for back in range(int(cfg.get("catchup_days", 1)), 0, -1):
+            day = (local.date() - dt.timedelta(days=back)).isoformat()
+            if not state_path(day).exists():
+                continue                          # 那天系统没运行过（或状态丢失）：不凭空补一整天
+            old = load_state(day)
+            end = local.replace(hour=23, minute=59) - dt.timedelta(days=back)
+            todo = [x for x in plan(cfg, old, end) if x[1] in ("run", "blocked")]
+            if todo:
+                print(f"补跑 {day}：")
+                for s, d, why in todo:
+                    print(f"  {s['hour']:02d}点 {s['name']:<11} {d:<8} {why}")
+                worst = max(worst, execute(cfg, old, todo))
+    print(f"今天 {st['date']}：")
+    return max(worst, execute(cfg, st, p))
+
+
+def execute(cfg, st, p):
+    """按计划跑某一天的阶段；阶段产物记在 st['date'] 那一天。"""
+    prev = os.environ.get("CMLRS_DAY")
+    os.environ["CMLRS_DAY"] = st["date"]
+    try:
+        return _execute(cfg, st, p)
+    finally:
+        if prev is None:
+            os.environ.pop("CMLRS_DAY", None)
+        else:
+            os.environ["CMLRS_DAY"] = prev
+
+
+def _execute(cfg, st, p):
     worst = 0
     for s, d, _ in p:
         if d == "blocked":

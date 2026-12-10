@@ -1,6 +1,7 @@
 {
  "说明": "CMLRS V2.0 自主运行配置。2026-12-08 用户决定：放手自动升级——候选过门槛→封存考试（只考一次）→不输稳定版且不输基准即自动上线；之后开发集变差自动回滚到上一版。研究任务不得改本文件。",
  "timezone": "America/New_York",
+ "catchup_days": 1,
  "api_budget_usd": 0,
  "auto_release": true,
  "max_retries": 2,
