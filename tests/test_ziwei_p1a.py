@@ -48,3 +48,10 @@ def test_liunian():
     assert l.sihua == {"太阴": "流年化禄", "天同": "流年化权", "天机": "流年化科", "巨门": "流年化忌"}
     assert ZHI[l.xiaoxian] == "巳" and l.palace_of[l.taisui] == "命宫"          # 虚岁 38 小限在巳
     assert ZHI[l.doujun] == "酉"          # 太岁未起正月逆至四月（辰），再从辰起子顺至巳时 → 酉
+
+
+def test_palace_stems_run_from_yin_to_chou():
+    """全书〈起五行寅例〉：甲己之岁起丙寅，顺排到丑：丙寅……乙亥、丙子、丁丑。"""
+    from yixue.ziwei import palace_stem
+    assert [palace_stem("甲", b) for b in (2, 11, 0, 1)] == ["丙", "乙", "丙", "丁"]
+    assert [palace_stem("丙", b) for b in (2, 0, 1)] == ["庚", "庚", "辛"]
