@@ -42,7 +42,7 @@ def test_cli_multi_with_birth_time(capsys):
     from yixue.__main__ import main
     main(["multi", "1990-05-15", "10:30", "男"])
     out = capsys.readouterr().out
-    assert "## 六、大运" in out and "## 三、格局" in out
+    assert "## 八、大运" in out and "## 三、格局" in out
 
 
 def test_geju_he_rules_follow_text():

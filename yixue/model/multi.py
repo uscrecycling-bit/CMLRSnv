@@ -13,6 +13,7 @@ from . import bazi_model as M
 from . import geju_zp as GZ
 from . import tiaohou as TH
 from . import bingyao as BY
+from . import congge as CG
 
 BENQI = dict(zip("子丑寅卯辰巳午未申酉戌亥", "癸己甲乙戊丙丁己庚辛戊壬"))
 CAT = GZ.CAT
@@ -85,7 +86,8 @@ def yun_views(pillars, yun: str, fy, th, gz) -> dict:
     tags = [("喜" if c in xi else "忌" if c in ji else "平") + WORD[c] for c in cats]
     v3 = "干" + tags[0] + "、支" + tags[1]
     v4 = "、".join(BY.analyze(pillars, [yun])["大运"][0]["看法"])
-    return {"运": yun, "扶抑": v1, "调候": v2, "格局": v3, "病药": v4}
+    v5 = "、".join(CG.mark(pillars, yun))
+    return {"运": yun, "扶抑": v1, "调候": v2, "格局": v3, "病药": v4, "从格通关": v5}
 
 
 def conflicts(fy, th) -> list:
@@ -105,6 +107,7 @@ def analyze(pillars, yuns=None) -> dict:
             "神煞": [{"神煞": x["name"], "位置": x["pillar"], "含义": x["meaning"], "出处": x["source"]} for x in ss],
             "大运": [yun_views(pillars, y, fy, th, gz) for y in (yuns or [])],
             "病药": BY.analyze(pillars),
+            "从格": CG.cong(pillars), "通关": CG.tongguan(pillars),
             "方法冲突": conflicts(fy, th) + BY.analyze(pillars)["与调候"],
             "说明": "各方法分开推理，不投票、不打分；综合判断留给人"}
 
@@ -120,11 +123,12 @@ def report(pillars, yuns=None) -> str:
          TH.report(a["四柱"]).replace("## 调候", "## 二、调候"), "",
          GZ.report(a["四柱"]).replace("## 格局", "## 三、格局"), "",
          BY.report(a["四柱"]).replace("## 病药", "## 四、病药"), "",
-         "## 五、神煞"]
+         CG.report(a["四柱"]).replace("## 从格", "## 五、从格").replace("## 通关", "## 六、通关"), "",
+         "## 七、神煞"]
     L += [f"- {x['神煞']}（{x['位置']}）：{x['含义']}〔{x['出处']}〕" for x in a["神煞"]]
     if a["大运"]:
-        L += ["", "## 六、大运（每种方法各自的看法）", "| 运 | 扶抑 | 调候 | 格局 | 病药 |", "|---|---|---|---|---|"]
-        L += [f"| {v['运']} | {v['扶抑']} | {v['调候']} | {v['格局']} | {v['病药']} |" for v in a["大运"]]
+        L += ["", "## 八、大运（每种方法各自的看法）", "| 运 | 扶抑 | 调候 | 格局 | 病药 | 从格通关 |", "|---|---|---|---|---|---|"]
+        L += [f"| {v['运']} | {v['扶抑']} | {v['调候']} | {v['格局']} | {v['病药']} | {v['从格通关']} |" for v in a["大运"]]
     L += ["", "## 方法之间的冲突"] + ([f"- {c}" for c in a["方法冲突"]] or ["- 未发现直接冲突"])
     L += ["", "_各方法分开推理，不投票、不打分；原文是古人经验，没有一种经过验证。_"]
     return "\n".join(L)
