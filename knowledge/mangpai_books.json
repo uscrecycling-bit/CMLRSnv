@@ -1,0 +1,137 @@
+{
+  "version": "0.1",
+  "date": "2026-12-10",
+  "related": "knowledge/mangpai_sources.json",
+  "note": "独立书目登记；禁止自动下载版权全文。仅在合法访问并核对具体章节后，另存独立研究摘要、证据和反例。不将目录视为已学习。",
+  "books": [
+    {
+      "id": "MP-B01",
+      "title": "段氏理象学——盲派命理研究",
+      "author": "段建业",
+      "isbn": "9787504474575",
+      "url": "https://se.zhangyue.com/book/detail?appId=20ef412e&bookId=13254315&bookType=1",
+      "topics": [
+        "做功",
+        "干支配置",
+        "制局",
+        "象法"
+      ],
+      "metadata_status": "已有目录线索，待独立复核",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B02",
+      "title": "命理珍宝",
+      "author": "段建业",
+      "url": "https://play.google.com/store/books/details?id=Sbx8EAAAQBAJ",
+      "topics": [
+        "宾主",
+        "干支虚实",
+        "应期",
+        "十神"
+      ],
+      "metadata_status": "已有目录线索，待独立复核",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B03",
+      "title": "盲派命理",
+      "author": "段建业",
+      "isbn": "9789810548766",
+      "url": "https://www.chinyuan.com.tw/all_book/more?id=1228",
+      "topics": [
+        "干支作用",
+        "盲派方法",
+        "命例"
+      ],
+      "metadata_status": "已有目录线索，待独立复核",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B04",
+      "title": "命理瑰宝",
+      "topics": [],
+      "metadata_status": "待核实版本与作者",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B05",
+      "title": "命理真诀导读·风集",
+      "topics": [],
+      "metadata_status": "待核实版本与作者",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B06",
+      "title": "命理真诀导读·火集",
+      "topics": [],
+      "metadata_status": "待核实版本与作者",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B07",
+      "title": "卜文命学合订本",
+      "topics": [],
+      "metadata_status": "待核实版本与作者",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B08",
+      "title": "盲师断命轶例集",
+      "topics": [],
+      "metadata_status": "待核实版本与作者",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B09",
+      "title": "命术轶闻",
+      "topics": [],
+      "metadata_status": "待核实版本与作者",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    },
+    {
+      "id": "MP-B10",
+      "title": "命理干支奥义",
+      "topics": [],
+      "metadata_status": "待核实版本与作者",
+      "rights": "未获全文转载许可",
+      "fulltext_status": "未获取",
+      "learning_status": "未学习正文",
+      "topics_status": "研究方向，非原书已核实规则"
+    }
+  ],
+  "additional_resources": [
+    {
+      "title": "牛派讲堂盲派资料入口",
+      "url": "https://www.shikongnengliang.online/blind-school",
+      "status": "待核来源、师承及许可"
+    }
+  ]
+}
