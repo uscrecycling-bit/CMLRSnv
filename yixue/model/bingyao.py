@@ -9,6 +9,8 @@
      枭神（偏印）≥2 且有食神，另记「枭神夺食」；
   3. 药按病的十神类取：印病用财克；比劫病用官杀克、食伤泄；官杀病用食伤制、印化；财病用比劫；食伤病用印；
   4. 助病 = 生病之五行（如土病时的火），提醒「不可太多」；
+     喜神 = 生药之五行（如木药时的水）；伤药 = 克药之五行（如木药时的金）。
+     喜神与病、助病同一五行时（泄药、化药常见）不另立喜神，明列出来；
   5. 列出大运、流年里带药或带助病之物的；与调候用神冲突时明列，不替人裁决。
 传统术数研究，没有经过验证。
 """
@@ -84,12 +86,29 @@ def analyze(pillars, yuns=None, years=None) -> dict:
         e0 = gan_wuxing(th[0])
         if e0 == zhu:
             conflict.append(f"调候首选{th[0]}（{e0}），但{e0}生{be}，在病药法里是助病之物：两法分歧，调候用一点即可")
+    XI, SHANG, xnote = [], [], []
+    for y in yao:
+        g = next(e for e, t in SHENG.items() if t == y["五行"])
+        k = next(e for e, t in KE.items() if t == y["五行"])
+        if g in (be, zhu):
+            xnote.append(f"生{y['五行']}药的是{g}，但{g}是{'病' if g == be else '助病'}：此药不另立喜神")
+        elif g not in XI:
+            XI.append(g)
+        if k not in SHANG:
+            SHANG.append(k)
+
     def mark(gz):
         es = [gan_wuxing(gz[0]), zhi_wuxing(gz[1])]
         tags = []
         for y in yao:
             if y["五行"] in es:
                 tags.append(f"带药{y['五行']}（{y['方式']}{bing}）")
+        for g in XI:
+            if g in es:
+                tags.append(f"喜神{g}（生药）")
+        for k in SHANG:
+            if k in es:
+                tags.append(f"伤药{k}")
         if be in es:
             tags.append(f"添病{be}")
         if zhu in es:
@@ -102,6 +121,9 @@ def analyze(pillars, yuns=None, years=None) -> dict:
             "助病": {"五行": zhu, "原局位置": present(zhu),
                      "提示": f"{zhu}生{be}，不可太多" + (f"；{zhu}又克日主{gan_wuxing(day)}，太多则一害两重"
                                                     if KE[zhu] == gan_wuxing(day) else "")},
+            "喜神": {"五行": XI, "原局位置": {g: present(g) for g in XI}, "备注": xnote,
+                     "提示": "生药之神，药得生则力足"},
+            "伤药": {"五行": SHANG, "原局位置": {k: present(k) for k in SHANG}, "提示": "克药之神，药被伤则病不去"},
             "与调候": conflict,
             "大运": [{"运": y, "看法": mark(y)} for y in (yuns or [])],
             "流年": [{"年": y, "看法": mark(y)} for y in (years or [])],
@@ -113,7 +135,10 @@ def report(pillars, yuns=None) -> str:
     L = [f"## 病药（神峰通考）：{a['强弱']}",
          f"- 病：{a['病']['十神']}（{a['病']['五行']}），在 {'、'.join(a['病']['原局位置']) or '藏干'}" + ("；" + "；".join(a["备注"]) if a["备注"] else ""),
          "- 药：" + "；".join(f"{y['十神']}（{y['五行']}）{y['方式']}病，原局{'、'.join(y['原局位置']) or '没有'}" for y in a["药"]),
-         f"- 助病：{a['助病']['五行']}（{a['助病']['提示']}）"]
+         f"- 助病：{a['助病']['五行']}（{a['助病']['提示']}）",
+         "- 喜神：" + ("、".join(f"{g}（原局{'、'.join(a['喜神']['原局位置'][g]) or '没有'}）" for g in a["喜神"]["五行"]) or "不另立")
+         + "，生药之神" + ("；" + "；".join(a["喜神"]["备注"]) if a["喜神"]["备注"] else ""),
+         "- 伤药：" + "、".join(f"{k}（原局{'、'.join(a['伤药']['原局位置'][k]) or '没有'}）" for k in a["伤药"]["五行"]) + "，克药之神"]
     L += [f"- 分歧：{c}" for c in a["与调候"]]
     if a["大运"]:
         L.append("- 大运：" + "；".join(f"{v['运']} {'、'.join(v['看法'])}" for v in a["大运"]))

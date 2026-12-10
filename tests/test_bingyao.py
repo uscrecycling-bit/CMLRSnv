@@ -32,3 +32,24 @@ def test_multi_report_has_bingyao_and_fixed_yinge():
     assert "病药" in a["大运"][0]
     assert "忌比劫" in a["大运"][0]["格局"]              # 印重身强：庚金比劫为忌
     assert "喜财" in a["大运"][1]["格局"]
+
+
+def test_xishen_and_shangyao():
+    a = BY.analyze(P, ["壬辰", "庚寅"])
+    assert a["喜神"]["五行"] == ["水"] and a["喜神"]["原局位置"]["水"]     # 木药，水生木
+    assert "金" in a["伤药"]["五行"]                                       # 金克木
+    yun = {v["运"]: v["看法"] for v in a["大运"]}
+    assert any("喜神水" in x for x in yun["壬辰"]) and any("伤药金" in x for x in yun["庚寅"])
+    assert "喜神" in BY.report(P)
+
+
+def test_xie_remedy_has_no_separate_xishen():
+    a = BY.analyze(["甲寅", "丙寅", "甲寅", "乙亥"])          # 虚拟：比劫成病
+    if a["病"]["十神"] == "比劫":
+        assert a["喜神"]["备注"]                                         # 食伤泄药由比劫生：不另立喜神
+
+
+def test_wushen_in_multi():
+    assert MU.wushen("木") == {"用神": "木", "喜神": "水", "忌神": "金", "仇神": "土", "闲神": "火"}
+    r = MU.report(P, ["壬辰"])
+    assert "五神：用神" in r
