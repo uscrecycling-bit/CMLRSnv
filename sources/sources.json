@@ -2030,6 +2030,430 @@
    "found_by": "Claude（#50）",
    "check": "五卷；论五行生死所、支干、相生相克、杂配、诸神，命理五行理论源头；入库后核对卷数",
    "added": "2026-12-10"
+  },
+  {
+   "id": "kr5c0254",
+   "title": "秘藏通玄变化六阴洞微遁甲真经",
+   "category": "奇门遁甲",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5c0254",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5c0270",
+   "title": "黄庭遁甲缘身经",
+   "category": "奇门遁甲",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5c0270",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5b0291",
+   "title": "黄帝太乙八门入式诀",
+   "category": "太乙",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5b0291",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5c0258",
+   "title": "太上六壬明鉴符阴经",
+   "category": "大六壬",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5c0258",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr3g0010",
+   "title": "皇极经世书解",
+   "category": "易学",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR3g0010",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5g0107",
+   "title": "四圣真君灵签",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5g0107",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5g0108",
+   "title": "玄真灵应宝签",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5g0108",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5g0109",
+   "title": "九天卫房圣母元君灵应宝签",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5g0109",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5g0110",
+   "title": "洪恩灵济真君灵签",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5g0110",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5g0111",
+   "title": "灵济真君注生堂灵签",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5g0111",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5g0112",
+   "title": "扶天广圣如意灵签",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5g0112",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5g0114",
+   "title": "护国嘉济江东王灵签",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5g0114",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5a0294",
+   "title": "黄帝宅经（道藏本）",
+   "category": "风水",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5a0294",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5a0299",
+   "title": "通占大象历星经",
+   "category": "天文占",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5a0299",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5g0134",
+   "title": "洞真太上八素真经占候入定妙诀",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5g0134",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5d0064",
+   "title": "灵棋本章正经（道藏本）",
+   "category": "占卜",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5d0064",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5d0055",
+   "title": "云笈七签",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5d0055",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5d0036",
+   "title": "真诰（陶弘景，上清 / 茅山）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5d0036",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5b0105",
+   "title": "登真隐诀（陶弘景，上清 / 茅山）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5b0105",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5h0032",
+   "title": "汉天师世家（正一）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5h0032",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5c0186",
+   "title": "正一法文天师教戒科经（正一）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5c0186",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5c0188",
+   "title": "正一威仪经（正一）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5c0188",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5e0055",
+   "title": "重阳全真集（王重阳，全真）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5e0055",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5e0058",
+   "title": "重阳真人金关玉锁诀（全真）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5e0058",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5e0060",
+   "title": "重阳真人授丹阳二十四诀（全真）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5e0060",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5a0245",
+   "title": "大丹直指（丘处机，全真）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5a0245",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "kr5d0080",
+   "title": "丹阳真人语录（全真）",
+   "category": "道教文献",
+   "author": "",
+   "type": "kanripo",
+   "repo": "KR5d0080",
+   "license": "CC BY-SA 4.0",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10 用户批准）",
+   "check": "入库后核对内容与门类"
+  },
+  {
+   "id": "yanbo_diaosou_ws",
+   "title": "烟波钓叟歌",
+   "category": "奇门遁甲",
+   "author": "明·罗通增删",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "煙波釣叟歌"
+    ]
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-10）",
+   "check": "奇门遁甲总诀"
+  },
+  {
+   "id": "qimen_tongzong",
+   "title": "奇门遁甲统宗",
+   "category": "奇门遁甲",
+   "author": "明",
+   "type": "wikisource",
+   "pages": {
+    "search": "奇门遁甲统宗"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-10）",
+   "check": "线索：普林斯顿大学藏清康熙抄本《遁甲奇门》十卷"
+  },
+  {
+   "id": "liuren_zhinan",
+   "title": "六壬指南",
+   "category": "大六壬",
+   "author": "明·陈公献",
+   "type": "wikisource",
+   "pages": {
+    "search": "六壬指南"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-10）",
+   "check": "待找有许可的电子全文或影印本"
+  },
+  {
+   "id": "daliuren_leiji",
+   "title": "大六壬类集",
+   "category": "大六壬",
+   "author": "",
+   "type": "wikisource",
+   "pages": {
+    "search": "大六壬类集"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-10）",
+   "check": "待找有许可的电子全文或影印本"
+  },
+  {
+   "id": "taiyi_tongzong",
+   "title": "太乙数统宗大全",
+   "category": "太乙",
+   "author": "",
+   "type": "wikisource",
+   "pages": {
+    "search": "太乙数统宗大全"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-10）",
+   "check": "待找有许可的电子全文或影印本"
+  },
+  {
+   "id": "cezi_midie",
+   "title": "测字秘牒",
+   "category": "占卜",
+   "author": "清·程省",
+   "type": "wikisource",
+   "pages": {
+    "search": "测字秘牒"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-10）",
+   "check": "待找有许可的电子全文或影印本"
+  },
+  {
+   "id": "shenxiang_shuijing",
+   "title": "神相水镜集",
+   "category": "相法",
+   "author": "",
+   "type": "wikisource",
+   "pages": {
+    "search": "神相水镜集"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-10）",
+   "check": "线索：故宫珍本丛刊第 424–425 册与麻衣人相编、精考演禽三世相法合刊"
   }
  ],
  "last_requested": "2026-12-07 16:30",
