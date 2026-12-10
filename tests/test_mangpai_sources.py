@@ -11,3 +11,10 @@ def test_registry_shape_and_anchors():
         assert len(lines) >= line
     doc = open("docs/盲派理论汇编.md", encoding="utf-8").read()
     assert all(s["id"] in doc for s in d["sources"])
+
+
+def test_no_conflict_markers_in_docs():
+    import glob
+    for f in glob.glob("docs/*.md"):
+        t = open(f, encoding="utf-8").read()
+        assert "\n<<<<<<< " not in t and "\n>>>>>>> " not in t, f
