@@ -222,12 +222,26 @@ def compare(a, b, gender_a=None, gender_b=None):
         "跨盘齐支": _groups([p[1] for _, p in ka], [p[1] for _, p in kb]),
         "日主": {"A": pa[2][0] + ea, "B": pb[2][0] + eb, "A对B": relation(ea, eb)},
         "配偶星互见": {"A配偶星": sa, "B日主五行": eb, "A配偶星即B日主": None if sa is None else sa == eb,
-                   "B配偶星": sb, "A日主五行": ea, "B配偶星即A日主": None if sb is None else sb == ea},
+                   "B配偶星": sb, "A日主五行": ea, "B配偶星即A日主": None if sb is None else sb == ea,
+                   "A配偶星在B盘": _whole(sa, kb), "B配偶星在A盘": _whole(sb, ka),
+                   "说明": "整盘：透干（日干不算）、地支本气、藏干分别计数；2026-12-09 用户指出只比日主会漏看"},
         "日支": {"A": pa[2][1], "B": pb[2][1],
                  "关系": [r["关系"] for r in rel if r["A位"] == "日" and r["B位"] == "日" and len(r["符号"]) == 2
                           and r["符号"][0] in ZHI]},
         "合化": "not_evaluated", **FORBIDDEN, "notice": NOTICE,
     }
+
+
+def _whole(elem, known):
+    """对方整个盘里有多少个 elem：透干（日干不算）、地支本气、藏干。"""
+    if elem is None:
+        return None
+    from ..common import load, zhi_wuxing
+    canon = {d["name"]: d["canggan"] for d in load("ganzhi")["dizhi"]}
+    tou = [f"{POS[i]}{p[0]}" for i, p in known if i != 2 and gan_wuxing(p[0]) == elem]
+    ben = [f"{POS[i]}{p[1]}" for i, p in known if zhi_wuxing(p[1]) == elem]
+    cang = [f"{POS[i]}{p[1]}藏{h}" for i, p in known for h in canon[p[1]][1:] if gan_wuxing(h) == elem]
+    return {"透干": tou, "本气": ben, "藏干": cang, "有": bool(tou or ben or cang)}
 
 
 def _count(rel):

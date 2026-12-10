@@ -12,6 +12,7 @@ from .. import shensha as SS
 from . import bazi_model as M
 from . import geju_zp as GZ
 from . import tiaohou as TH
+from . import bingyao as BY
 
 BENQI = dict(zip("子丑寅卯辰巳午未申酉戌亥", "癸己甲乙戊丙丁己庚辛戊壬"))
 CAT = GZ.CAT
@@ -56,10 +57,14 @@ def yun_views(pillars, yun: str, fy, th, gz) -> dict:
     # 格局：运干、运支的十神在本格取运里是喜是忌
     g = gz["格局"].replace("格", "")
     xi, ji, _ = YUN_XIJI.get(g, (set(), set(), ""))
+    if g in ("正印", "偏印") and "强" in fy["强弱"]:
+        # 印重身强：子平真诠「印多逢财而财透根轻」——喜财、食伤，忌印、比劫与生印的官杀（2026-12-09 修正）
+        xi, ji = {"财", "食", "伤"}, {"印", "枭", "比", "官", "煞"}
     cats = [CAT[shishen(day, yun[0])], CAT[shishen(day, BENQI[yun[1]])]]
     tags = [("喜" if c in xi else "忌" if c in ji else "平") + WORD[c] for c in cats]
     v3 = "干" + tags[0] + "、支" + tags[1]
-    return {"运": yun, "扶抑": v1, "调候": v2, "格局": v3}
+    v4 = "、".join(BY.analyze(pillars, [yun])["大运"][0]["看法"])
+    return {"运": yun, "扶抑": v1, "调候": v2, "格局": v3, "病药": v4}
 
 
 def conflicts(fy, th) -> list:
@@ -78,7 +83,8 @@ def analyze(pillars, yuns=None) -> dict:
     return {"四柱": pillars, "扶抑": fy, "调候": th, "格局": gz,
             "神煞": [{"神煞": x["name"], "位置": x["pillar"], "含义": x["meaning"], "出处": x["source"]} for x in ss],
             "大运": [yun_views(pillars, y, fy, th, gz) for y in (yuns or [])],
-            "方法冲突": conflicts(fy, th),
+            "病药": BY.analyze(pillars),
+            "方法冲突": conflicts(fy, th) + BY.analyze(pillars)["与调候"],
             "说明": "各方法分开推理，不投票、不打分；综合判断留给人"}
 
 
@@ -90,11 +96,12 @@ def report(pillars, yuns=None) -> str:
          f"- 喜：{'、'.join(fy['喜']) or '无'}；忌：{'、'.join(fy['忌']) or '无'}；用神：{fy['用神']}", "",
          TH.report(a["四柱"]).replace("## 调候", "## 二、调候"), "",
          GZ.report(a["四柱"]).replace("## 格局", "## 三、格局"), "",
-         "## 四、神煞"]
+         BY.report(a["四柱"]).replace("## 病药", "## 四、病药"), "",
+         "## 五、神煞"]
     L += [f"- {x['神煞']}（{x['位置']}）：{x['含义']}〔{x['出处']}〕" for x in a["神煞"]]
     if a["大运"]:
-        L += ["", "## 五、大运（每种方法各自的看法）", "| 运 | 扶抑 | 调候 | 格局 |", "|---|---|---|---|"]
-        L += [f"| {v['运']} | {v['扶抑']} | {v['调候']} | {v['格局']} |" for v in a["大运"]]
+        L += ["", "## 六、大运（每种方法各自的看法）", "| 运 | 扶抑 | 调候 | 格局 | 病药 |", "|---|---|---|---|---|"]
+        L += [f"| {v['运']} | {v['扶抑']} | {v['调候']} | {v['格局']} | {v['病药']} |" for v in a["大运"]]
     L += ["", "## 方法之间的冲突"] + ([f"- {c}" for c in a["方法冲突"]] or ["- 未发现直接冲突"])
     L += ["", "_各方法分开推理，不投票、不打分；原文是古人经验，没有一种经过验证。_"]
     return "\n".join(L)
