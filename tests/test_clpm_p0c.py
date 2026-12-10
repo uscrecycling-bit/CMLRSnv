@@ -115,3 +115,25 @@ def test_gate_lists_candidates_without_touching_registry(tmp_path, monkeypatch):
     STG.gate(deadline=1e18)
     v = json.loads((tmp_path / "reports/runs" / day / "gate.json").read_text(encoding="utf-8"))
     assert [x["决定"] for x in v] == ["待封存考试与人工批准", "不升级（未达门槛）"]
+
+
+def test_catchup_finishes_yesterday_first(env):
+    """定时器漏掉下午：第二天第一次触发先把前一天没走完的阶段补完，产物记在前一天。"""
+    cfg, calls = env
+    seen = []
+    STG.REGISTRY["c"] = (lambda deadline: seen.append(STG.today()) or "ok", None)
+    STG.REGISTRY["b"] = STG.REGISTRY["a"]
+    SCH.main(["--due", "--now", "2026-12-08T08:30:00"])          # 美东 03:30：只跑到 a、b
+    assert set(SCH.load_state("2026-12-08")["stages"]) == {"a", "b"}
+    SCH.main(["--due", "--now", "2026-12-09T06:30:00"])          # 第二天 01:30 才再触发
+    y = SCH.load_state("2026-12-08")["stages"]
+    assert y["c"]["status"] == "ok" and y["d"]["status"] == "ok" and y["s"]["status"] == "timeout"
+    assert seen == ["2026-12-08"]                                 # 补跑时阶段产物记在前一天
+    t = SCH.load_state("2026-12-09")["stages"]
+    assert set(t) == {"a"}                                        # 今天只跑到点的
+
+
+def test_no_catchup_without_yesterday_state(env):
+    cfg, calls = env
+    SCH.main(["--due", "--now", "2026-12-09T06:30:00"])
+    assert not SCH.state_path("2026-12-08").exists() and calls == ["a"]

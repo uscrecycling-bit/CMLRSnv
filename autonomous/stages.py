@@ -9,6 +9,7 @@
 import datetime as dt
 import itertools
 import json
+import os
 import random
 import subprocess
 import sys
@@ -24,6 +25,8 @@ class StageTimeout(Exception):
 
 
 def today():
+    if os.environ.get("CMLRS_DAY"):          # 编排器隔天补跑时，产物记在补跑的那一天
+        return os.environ["CMLRS_DAY"]
     cfg = json.loads((ROOT / "config/autonomous.json").read_text(encoding="utf-8"))
     return dt.datetime.now(ZoneInfo(cfg["timezone"])).date().isoformat()
 
