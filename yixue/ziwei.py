@@ -19,8 +19,10 @@ KUI_YUE = {"甲": (1, 7), "戊": (1, 7), "庚": (1, 7), "乙": (0, 8), "己": (0
 
 
 def palace_stem(year_gan: str, branch: int) -> str:
+    """全书卷二〈起五行寅例〉第 1456 行：「甲己之岁起丙寅……」从寅宫起，顺排到丑宫（寅→丑十二宫连续）。
+    2026-12-10 修正：原写法 (branch-2)%10 把子、丑两宫倒推成上一轮天干（排盘对照考试发现）。"""
     start = GAN.index(YIN_START[year_gan])
-    return GAN[(start + (branch - 2)) % 10]
+    return GAN[(start + (branch - 2) % 12) % 10]
 
 
 def ziwei_pos(ju: int, day: int) -> int:

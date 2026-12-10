@@ -32,18 +32,20 @@ def test_bazi_known_dates():
 
 
 def test_ziwei_hand_checked_chart():
-    c = ziwei.paipan(1990, 5, 15, 10, 30, "男")   # 农历庚午年四月廿一巳时
+    # 农历庚午年四月廿一巳时。2026-12-10 改正：庚年起戊寅，顺排到子为戊子（霹雳火，火六局）；
+    # 原题按旧的宫干倒推写成丙子水二局，与 iztro 独立核对不符（见 docs/考试-紫微排盘.md）
+    c = ziwei.paipan(1990, 5, 15, 10, 30, "男")
     z = "子丑寅卯辰巳午未申酉戌亥"
-    assert (c.stems[c.ming], z[c.ming]) == ("丙", "子")
-    assert z[c.shen] == "戌" and c.ju == 2
+    assert (c.stems[c.ming], z[c.ming]) == ("戊", "子")
+    assert z[c.shen] == "戌" and c.ju == 6
     where = {s: z[b] for b, ss in c.stars.items() for s in ss}
-    assert where["紫微"] == where["七杀"] == "亥"
-    assert where["天府"] == "巳"
+    assert where["紫微"] == where["天府"] == "寅"
+    assert where["七杀"] == "申"
     assert (where["禄存"], where["擎羊"], where["陀罗"]) == ("申", "酉", "未")
     assert where["左辅"] == where["右弼"] == "未"
     assert (where["文昌"], where["文曲"]) == ("巳", "酉")
     assert c.sihua["太阳"] == "化禄" and c.sihua["天同"] == "化忌"
-    assert c.daxian[c.ming] == (2, 11)
+    assert c.daxian[c.ming] == (6, 15)
     assert sum(len(v) for v in c.stars.values()) == 14 + 9 + 11 + 4   # P1-A 补 11 颗单星，截空、旬空各占两宫
 
 
