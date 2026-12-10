@@ -4,20 +4,23 @@
 条件说明（本盘）：
   透 = 年、月、时干透出（日干不算）；有 = 透出或在地支本气；藏 = 只在藏干里
   身强 / 身弱 用八字模型的强弱判断；刑冲月令 = 其他地支冲月支
-原文出处：books/子平真诠.md 第九章（成第 86 行、败与带忌第 87 行、救应第 89 行），论正官第 268 行。
+原文出处：books/子平真诠.md 第九章（成第 86 行、败与带忌第 87 行、救应第 88–90 行），论正官第 268 行。
+合（2026-12-10 修正，论十干合而不合第 53、55 行）：日干本身之合「不为合去」；两干之间隔着克其中一干的字，「合而不敢合」。
+带忌、救应按第 87–90 行补全（煞逢食制印来护煞而财去印、刑冲会合以解、伤官生财透煞而煞逢合等）。
 传统术数研究，原文是古人经验，不是验证过的结论。
 """
 from __future__ import annotations
 
 from ..common import gan_wuxing, load, shishen
-from ..liunian import CHONG, GANHE
+from ..liunian import CHONG, GANHE, LIUHE, SANHE
 from . import bazi_model as M
 
 SRC = "子平真诠·论用神成败救应"
 CAT = {"正官": "官", "七杀": "煞", "正财": "财", "偏财": "财", "正印": "印", "偏印": "枭",
        "食神": "食", "伤官": "伤", "比肩": "比", "劫财": "比"}
 NAME = {"官": "正官", "煞": "七杀", "财": "财星", "印": "印星", "食": "食神", "伤": "伤官", "比": "比劫"}
-LINE = {"成": 86, "败": 87, "忌": 87, "救": 89, "清": 268}
+LINE = {"成": 86, "败": 87, "忌": 87, "救": 90, "清": 268}
+KE = {"木": "土", "火": "金", "土": "水", "金": "木", "水": "火"}
 
 
 def _parse(pillars):
@@ -64,10 +67,29 @@ class Chart:
         return [p[0] for i, p in enumerate(self.pillars) if i != 2 and CAT[shishen(self.day, p[0])] == k]
 
     def he(self, k):
-        """k 的透干有没有被别的天干合住（含日干）。"""
-        gs = self.stem_of(k)
-        others = [p[0] for p in self.pillars]
-        return any(GANHE.get(frozenset(g + o)) for g in gs for o in others if o != g)
+        """k 的透干有没有被别的天干合去。
+        日干本身之合不算（论十干合而不合第 55 行：「是我之官，是我合之，何为合去」）；
+        中间隔着克其中一干的字，合而不敢合（第 53 行）。"""
+        pos = [i for i in (0, 1, 3) if CAT[shishen(self.day, self.pillars[i][0])] == k]
+        for i in pos:
+            g = self.pillars[i][0]
+            for j in (0, 1, 3):
+                o = self.pillars[j][0]
+                if j == i or not GANHE.get(frozenset(g + o)):
+                    continue
+                mid = [self.pillars[t][0] for t in range(min(i, j) + 1, max(i, j))]
+                if any(KE[gan_wuxing(m)] in (gan_wuxing(g), gan_wuxing(o)) for m in mid):
+                    continue
+                return True
+        return False
+
+    def month_huihe(self):
+        """月支与其他地支六合，或三合局中的另外两支都在：刑冲而会合以解之（第 88 行）。"""
+        mz = self.pillars[1][1]
+        zs = [self.pillars[i][1] for i in (0, 2, 3)]
+        if any(LIUHE.get(frozenset(mz + z)) for z in zs if z != mz):
+            return True
+        return any(mz in tri and all(x in zs for x in tri if x != mz) for tri, _ in SANHE)
 
     def ev(self):
         return {k: ("透" if self.tou(k) else "本气" if self.you(k) else "藏" if k in self.cang else "无")
@@ -92,39 +114,51 @@ def rules(c: Chart) -> list:
                 _r("忌", "正官逢财而又逢伤", c.you("财") and c.tou("伤"), s("财", "伤")),
                 _r("忌", "透官而又逢合", c.tou("官") and c.he("官"), "官星透干" + ("被合" if c.he("官") else "未被合") if c.tou("官") else "官星不透"),
                 _r("救", "官逢伤而透印以解之", c.tou("伤") and c.tou("印"), s("伤", "印")),
+                _r("救", "刑冲而会合以解之", bool(ch) and c.month_huihe(), ("月令被冲，" + ("有会合" if c.month_huihe() else "无会合")) if ch else "月令无冲"),
                 _r("清", "混煞贵乎取清（官煞并见，要合煞或制煞）", c.you("煞") and (c.he("煞") or c.tou("食") or c.tou("伤")),
                    s("煞", "食", "伤") + ("；七杀被合" if c.he("煞") else "") if c.you("煞") else "不见七杀，不混")]
     elif g in ("正财", "偏财"):
         out += [_r("成", "财生官旺，或财逢食生而身强带比，或财格透印而位置妥贴", c.you("官")
                    or (c.shi("食") and c.strong and c.you("比")) or c.tou("印"), s("官", "食", "比", "印") + f"；{c.qr}"),
                 _r("败", "财轻比重，财透七煞，财格败也", c.n("比") > c.n("财") or c.tou("煞"), f"比劫 {c.n('比')}、财 {c.n('财')}；" + s("煞")),
-                _r("救", "财逢劫而透食以化之，生官以制之", c.you("比") and (c.tou("食") or c.tou("官")), s("比", "食", "官"))]
+                _r("忌", "财旺生官而又逢伤逢合", c.you("官") and (c.tou("伤") or c.he("官")), s("官", "伤") + ("；官被合" if c.he("官") else "")),
+                _r("救", "财逢劫而透食以化之，生官以制之", c.you("比") and (c.tou("食") or c.tou("官")), s("比", "食", "官")),
+                _r("救", "逢煞而食神制煞以生财，或存财而合煞", c.tou("煞") and (c.shi("食") or c.he("煞")), s("煞", "食", "伤") + ("；七杀被合" if c.he("煞") else ""))]
     elif g in ("正印", "偏印"):
         out += [_r("成", "印轻逢煞，或官印双全，或身印两旺而用食伤泄气，或印多逢财而财透根轻", c.you("煞") or c.you("官")
                    or (c.strong and (c.tou("食") or c.tou("伤"))) or (c.n("印") >= 2 and c.tou("财")), s("煞", "官", "食", "伤", "财") + f"；{c.qr}"),
                 _r("败", "印轻逢财，或身强印重而透煞，印格败也", (c.n("印") <= 1 and c.tou("财")) or (c.strong and c.tou("煞")), s("印", "财", "煞") + f"；{c.qr}"),
+                _r("忌", "印透食以泄气，而又遇财露；透煞以生印，而又透财", (c.tou("食") or c.tou("煞")) and c.tou("财"), s("食", "煞", "财")),
                 _r("救", "印逢财而劫财以解之，或合财而存印", c.tou("财") and (c.tou("比") or c.he("财")), s("财", "比"))]
     elif g == "食神":
         out += [_r("成", "食神生财，或食带煞而无财，弃食就煞而透印", c.you("财") or (c.you("煞") and not c.you("财")), s("财", "煞", "印")),
                 _r("败", "食神逢枭，或生财露煞", c.tou("枭") or (c.you("财") and c.tou("煞")), s("枭", "财", "煞")),
+                _r("忌", "食神带煞印而又逢财", c.you("煞") and c.you("印") and c.tou("财"), s("煞", "印", "财")),
                 _r("救", "食逢枭而就煞以成格，或生财以护食", c.tou("枭") and (c.tou("煞") or c.tou("财")), s("枭", "煞", "财"))]
     elif g == "七杀":
         out += [_r("成", "身强七煞逢制", c.strong and c.shi("食"), f"{c.qr}；" + s("食", "伤")),
                 _r("败", "七煞逢财无制", c.you("财") and not c.shi("食"), s("财", "食", "伤")),
-                _r("忌", "七煞逢食制而又逢印", c.shi("食") and c.tou("印"), s("食", "伤", "印"))]
+                _r("忌", "七煞逢食制而又逢印", c.shi("食") and c.tou("印"), s("食", "伤", "印")),
+                _r("救", "煞逢食制，印来护煞，而逢财以去印存食", c.shi("食") and c.tou("印") and c.tou("财"), s("食", "印", "财"))]
     elif g == "伤官":
         jinshui = gan_wuxing(c.day) == "金" and c.pillars[1][1] in "亥子丑"
         out += [_r("成", "伤官生财，或伤官佩印而伤官旺、印有根，或伤官旺身主弱而透煞印，或伤官带煞而无财",
                    c.you("财") or c.you("印") or (not c.strong and c.tou("煞")) or (c.you("煞") and not c.you("财")), s("财", "印", "煞") + f"；{c.qr}"),
                 _r("败", "伤官非金水而见官，或生财带煞，或佩印而伤轻身旺", (c.tou("官") and not jinshui)
                    or (c.you("财") and c.tou("煞")) or (c.you("印") and c.strong and c.n("伤") <= 1),
-                   s("官", "财", "煞", "印") + ("；金水伤官，见官不忌" if jinshui else ""))]
+                   s("官", "财", "煞", "印") + ("；金水伤官，见官不忌" if jinshui else "")),
+                _r("忌", "伤官生财而财又逢合；佩印而印又遭伤，透财而逢煞", (c.you("财") and c.he("财")) or (c.tou("印") and c.tou("财"))
+                   or (c.tou("财") and c.tou("煞")), s("财", "印", "煞") + ("；财被合" if c.he("财") else "")),
+                _r("救", "伤官生财透煞而煞逢合", c.you("财") and c.tou("煞") and c.he("煞"), s("财", "煞") + ("；七杀被合" if c.he("煞") else ""))]
     elif g in ("月刃", "建禄", "月劫"):
         out += [_r("成", "透官煞而露财印（阳刃）；建禄月劫透官而逢财印，透财而逢食伤，透煞而遇制伏",
                    (c.tou("官") and (c.you("财") or c.you("印"))) or (c.tou("财") and c.shi("食")) or (c.tou("煞") and c.shi("食"))
                    or (g == "月刃" and (c.tou("官") or c.tou("煞"))), s("官", "煞", "财", "印", "食", "伤")),
                 _r("败", "阳刃无官煞；建禄月劫无财官，透煞印", (g == "月刃" and not (c.you("官") or c.you("煞")))
-                   or (g != "月刃" and not (c.you("财") or c.you("官"))), s("官", "煞", "财"))]
+                   or (g != "月刃" and not (c.you("财") or c.you("官"))), s("官", "煞", "财")),
+                _r("救", "阳刃用官煞带伤食而重印以护之；建禄月劫用官遇伤而伤被合，用财带煞而煞被合",
+                   (g == "月刃" and (c.you("官") or c.you("煞")) and c.shi("食") and c.n("印") >= 2)
+                   or (g != "月刃" and ((c.tou("官") and c.he("伤")) or (c.tou("财") and c.he("煞")))), s("官", "煞", "伤", "印"))]
     return out
 
 
