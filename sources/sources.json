@@ -2000,6 +2000,26 @@
    "status": "待抓取",
    "found_by": "discover",
    "check": "自动发现，入库后核对内容与门类"
+  },
+  {
+   "id": "wuxing_dayi_ws",
+   "title": "五行大义",
+   "category": "八字",
+   "author": "隋·萧吉",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "五行大義",
+     "五行大義/2",
+     "五行大義/3",
+     "五行大義/4",
+     "五行大義/5"
+    ]
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "Claude（#50）",
+   "check": "五卷；论五行生死所、支干、相生相克、杂配、诸神，命理五行理论源头；入库后核对卷数"
   }
  ],
  "last_requested": "2026-12-07 16:30",
