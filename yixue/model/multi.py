@@ -33,10 +33,27 @@ YUN_XIJI = {
 WORD = {"官": "正官", "煞": "七杀", "财": "财", "印": "印", "枭": "偏印", "食": "食神", "伤": "伤官", "比": "比劫"}
 
 
+SHENG = {"木": "火", "火": "土", "土": "金", "金": "水", "水": "木"}
+KE = {"木": "土", "火": "金", "土": "水", "金": "木", "水": "火"}
+
+
+def wushen(yong):
+    """传统五神：用神、喜神（生用神）、忌神（克用神）、仇神（生忌神）、闲神（其余）。"""
+    xi = next(e for e, t in SHENG.items() if t == yong)
+    ji = next(e for e, t in KE.items() if t == yong)
+    chou = next(e for e, t in SHENG.items() if t == ji)
+    xian = [e for e in SHENG if e not in (yong, xi, ji, chou)]
+    return {"用神": yong, "喜神": xi, "忌神": ji, "仇神": chou, "闲神": xian[0] if xian else None}
+
+
 def fuyi(pillars):
     p = M.predict(" ".join(pillars), "甲子")
     xj = {e: round(w, 2) for e, w in p.xiji.items()}
-    return {"方法": "扶抑（强弱定用神）", "强弱": p.strength["强弱"], "帮扶占比": p.strength.get("帮扶占比"),
+    ws = wushen(p.yongshen) if p.yongshen in SHENG else None
+    note = []
+    if ws and xj.get(ws["用神"], 0) < 0:
+        note.append(f"模型用神{ws['用神']}，但喜忌分里{ws['用神']}为负（{xj[ws['用神']]:+.2f}）：两项不一致，列出待查")
+    return {"五神": ws, "五神备注": note, "方法": "扶抑（强弱定用神）", "强弱": p.strength["强弱"], "帮扶占比": p.strength.get("帮扶占比"),
             "喜": [e for e, w in sorted(xj.items(), key=lambda t: -t[1]) if w > 0.2],
             "忌": [e for e, w in sorted(xj.items(), key=lambda t: t[1]) if w < -0.2],
             "用神": p.yongshen, "喜忌分": xj, "依据": "八字模型 BZ 规则（强弱 → 喜忌）"}
@@ -48,6 +65,10 @@ def yun_views(pillars, yun: str, fy, th, gz) -> dict:
     es = {gan_wuxing(yun[0]), zhi_wuxing(yun[1])}
     # 扶抑：模型本身对这步运的判断
     v1 = f"{p.dayun[0][2]}（{p.dayun[0][1]:+.2f}）"
+    if fy.get("五神"):
+        hit = [k for k in ("用神", "喜神", "忌神", "仇神") if fy["五神"][k] in es]
+        if hit:
+            v1 += "，见" + "、".join(f"{k}{fy['五神'][k]}" for k in hit)
     # 调候：运里有没有取用次序里的字（同五行算得）
     order = th["取用次序"]
     got = [g for g in order if gan_wuxing(g) in es or g in yun]
@@ -93,7 +114,9 @@ def report(pillars, yuns=None) -> str:
     fy = a["扶抑"]
     L = [f"# 多方法分析：{' '.join(a['四柱'])}", "",
          f"## 一、扶抑：{fy['强弱']}（帮扶占比 {fy['帮扶占比']}）",
-         f"- 喜：{'、'.join(fy['喜']) or '无'}；忌：{'、'.join(fy['忌']) or '无'}；用神：{fy['用神']}", "",
+         f"- 喜：{'、'.join(fy['喜']) or '无'}；忌：{'、'.join(fy['忌']) or '无'}；用神：{fy['用神']}",
+         ("- 五神：" + "、".join(f"{k}{v}" for k, v in fy["五神"].items() if v)) if fy["五神"] else "- 五神：用神不明",
+         *[f"- 备注：{n}" for n in fy["五神备注"]], "",
          TH.report(a["四柱"]).replace("## 调候", "## 二、调候"), "",
          GZ.report(a["四柱"]).replace("## 格局", "## 三、格局"), "",
          BY.report(a["四柱"]).replace("## 病药", "## 四、病药"), "",
