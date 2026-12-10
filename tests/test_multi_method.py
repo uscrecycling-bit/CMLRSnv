@@ -43,3 +43,15 @@ def test_cli_multi_with_birth_time(capsys):
     main(["multi", "1990-05-15", "10:30", "男"])
     out = capsys.readouterr().out
     assert "## 六、大运" in out and "## 三、格局" in out
+
+
+def test_geju_he_rules_follow_text():
+    from yixue.model import geju_zp as GZ
+    # 癸日见戊官，戊癸合：本身之合，不为合去（论十干合而不合第 55 行）
+    assert GZ.Chart(["己酉", "戊辰", "癸酉", "丙辰"]).he("官") is False
+    # 甲日辛官在年，丙在月合辛：合去
+    assert GZ.Chart(["辛卯", "丙子", "甲子", "甲子"]).he("官") is True
+    # 煞逢食制、印来护煞、财去印：救应成立（第 90 行）
+    a = GZ.analyze(["丙寅", "戊戌", "壬戌", "辛丑"])
+    assert a["格局"] == "七杀格"
+    assert any(x["类"] == "救" and "去印存食" in x["原文"] and x["本盘"] == "成立" for x in a["逐条核对"])
