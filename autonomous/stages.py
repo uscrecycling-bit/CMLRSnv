@@ -1,4 +1,4 @@
-"""自主运行的 12 个阶段。每个阶段尽量调用现有入口（scripts/、yixue.model.*、clpm.*），不复制第二套逻辑。
+"""自主运行的 13 个阶段。每个阶段尽量调用现有入口（scripts/、yixue.model.*、clpm.*），不复制第二套逻辑。
 
 产出：
 - 数据改动（books/、cases/、knowledge/ 等）由提交作业在测试通过后提交；
@@ -81,7 +81,8 @@ def clean(deadline):
 
 
 def kb(deadline):
-    out = [sh(["scripts/build_kb.py"], deadline), sh(["scripts/build_cases.py"], deadline),
+    out = [sh(["scripts/extract_cases_inline.py"], deadline),  # 新入库的八字书自动抽命例（2026-12-11）
+           sh(["scripts/build_kb.py"], deadline), sh(["scripts/build_cases.py"], deadline),
            sh(["-m", "knowledge_graph.build"], deadline), sh(["-m", "clpm.core.splits", "--extend"], deadline),
            sh(["-m", "clpm.core.manifest", "--check"], deadline)]
     return "\n".join(x.strip().splitlines()[-1] if x.strip() else "" for x in out)
@@ -235,6 +236,16 @@ def gate(deadline):
     return "; ".join(f"{v['experiment_id']}：{v['决定']}" for v in verdicts) or "今天没有候选"
 
 
+def methods(deadline):
+    """每日方法考试 + 规则证据（train 学、dev 验，不碰封存）。2026-12-11 用户批准。"""
+    sh(["-m", "yixue.model.exam_guijian"], deadline)
+    sh(["-m", "yixue.model.exam_methods"], deadline)
+    ev = json.loads((ROOT / "knowledge/rule_evidence.json").read_text(encoding="utf-8"))
+    out = {t: {"train": ev[t]["train"], "dev": ev[t]["dev"], "dev坏结局": ev[t]["dev坏结局"], "dev_AUC": ev[t]["dev_AUC"]} for t in ("贵贱", "大运")}
+    save("methods", out)
+    return "；".join(f"{t} 规则证据 train {v['train']} / dev {v['dev']}（坏结局 {v['dev坏结局']}），dev AUC {v['dev_AUC']}" for t, v in out.items())
+
+
 def report(deadline):
     from . import report as RP
     p = RP.write(today())
@@ -244,6 +255,6 @@ def report(deadline):
 REGISTRY = {
     "discover": (discover, None), "clean": (clean, None), "kb": (kb, ["books/index.json", "cases/*.jsonl"]),
     "math": (math, None), "rules": (rules, None), "train": (train, TRAIN_INPUTS), "dev_exam": (dev_exam, None),
-    "errors": (errors, None), "candidates": (candidates, TRAIN_INPUTS + ["datasets/splits-v1.json"]),
+    "errors": (errors, None), "methods": (methods, None), "candidates": (candidates, TRAIN_INPUTS + ["datasets/splits-v1.json"]),
     "review": (review, None), "gate": (gate, None), "report": (report, None),
 }

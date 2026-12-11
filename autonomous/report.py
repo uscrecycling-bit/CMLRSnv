@@ -41,6 +41,10 @@ def write(day: str) -> Path:
     if up:
         L += [""] + [f"- 升级申请 {u['experiment_id']}：{ {'auto': '已自动上线', 'rollback': '已自动回滚'}.get(u.get('mode'), '已自动开 PR，待人工批准' if u.get('open_pr') else '未上线') }（{u['why']}）"
                      for u in up]
+    meth = _j(runs / "methods.json")
+    if meth:
+        L += ["", "## 方法考试与规则证据（明细见 docs/规则证据.md）", ""]
+        L += [f"- {t}：train {v['train']} 题学、dev {v['dev']} 题验（坏结局 {v.get('dev坏结局', '?')} 题），dev AUC {v['dev_AUC']}（0.5 = 随机；坏结局少于 10 题时不可信）" for t, v in meth.items()]
     rules = _j(runs / "rules.json")
     if rules:
         L += ["", "## 规则研究", "", f"- 随机 {rules['charts']} 盘。",
