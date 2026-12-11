@@ -103,6 +103,9 @@ def _count_elem(c, e):
 
 def _ju(c, e):
     zs = set(c["zhis"])
+    if e == "土":  # 原文「支成土局」：四库全（稼穑）算成立，见三库算部分（2026-12-11 修 KeyError）
+        n = len(set("辰戌丑未") & zs)
+        return "成立" if n == 4 else ("部分" if n == 3 else "不成立")
     full = any(set(t) <= zs for t in (SANHE[e], SANHUI[e]))
     half = any(len(set(t) & zs) >= 2 for t in (SANHE[e], SANHUI[e]))
     return "成立" if full else ("部分" if half else "不成立")

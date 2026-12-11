@@ -33,6 +33,19 @@ HI = re.compile(r"丞相|宰相|相公|尚书|侍郎|阁老|参政|太师|太傅
                 r"将军|知府|巡抚|布政|按察|翰林|大贵|极贵|贵命|贵格|封侯|王侯|驸马|太仆|中丞|给事|郎中|主事|太守|郡守|"
                 r"司马|指挥|总督|巨富|大富|富命|富贵|富翁")
 LO = re.compile(r"贫|贱|娼|妓|乞|僧|道士|刑囚|徒流|下狱|奴|婢|盗|无成|一生劳苦|劳碌|伶仃|破家")
+# 繁体书的评语先转成简体关键字再判（只转判断用到的字）
+T2S = str.maketrans("貴賤貧盜勞碌進狀師書將軍學樞寶婦僧奴婢乞娼妓無後夭寡禄祿財會翁富閣參樞總督揮鎮撫",
+                    "贵贱贫盗劳碌进状师书将军学枢宝妇僧奴婢乞娼妓无后夭寡禄禄财会翁富阁参枢总督挥镇抚")
+
+
+def all_books():
+    """固定书目在前，之后自动加入新入库的八字类书（与 scripts/extract_cases_inline.py 一致）。"""
+    idx = json.loads((ROOT / "books/index.json").read_text(encoding="utf-8"))
+    extra = sorted(Path(v["file"]).stem for v in idx.values()
+                   if v.get("category") in ("八字", "星命") and Path(v["file"]).stem not in BOOKS)
+    return BOOKS + extra
+
+
 MIX = re.compile(r"先\S{0,3}后|早寡|夭|寡|不禄|死")
 
 
@@ -42,7 +55,7 @@ def extract() -> list:
         c = json.loads(line)
         inline.setdefault((c["book"], c["bazi"]), c["id"])
     out, seen = [], set()
-    for book in BOOKS:
+    for book in all_books():
         f = ROOT / "books" / f"{book}.md"
         if not f.exists():
             continue
@@ -57,7 +70,7 @@ def extract() -> list:
             lo = m.start() - 16 if k == 0 else max(ms[k - 1].end(), m.start() - 16)
             pre = re.split(r"[。！!？?；;]|\n\s*\n|  ", t[max(0, lo):m.start()])[-1]
             post = re.split(r"[。！!？?；;]", t[m.end():min(end, m.end() + 60)])[0][:45]
-            win = (pre + "|" + post).replace("\n", " ")
+            win = (pre + "|" + post).replace("\n", " ").translate(T2S)
             if MIX.search(win):
                 continue
             h, l = HI.findall(win), LO.findall(win)

@@ -15,6 +15,16 @@ RAT = {0: 0, 5: 0, 1: 2, 6: 2, 2: 4, 7: 4, 3: 6, 8: 6, 4: 8, 9: 8}
 SEP = r"[\s　、，,]*"
 PAT = re.compile(f"([{G}][{Z}]){SEP}([{G}][{Z}]){SEP}([{G}][{Z}]){SEP}([{G}][{Z}])")
 BOOKS = ["神峰通考", "子平真诠", "五行精纪", "穷通宝鉴", "三命通会", "渊海子平", "命理正宗"]
+# 2026-12-11：新入库的八字类书自动加入（接在固定书目后面，已有编号不变；不同版本重复的八字只收一次）
+
+
+def all_books():
+    idx = json.loads((ROOT / "books/index.json").read_text(encoding="utf-8"))
+    extra = sorted(Path(v["file"]).stem for k, v in idx.items()
+                   if v.get("category") in ("八字", "星命") and Path(v["file"]).stem not in BOOKS)
+    return BOOKS + extra
+
+
 FAN = str.maketrans("貴賤壽夭貧財運", "贵贱寿夭贫财运")
 
 
@@ -25,8 +35,8 @@ def valid(p):
 
 
 def main():
-    out, seen = [], set()
-    for b in BOOKS:
+    out, seen, seen_bz = [], set(), set()
+    for b in all_books():
         f = ROOT / "books" / f"{b}.md"
         if not f.exists():
             continue
@@ -36,9 +46,10 @@ def main():
             if not valid(p):
                 continue
             key = (b, " ".join(p))
-            if key in seen:
+            if key in seen or (b not in BOOKS and key[1] in seen_bz):
                 continue
             seen.add(key)
+            seen_bz.add(key[1])
             start = max(t.rfind("\n", 0, m.start()), m.start() - 120)
             end = t.find("\n", m.end())
             end = min(end if end > 0 else len(t), m.end() + 200)

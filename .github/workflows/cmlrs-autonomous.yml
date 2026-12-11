@@ -64,7 +64,7 @@ jobs:
         id: diff
         run: |
           # 只加已存在的路径：候选实验（16 点）、日报（22 点）没到点时 experiments/、reports/daily/ 还不存在
-          for p in books cases knowledge knowledge_graph datasets docs yixue/model sources inbox experiments reports/daily; do
+          for p in books cases knowledge knowledge_graph datasets docs yixue/model sources inbox experiments reports/daily reports/methods; do
             if [ -e "$p" ]; then git add -A "$p"; fi
           done
           git diff --cached --binary > changes.patch

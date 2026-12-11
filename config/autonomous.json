@@ -19,6 +19,7 @@
   {"name": "discover", "hour": 0, "deps": [], "timeout_min": 15, "desc": "发现新资料（维基文库分类、汉籍リポジトリ书目）"},
   {"name": "clean", "hour": 2, "deps": ["discover"], "timeout_min": 30, "desc": "抓取、许可 / 隐私 / 去重检查后入库"},
   {"name": "kb", "hour": 4, "deps": ["clean"], "timeout_min": 15, "desc": "重建知识库、案例、知识图谱，给新案例分配划分"},
+  {"name": "methods", "hour": 5, "deps": ["kb"], "timeout_min": 20, "desc": "方法每日考试 + 规则证据（train 学、dev 验，不碰封存）"},
   {"name": "math", "hour": 6, "deps": ["kb"], "timeout_min": 10, "desc": "数学研究：各任务 dev 成绩、区间、贝叶斯胜率"},
   {"name": "rules", "hour": 8, "deps": ["kb"], "timeout_min": 10, "desc": "规则研究：结构化规则在随机盘上的成立 / 不知道比例，查排不出的规则"},
   {"name": "train", "hour": 10, "deps": ["kb"], "timeout_min": 30, "expensive": true, "desc": "重新学习（输入没变就跳过）"},
