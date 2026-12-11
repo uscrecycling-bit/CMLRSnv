@@ -56,10 +56,10 @@ def fuyi(pillars):
     note = []
     if ws and xj.get(ws["用神"], 0) < 0:
         note.append(f"模型用神{ws['用神']}，但喜忌分里{ws['用神']}为负（{xj[ws['用神']]:+.2f}）：两项不一致，列出待查")
-    return {"五神": ws, "五神备注": note, "方法": "扶抑（强弱定用神）", "强弱": p.strength["强弱"], "帮扶占比": p.strength.get("帮扶占比"),
+    return {"五神": ws, "五神备注": note, "方法": "稳定版综合取用（含调候，不是纯扶抑）", "强弱": p.strength["强弱"], "帮扶占比": p.strength.get("帮扶占比"),
             "喜": [e for e, w in sorted(xj.items(), key=lambda t: -t[1]) if w > 0.2],
             "忌": [e for e, w in sorted(xj.items(), key=lambda t: t[1]) if w < -0.2],
-            "用神": p.yongshen, "喜忌分": xj, "依据": "八字模型 BZ 规则（强弱 → 喜忌）"}
+            "用神": p.yongshen, "喜忌分": xj, "依据": "八字模型 BZ 规则（强弱、从格阈值、调候与病药）"}
 
 
 def yun_views(pillars, yun: str, fy, th, gz) -> dict:
@@ -119,7 +119,7 @@ def report(pillars, yuns=None) -> str:
     a = analyze(pillars, yuns)
     fy = a["扶抑"]
     L = [f"# 多方法分析：{' '.join(a['四柱'])}", "",
-         f"## 一、扶抑：{fy['强弱']}（帮扶占比 {fy['帮扶占比']}）",
+         f"## 一、稳定版综合取用（含调候）：{fy['强弱']}（帮扶占比 {fy['帮扶占比']}）",
          f"- 喜：{'、'.join(fy['喜']) or '无'}；忌：{'、'.join(fy['忌']) or '无'}；用神：{fy['用神']}",
          ("- 五神：" + "、".join(f"{k}{v}" for k, v in fy["五神"].items() if v)) if fy["五神"] else "- 五神：用神不明",
          *[f"- 备注：{n}" for n in fy["五神备注"]], "",

@@ -35,3 +35,10 @@ def test_absent_and_ju():
 def test_report_has_marks():
     r = T.report(["丁卯", "己酉", "甲子", "庚午"])
     assert "✅" in r and "穷通宝鉴" in r
+
+
+def test_explicit_priority_excludes_later_conditions():
+    for variant in ('先丙後壬', '先丙后壬', '先丙火，后用壬水'):
+        lines = [('十二月辛', variant + '，丙壬两透，若戊己出干，又有丁。')]
+        assert T.order(lines, '辛') == ['丙', '壬']
+    assert T.order([('八月甲', '丁火为先，次用丙火，庚金再次')], '甲') == ['丁', '丙', '庚']
