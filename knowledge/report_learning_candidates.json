@@ -1,0 +1,69 @@
+{
+  "version": "0.1",
+  "status": "research_only",
+  "purpose": "从每份分析报告提取可验证的通用研究问题，不以教师意见替代真实标签",
+  "record_contract": {
+    "required": [
+      "model_commit",
+      "execution_status",
+      "method",
+      "source",
+      "model_output",
+      "teacher_hypothesis",
+      "disagreement",
+      "counterexample",
+      "validation_status"
+    ],
+    "execution_status": [
+      "executed",
+      "manual",
+      "failed",
+      "not_run"
+    ],
+    "validation_status": [
+      "unverified",
+      "supported",
+      "contradicted"
+    ],
+    "private": "真实命盘、报告及反馈仅留私库或本地；公开记录不得含可识别个人信息。"
+  },
+  "candidates": [
+    {
+      "id": "RL-01",
+      "topic": "印重与有效生身",
+      "source": "滴天髓·辛金；神峰通考·病药说",
+      "hypothesis": "印星计数不等于有效通根生身；考察寒湿、土重及根气损伤",
+      "test": "虚拟四柱与独立古籍标签比较固定权重基线，做敏感性及反例测试"
+    },
+    {
+      "id": "RL-02",
+      "topic": "调候与病药独立",
+      "source": "穷通宝鉴·十二月辛金；滴天髓·辛金",
+      "hypothesis": "调候用神与病药用神可不同；记录火暖局与生土的冲突",
+      "test": "回归先后取用解析、藏透区别及多方法冲突；关联 PR #66"
+    },
+    {
+      "id": "RL-03",
+      "topic": "合局与化局",
+      "source": "三命通会、子平真诠；具体章节待复核",
+      "hypothesis": "三合三会形式条件不等同化局；刑冲不直接等同事件",
+      "test": "先核原文，构造竞争合冲及条件不足反例"
+    },
+    {
+      "id": "RL-04",
+      "topic": "岁运动态作用",
+      "source": "盲派理论汇编；现代流派假设",
+      "hypothesis": "分别记录宾主、财库、岁运引动及作用冲突，不直接推断事件数",
+      "test": "与原模型同样本比较并报告覆盖率、误报率"
+    },
+    {
+      "id": "RL-05",
+      "topic": "财富验证",
+      "source": "docs/模型成绩单-财富.md",
+      "hypothesis": "静态富贫组合尚未超过多数基准，研究动态阶段分类",
+      "test": "独立标签、同样本基准、封存测试；不输出未经校准的金额或概率"
+    }
+  ],
+  "promotion_gate": "真实执行、来源复核、独立测试、无数据泄漏、超过适用基准、独立审查；不自动改正式权重。",
+  "automation_status": "规范与研究候选登记，未实现报告自动摄取或训练"
+}
