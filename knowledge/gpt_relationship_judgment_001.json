@@ -1,0 +1,36 @@
+{
+  "id": "GPT-MP-REL-METHOD-001",
+  "date": "2026-12-11",
+  "author": "ChatGPT",
+  "type": "独立研究判断记录",
+  "status": "research_only",
+  "reference": [
+    "yixue/model/mangpai.py",
+    "docs/盲派理论汇编.md",
+    "yixue/model/eir.py"
+  ],
+  "method": "阅读源码后手工推演，非实际程序运行",
+  "judgments": [
+    {
+      "id": "J1",
+      "statement": "夫妻宫刑冲属于传统关系主题引动候选，不等同于恋爱开始、结束或关系数量。"
+    },
+    {
+      "id": "J2",
+      "statement": "重复刑冲可以按预先定义的时间窗口聚类；此前手工分析得到四组候选窗口，但四组不等于四段感情，且未独立验证。公开库不保存个人出生资料、命盘或具体年份。"
+    },
+    {
+      "id": "J3",
+      "statement": "宾主、官杀、夫妻宫、做功及岁运应分别记录证据，再比较各方法，不将相关信号重复计为独立事件。"
+    }
+  ],
+  "actual_relationship_count": null,
+  "ground_truth": null,
+  "limitations": [
+    "未执行 Python 模型",
+    "未精确计算起运",
+    "未核实真实事件",
+    "原手工党势、十神及开库判断须重新核对，不作为训练标签"
+  ],
+  "next": "用虚拟案例复现规则、对比不同方法并独立验证；个人具体报告仅保留在私人环境。"
+}
