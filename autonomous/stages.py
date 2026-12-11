@@ -135,18 +135,28 @@ def train(deadline):
 
 
 def dev_exam(deadline):
+    """开发集考试，对冻结基线比较。
+    2026-12-10 修正：题数不同（考题扩充或划分变动）时不再报「退步」——两套题的百分比不能直接比，
+    记为「题目变动」，并写出两边的题数和答对数。只有题数相同时才比较对错率。"""
     from clpm.benchmarks import baseline as BL
     now = BL.run()
     frozen = json.loads((ROOT / "benchmarks/baseline-v1.json").read_text(encoding="utf-8"))
     cmp = {}
     for t, v in now["tasks"].items():
-        a = v["dev"].get("stable_model", {}).get("acc")
-        b = frozen["tasks"].get(t, {}).get("dev", {}).get("stable_model", {}).get("acc")
-        cmp[t] = {"dev_now": a, "dev_frozen": b, "n": v["dev"]["n"],
-                  "变化": None if a is None or b is None else round(a - b, 3)}
+        a = v["dev"].get("stable_model", {}) or {}
+        fd = frozen["tasks"].get(t, {}).get("dev", {})
+        b = fd.get("stable_model", {}) or {}
+        n_now, n_frozen = v["dev"]["n"], fd.get("n")
+        same = n_now == n_frozen
+        delta = None if (a.get("acc") is None or b.get("acc") is None or not same) else round(a["acc"] - b["acc"], 3)
+        cmp[t] = {"dev_now": a.get("acc"), "dev_frozen": b.get("acc"), "n": n_now, "n_frozen": n_frozen,
+                  "k_now": a.get("k"), "k_frozen": b.get("k"), "题目变动": not same, "变化": delta}
     save("dev_exam", cmp)
     worse = [t for t, c in cmp.items() if c["变化"] is not None and c["变化"] < 0]
-    return "开发集退步：" + "、".join(worse) if worse else "开发集无退步"
+    moved = [f"{t}（{c['n_frozen']}→{c['n']} 题，答对 {c['k_frozen']}→{c['k_now']}）"
+             for t, c in cmp.items() if c["题目变动"] and c["n_frozen"] is not None]
+    msg = "开发集退步：" + "、".join(worse) if worse else "开发集无退步"
+    return msg + ("；题目变动、不比较：" + "、".join(moved) if moved else "")
 
 
 def errors(deadline):
