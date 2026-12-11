@@ -150,3 +150,24 @@ def test_missing_baseline_blocks_release(tmp_path, monkeypatch):
     out = U.run("2026-12-09")
     assert not out[0]["open_pr"]
     assert json.loads(f.read_text())["stable"]["bazi_yun"] == "bazi-v03@0.3"
+
+
+def test_dev_exam_does_not_flag_question_set_change(monkeypatch, tmp_path):
+    """题数变了（考题扩充）只记「题目变动」，不报退步；题数相同才比较。"""
+    import json as _j
+    from autonomous import stages as ST
+    from clpm.benchmarks import baseline as BL
+    frozen = {"tasks": {"a": {"dev": {"n": 21, "stable_model": {"k": 16, "acc": 0.762}}},
+                        "b": {"dev": {"n": 10, "stable_model": {"k": 8, "acc": 0.8}}}}}
+    now = {"tasks": {"a": {"dev": {"n": 26, "stable_model": {"k": 19, "acc": 0.731}}},
+                     "b": {"dev": {"n": 10, "stable_model": {"k": 7, "acc": 0.7}}}}}
+    monkeypatch.setattr(BL, "run", lambda: now)
+    (tmp_path / "benchmarks").mkdir()
+    (tmp_path / "benchmarks/baseline-v1.json").write_text(_j.dumps(frozen), encoding="utf-8")
+    monkeypatch.setattr(ST, "ROOT", tmp_path)
+    saved = {}
+    monkeypatch.setattr(ST, "save", lambda k, v: saved.update({k: v}))
+    msg = ST.dev_exam(None)
+    assert saved["dev_exam"]["a"]["题目变动"] and saved["dev_exam"]["a"]["变化"] is None
+    assert saved["dev_exam"]["b"]["变化"] == -0.1
+    assert msg.startswith("开发集退步：b") and "a（21→26 题" in msg
