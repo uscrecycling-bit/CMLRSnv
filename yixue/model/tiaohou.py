@@ -195,6 +195,11 @@ def check(c: dict, cond) -> tuple:
 def order(lines, day="") -> list:
     """开头几句里的取用次序：「丁火为先，次用丙火，庚金再次」→ [丁, 丙, 庚]。"""
     for _, ln in lines[:3]:
+        # 《穷通宝鉴·十二月辛金》「先丙後壬」：仅提取明确的先后短语，
+        # 不将后续命例、条件句里的干误列为首选用神。
+        explicit = re.search(rf"先([{S}])[{E}]?\s*[，、]?\s*(?:後|后)(?:用)?([{S}])[{E}]?", ln)
+        if explicit:
+            return [g for g in dict.fromkeys(explicit.groups()) if g != day]
         if re.search("先|为尊|为用|次用|次之|再次", ln):
             return [g for g in dict.fromkeys(re.sub(rf"[^{S}]", "", ln)) if g != day]
     return []
