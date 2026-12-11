@@ -88,6 +88,38 @@ def bingyao_answer(bz: str) -> str:
     return "贵富" if any(y["原局位置"] for y in BY.analyze(bz.split())["药"]) else "贫贱"
 
 
+def lixuzhong_answer(bz: str) -> str:
+    """李虚中命书：年柱原文与注里褒词（贵富荣福显）多于贬词（贱贫夭败凶殃）判贵富，反之判贫贱。"""
+    import re
+    from . import gufa as GF
+    x = GF.lookup(bz.split()[0])
+    t = x["text"] + x["note"]
+    pos, neg = len(re.findall("[貴富榮福顯]", t)), len(re.findall("[賤貧夭敗凶殃]", t))
+    return "贵富" if pos > neg else ("贫贱" if neg > pos else "不定")
+
+
+def yuzhao_answer(bz: str) -> str:
+    """玉照定真经：命中条文里官讼、疾病类多于其他类判贫贱，反之判贵富。"""
+    from . import gufa as GF
+    h = GF.yuzhao(bz.split())
+    n = sum(x["类"] in ("官讼", "疾病", "职业/官讼") for x in h)
+    p = len(h) - n
+    return "贫贱" if n > p else ("贵富" if p > n else "不定")
+
+
+def nayin_answer(bz: str) -> str:
+    """玉照定真经「上來生下身貧賤，下如生上進前程」（第 447、449 行）与注「不可下尅上」（第 62 行注）：
+    年→月→日→时相邻两柱纳音，下生上 +1，上生下 −1，下克上 −1。"""
+    from ..bazi import load_nayin
+    sh = {"木": "火", "火": "土", "土": "金", "金": "水", "水": "木"}
+    ke = {"木": "土", "火": "金", "土": "水", "金": "木", "水": "火"}
+    e = [load_nayin(g)[-1] for g in bz.split()]
+    s = 0
+    for a, b in zip(e, e[1:]):
+        s += (sh[b] == a) - (sh[a] == b) - (ke[b] == a)
+    return "贵富" if s > 0 else ("贫贱" if s < 0 else "不定")
+
+
 def score(rows, key) -> dict:
     n = len(rows)
     dec = [r for r in rows if r[key] != "不定"]
@@ -110,10 +142,13 @@ def run(rows=None) -> dict:
         r["split"] = table.get(r["id"], {}).get("split", "未划分")
         r["格局"] = geju_answer(r["bazi"])
         r["病药"] = bingyao_answer(r["bazi"])
+        r["李虚中"] = lixuzhong_answer(r["bazi"])
+        r["玉照"] = yuzhao_answer(r["bazi"])
+        r["纳音上下"] = nayin_answer(r["bazi"])
         r["基准"] = "贵富"
     groups = {"全部（不含封存）": [r for r in rows if r["split"] != "sealed"],
               "子平真诠以外（不含封存）": [r for r in rows if r["split"] != "sealed" and r["book"] != "子平真诠"]}
-    return {"rows": rows, "成绩": {g: {k: score(rs, k) for k in ("格局", "病药", "基准")} for g, rs in groups.items()}}
+    return {"rows": rows, "成绩": {g: {k: score(rs, k) for k in ("格局", "病药", "李虚中", "玉照", "纳音上下", "基准")} for g, rs in groups.items()}}
 
 
 def _pct(x):
@@ -127,7 +162,7 @@ def main():
         "".join(json.dumps({k: r[k] for k in ("id", "book", "bazi", "label", "evidence")}, ensure_ascii=False) + "\n"
                 for r in rows), encoding="utf-8")
     c = Counter(r["label"] for r in rows)
-    L = ["# 模型成绩单：贵贱考试 V0.1（格局法、病药法）", "",
+    L = ["# 模型成绩单：贵贱考试 V0.2（格局、病药、古法）", "",
          f"考题 {len(rows)} 道（贵富 {c['贵富']}、贫贱 {c['贫贱']}），来自 "
          + "、".join(f"{b} {n}" for b, n in Counter(r["book"] for r in rows).most_common()) + "。",
          "封存集的题这里不计分（留给正式发布考试）。古书命例偏重名人，「永远猜贵富」就很高，所以重点看贫贱召回与精确率。", ""]
@@ -140,6 +175,7 @@ def main():
     L += ["## 怎么读", "",
           "- 判贫贱的精确率若和贫贱题所占比例差不多，说明这个方法分不出贵贱，只是在随机地说「败格」「无药」。",
           "- 子平真诠的命例本是格局规则的例证，格局法在这部分有循环，所以另列「子平真诠以外」。",
+          "- 古法三种（2026-12-11 加）：李虚中按年柱原文褒贬词、玉照按命中条文类别、纳音上下按玉照「上生下贫贱、下生上进前程」。规则是按原文直译的初版，未调参。",
           "- 研究用，不对任何真实个人判贵贱。考题明细见 `cases/bazi_guijian_labels.jsonl`。", ""]
     (ROOT / "docs/模型成绩单-贵贱.md").write_text("\n".join(L), encoding="utf-8")
     print("\n".join(L))
