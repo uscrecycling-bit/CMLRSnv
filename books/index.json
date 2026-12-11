@@ -1550,5 +1550,285 @@
   "chars": 66400,
   "sha1": "3e68d6f78ebc541547a905c674f14dcc40368378",
   "added": "2026-12-10"
+ },
+ "秘藏通玄变化六阴洞微遁甲真经": {
+  "file": "books/秘藏通玄变化六阴洞微遁甲真经.md",
+  "category": "奇门遁甲",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5c0254",
+  "chars": 13101,
+  "sha1": "1e38b49fa678b8ea5fb17b29e93b36fb887fd6bc",
+  "added": "2026-12-11"
+ },
+ "黄庭遁甲缘身经": {
+  "file": "books/黄庭遁甲缘身经.md",
+  "category": "奇门遁甲",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5c0270",
+  "chars": 3048,
+  "sha1": "cbe13eb22f2566ce561bee3d2888c0bfc20f423f",
+  "added": "2026-12-11"
+ },
+ "黄帝太乙八门入式诀": {
+  "file": "books/黄帝太乙八门入式诀.md",
+  "category": "太乙",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5b0291",
+  "chars": 5717,
+  "sha1": "94cdc6ebd2156196c3d3828c640aaf5eb9aac031",
+  "added": "2026-12-11"
+ },
+ "太上六壬明鉴符阴经": {
+  "file": "books/太上六壬明鉴符阴经.md",
+  "category": "大六壬",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5c0258",
+  "chars": 11187,
+  "sha1": "a681eccb39c5785c0a9dac81c7692fc2dfcf951e",
+  "added": "2026-12-11"
+ },
+ "四圣真君灵签": {
+  "file": "books/四圣真君灵签.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5g0107",
+  "chars": 13876,
+  "sha1": "09f5ea3f6e590500f69582753fcf93a54290fa06",
+  "added": "2026-12-11"
+ },
+ "玄真灵应宝签": {
+  "file": "books/玄真灵应宝签.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5g0108",
+  "chars": 26681,
+  "sha1": "f81cc549ecee91544b880e17a2961f9b761bebd3",
+  "added": "2026-12-11"
+ },
+ "九天卫房圣母元君灵应宝签": {
+  "file": "books/九天卫房圣母元君灵应宝签.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5g0109",
+  "chars": 5027,
+  "sha1": "e4748bfdb9effa166064994ec164537a202f7be1",
+  "added": "2026-12-11"
+ },
+ "洪恩灵济真君灵签": {
+  "file": "books/洪恩灵济真君灵签.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5g0110",
+  "chars": 1806,
+  "sha1": "04d091961c0ae9e0f94c2704d7fe35e951e3083b",
+  "added": "2026-12-11"
+ },
+ "灵济真君注生堂灵签": {
+  "file": "books/灵济真君注生堂灵签.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5g0111",
+  "chars": 2153,
+  "sha1": "1254af66da164d99b25054405990bc2f31c24aea",
+  "added": "2026-12-11"
+ },
+ "扶天广圣如意灵签": {
+  "file": "books/扶天广圣如意灵签.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5g0112",
+  "chars": 15654,
+  "sha1": "f470629fe86c74e88f759c3ea6e8154947038e05",
+  "added": "2026-12-11"
+ },
+ "护国嘉济江东王灵签": {
+  "file": "books/护国嘉济江东王灵签.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5g0114",
+  "chars": 9179,
+  "sha1": "e1b25a6f46bb5ffaeb323e70f9b5d2ac09ffaa3a",
+  "added": "2026-12-11"
+ },
+ "黄帝宅经（道藏本）": {
+  "file": "books/黄帝宅经-道藏本.md",
+  "category": "风水",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5a0294",
+  "chars": 5496,
+  "sha1": "289a75616e411156ac76815dc4241f76e3bc4c8c",
+  "added": "2026-12-11"
+ },
+ "通占大象历星经": {
+  "file": "books/通占大象历星经.md",
+  "category": "天文占",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5a0299",
+  "chars": 9021,
+  "sha1": "e755783b1a1b143cf8913f1a50f96b06b3ffdd20",
+  "added": "2026-12-11"
+ },
+ "洞真太上八素真经占候入定妙诀": {
+  "file": "books/洞真太上八素真经占候入定妙诀.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5g0134",
+  "chars": 3179,
+  "sha1": "f7e87a7e55f57fc63556878bb1644ab898ce3fb3",
+  "added": "2026-12-11"
+ },
+ "灵棋本章正经（道藏本）": {
+  "file": "books/灵棋本章正经-道藏本.md",
+  "category": "占卜",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5d0064",
+  "chars": 24970,
+  "sha1": "d8fa783df8c64b93b291cde98bf89e821ce0808c",
+  "added": "2026-12-11"
+ },
+ "云笈七签": {
+  "file": "books/云笈七签.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5d0055",
+  "chars": 764238,
+  "sha1": "891bba019bc32691c0035b1e36beff5164b4e0b0",
+  "added": "2026-12-11"
+ },
+ "真诰（陶弘景，上清 / 茅山）": {
+  "file": "books/真诰-陶弘景上清茅山.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5d0036",
+  "chars": 129679,
+  "sha1": "7551d701526c8d71c8ad3be9dfe45b12cb0342e9",
+  "added": "2026-12-11"
+ },
+ "登真隐诀（陶弘景，上清 / 茅山）": {
+  "file": "books/登真隐诀-陶弘景上清茅山.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5b0105",
+  "chars": 29063,
+  "sha1": "f0f012599dd33b888440bc2e995d74f684bc3f45",
+  "added": "2026-12-11"
+ },
+ "汉天师世家（正一）": {
+  "file": "books/汉天师世家-正一.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5h0032",
+  "chars": 27105,
+  "sha1": "908ceb0151cbed4772ca1e2c7ab860c9027285ff",
+  "added": "2026-12-11"
+ },
+ "正一法文天师教戒科经（正一）": {
+  "file": "books/正一法文天师教戒科经-正一.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5c0186",
+  "chars": 7236,
+  "sha1": "52b742b7b21538c59caf8b072141a574817b5cbf",
+  "added": "2026-12-11"
+ },
+ "正一威仪经（正一）": {
+  "file": "books/正一威仪经-正一.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5c0188",
+  "chars": 5541,
+  "sha1": "82b55b8f494aaf2994f9bc6ce840043942ebe840",
+  "added": "2026-12-11"
+ },
+ "重阳全真集（王重阳，全真）": {
+  "file": "books/重阳全真集-王重阳全真.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5e0055",
+  "chars": 61677,
+  "sha1": "cb6aaab6cdaeb471f56acb26fa2fd4b21d1c9a65",
+  "added": "2026-12-11"
+ },
+ "重阳真人金关玉锁诀（全真）": {
+  "file": "books/重阳真人金关玉锁诀-全真.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5e0058",
+  "chars": 7377,
+  "sha1": "328199a1f9338d9cf40a18dd6fe1a5361e7afb38",
+  "added": "2026-12-11"
+ },
+ "重阳真人授丹阳二十四诀（全真）": {
+  "file": "books/重阳真人授丹阳二十四诀-全真.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5e0060",
+  "chars": 1346,
+  "sha1": "d5d9a6d08d243a6a1863ed7fab8576d623b6920e",
+  "added": "2026-12-11"
+ },
+ "大丹直指（丘处机，全真）": {
+  "file": "books/大丹直指-丘处机全真.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5a0245",
+  "chars": 9755,
+  "sha1": "ee06a99de5e90c073918d6bc89564475536e84f2",
+  "added": "2026-12-11"
+ },
+ "丹阳真人语录（全真）": {
+  "file": "books/丹阳真人语录-全真.md",
+  "category": "道教文献",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR5d0080",
+  "chars": 4764,
+  "sha1": "614a68b3b9e8dc2b37f61f61f88a2f7024baa7f7",
+  "added": "2026-12-11"
+ },
+ "烟波钓叟歌": {
+  "file": "books/烟波钓叟歌.md",
+  "category": "奇门遁甲",
+  "author": "明·罗通增删",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 1989,
+  "sha1": "ad49b62c2e04b3779e794630bb865084e55d414d",
+  "added": "2026-12-11"
+ },
+ "滴天髓辑要（维基文库本）": {
+  "file": "books/滴天髓辑要-维基文库本.md",
+  "category": "八字",
+  "author": "旧题明·刘基；清·陈之遴（素庵）辑注",
+  "license": "公有领域",
+  "source": "维基文库（zh.wikisource.org）",
+  "chars": 16412,
+  "sha1": "aef0ed1f1393f44824228e51f09559f856db8526",
+  "added": "2026-12-11"
  }
 }

@@ -2041,9 +2041,10 @@
    "type": "kanripo",
    "repo": "KR5c0254",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5c0270",
@@ -2053,9 +2054,10 @@
    "type": "kanripo",
    "repo": "KR5c0270",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5b0291",
@@ -2065,9 +2067,10 @@
    "type": "kanripo",
    "repo": "KR5b0291",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5c0258",
@@ -2077,9 +2080,10 @@
    "type": "kanripo",
    "repo": "KR5c0258",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr3g0010",
@@ -2091,7 +2095,9 @@
    "license": "CC BY-SA 4.0",
    "status": "待抓取",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "last_error": "HTTP Error 404: Not Found",
+   "attempts": 1
   },
   {
    "id": "kr5g0107",
@@ -2101,9 +2107,10 @@
    "type": "kanripo",
    "repo": "KR5g0107",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5g0108",
@@ -2113,9 +2120,10 @@
    "type": "kanripo",
    "repo": "KR5g0108",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5g0109",
@@ -2125,9 +2133,10 @@
    "type": "kanripo",
    "repo": "KR5g0109",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5g0110",
@@ -2137,9 +2146,10 @@
    "type": "kanripo",
    "repo": "KR5g0110",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5g0111",
@@ -2149,9 +2159,10 @@
    "type": "kanripo",
    "repo": "KR5g0111",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5g0112",
@@ -2161,9 +2172,10 @@
    "type": "kanripo",
    "repo": "KR5g0112",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5g0114",
@@ -2173,9 +2185,10 @@
    "type": "kanripo",
    "repo": "KR5g0114",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5a0294",
@@ -2185,9 +2198,10 @@
    "type": "kanripo",
    "repo": "KR5a0294",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5a0299",
@@ -2197,9 +2211,10 @@
    "type": "kanripo",
    "repo": "KR5a0299",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5g0134",
@@ -2209,9 +2224,10 @@
    "type": "kanripo",
    "repo": "KR5g0134",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5d0064",
@@ -2221,9 +2237,10 @@
    "type": "kanripo",
    "repo": "KR5d0064",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5d0055",
@@ -2233,9 +2250,10 @@
    "type": "kanripo",
    "repo": "KR5d0055",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5d0036",
@@ -2245,9 +2263,10 @@
    "type": "kanripo",
    "repo": "KR5d0036",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5b0105",
@@ -2257,9 +2276,10 @@
    "type": "kanripo",
    "repo": "KR5b0105",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5h0032",
@@ -2269,9 +2289,10 @@
    "type": "kanripo",
    "repo": "KR5h0032",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5c0186",
@@ -2281,9 +2302,10 @@
    "type": "kanripo",
    "repo": "KR5c0186",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5c0188",
@@ -2293,9 +2315,10 @@
    "type": "kanripo",
    "repo": "KR5c0188",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5e0055",
@@ -2305,9 +2328,10 @@
    "type": "kanripo",
    "repo": "KR5e0055",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5e0058",
@@ -2317,9 +2341,10 @@
    "type": "kanripo",
    "repo": "KR5e0058",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5e0060",
@@ -2329,9 +2354,10 @@
    "type": "kanripo",
    "repo": "KR5e0060",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5a0245",
@@ -2341,9 +2367,10 @@
    "type": "kanripo",
    "repo": "KR5a0245",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "kr5d0080",
@@ -2353,9 +2380,10 @@
    "type": "kanripo",
    "repo": "KR5d0080",
    "license": "CC BY-SA 4.0",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10 用户批准）",
-   "check": "入库后核对内容与门类"
+   "check": "入库后核对内容与门类",
+   "added": "2026-12-11"
   },
   {
    "id": "yanbo_diaosou_ws",
@@ -2369,9 +2397,10 @@
     ]
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-10）",
-   "check": "奇门遁甲总诀"
+   "check": "奇门遁甲总诀",
+   "added": "2026-12-11"
   },
   {
    "id": "qimen_tongzong",
@@ -2469,9 +2498,10 @@
     ]
    },
    "license": "公有领域",
-   "status": "待抓取",
+   "status": "已入库",
    "found_by": "Claude（2026-12-11）",
-   "check": "陈素庵辑注本，与任铁樵《阐微》（books/滴天髓.md、滴天髓阐微.md）是不同注本；可补《命理约言》作者的观点"
+   "check": "陈素庵辑注本，与任铁樵《阐微》（books/滴天髓.md、滴天髓阐微.md）是不同注本；可补《命理约言》作者的观点",
+   "added": "2026-12-11"
   },
   {
    "id": "xu_zpzq",

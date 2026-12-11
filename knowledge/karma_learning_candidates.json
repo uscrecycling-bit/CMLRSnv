@@ -186,6 +186,10 @@
       "sha256": "75248570c46b057727f5bd878e71af5b39e539b275842d31f0017acf65075bc3"
     },
     {
+      "title": "滴天髓辑要（维基文库本）",
+      "sha256": "ae2272df12b868acf415768cab0f492339af5068bfc99b24b28d518a19e7d82b"
+    },
+    {
       "title": "滴天髓阐微",
       "sha256": "6ccd779f6cf477e7f4f996fc320070bb79fc291286e16beb7230752fd8b551a2"
     },
@@ -31569,6 +31573,102 @@
       "id": "0c0112f596ef93b7aff83af61cbd30fe3bed5fd28b53a54442de48ea76b5207b"
     },
     {
+      "title": "滴天髓辑要（维基文库本）",
+      "file": "books/滴天髓辑要-维基文库本.md",
+      "section": "通天論",
+      "line": 128,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "36177d9f893cf0a3af8e2a0d78d6dfd85826ef13f7d11e0afb27504985325051"
+    },
+    {
+      "title": "滴天髓辑要（维基文库本）",
+      "file": "books/滴天髓辑要-维基文库本.md",
+      "section": "地支論",
+      "line": 252,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "234dd80e0bf2497238f5132c18bc2240ea6da1e78c468ae9bfc96f55b7bf39c3"
+    },
+    {
+      "title": "滴天髓辑要（维基文库本）",
+      "file": "books/滴天髓辑要-维基文库本.md",
+      "section": "形象論",
+      "line": 312,
+      "topic": "八字合盘",
+      "terms": [
+        "三合"
+      ],
+      "status": "待规则核对",
+      "id": "56c5bcaa736342bfce3d05999a58558d00efb3f7fa695d854734628d13072885"
+    },
+    {
+      "title": "滴天髓辑要（维基文库本）",
+      "file": "books/滴天髓辑要-维基文库本.md",
+      "section": "通隔論",
+      "line": 518,
+      "topic": "周易变化",
+      "terms": [
+        "陰陽"
+      ],
+      "status": "待规则核对",
+      "id": "503b7c3d89810d26d957e50d9d1a5c690e8a1114092ae6ffe9f0169e3875998e"
+    },
+    {
+      "title": "滴天髓辑要（维基文库本）",
+      "file": "books/滴天髓辑要-维基文库本.md",
+      "section": "通隔論",
+      "line": 518,
+      "topic": "八字合盘",
+      "terms": [
+        "刑沖"
+      ],
+      "status": "待规则核对",
+      "id": "8b028aef448ebae240b41f1ab6c66cf1b26e86a10e61219ea55e19d97bfdec52"
+    },
+    {
+      "title": "滴天髓辑要（维基文库本）",
+      "file": "books/滴天髓辑要-维基文库本.md",
+      "section": "六親論",
+      "line": 754,
+      "topic": "三世命理",
+      "terms": [
+        "宿世"
+      ],
+      "status": "待规则核对",
+      "id": "95e9bd2eaea988583cc5b9f9f723b67658f989585a91af732d5090bab1cccd91"
+    },
+    {
+      "title": "滴天髓辑要（维基文库本）",
+      "file": "books/滴天髓辑要-维基文库本.md",
+      "section": "貴賤貧富吉凶壽夭論",
+      "line": 820,
+      "topic": "八字合盘",
+      "terms": [
+        "刑沖"
+      ],
+      "status": "待规则核对",
+      "id": "53952f7be2641af57c45e11f3dc51a5e64405f68d1a729e226310cb4bd49b091"
+    },
+    {
+      "title": "滴天髓辑要（维基文库本）",
+      "file": "books/滴天髓辑要-维基文库本.md",
+      "section": "貴賤貧富吉凶壽夭論",
+      "line": 828,
+      "topic": "八字合盘",
+      "terms": [
+        "刑沖"
+      ],
+      "status": "待规则核对",
+      "id": "e6b1d3937008adcf3571f55beaf9806acb3e000afdec529d167806b60433e88c"
+    },
+    {
       "title": "滴天髓阐微",
       "file": "books/滴天髓阐微.md",
       "section": "一、天道",
@@ -35893,7 +35993,7 @@
       "id": "b8c0eff24d62bdd73ea21b1052b2dac6207958f8dcc949e249b6e9f049b04790"
     }
   ],
-  "candidate_count": 2961,
+  "candidate_count": 2969,
   "promoted_rules": 0,
   "past_life_prediction": null
 }
