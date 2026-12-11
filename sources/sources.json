@@ -18,7 +18,8 @@
    "license": "公有领域",
    "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 2
+   "attempts": 2,
+   "check": "2026-12-11 复查：维基文库、Kanseki 都未收"
   },
   {
    "id": "sanming_full",
@@ -43,7 +44,7 @@
    },
    "license": "公有领域",
    "status": "待找来源",
-   "check": "与 baizi-happy 简体本对校，补缺",
+   "check": "与 baizi-happy 简体本对校，补缺；正文已有 books/子平真诠.md（baizi-happy 简体本），此条只为找繁体善本对校",
    "last_error": "维基文库找不到这本书",
    "attempts": 2
   },
@@ -373,7 +374,7 @@
    },
    "license": "公有领域",
    "status": "待找来源",
-   "check": "袁树珊 1952 年去世，原书 1916 年出版；入库前确认维基文库标注公有领域",
+   "check": "袁树珊 1952 年去世，原书 1916 年出版；入库前确认维基文库标注公有领域；2026-12-11 复查仍未找到",
    "last_error": "维基文库找不到这本书",
    "attempts": 1
   },
@@ -389,7 +390,8 @@
    "license": "公有领域",
    "status": "待找来源",
    "last_error": "维基文库找不到这本书",
-   "attempts": 1
+   "attempts": 1,
+   "check": "陈素庵 撰；维基文库、Kanseki 都未收（2026-12-11 复查）；同作者的《滴天髓辑要》已登记 ditiansui_jiyao_ws"
   },
   {
    "id": "jingshi",
@@ -2454,6 +2456,92 @@
    "status": "待找来源",
    "found_by": "Claude（2026-12-10）",
    "check": "线索：故宫珍本丛刊第 424–425 册与麻衣人相编、精考演禽三世相法合刊"
+  },
+  {
+   "id": "ditiansui_jiyao_ws",
+   "title": "滴天髓辑要（维基文库本）",
+   "category": "八字",
+   "author": "旧题明·刘基；清·陈之遴（素庵）辑注",
+   "type": "wikisource",
+   "pages": {
+    "list": [
+     "滴天髓"
+    ]
+   },
+   "license": "公有领域",
+   "status": "待抓取",
+   "found_by": "Claude（2026-12-11）",
+   "check": "陈素庵辑注本，与任铁樵《阐微》（books/滴天髓.md、滴天髓阐微.md）是不同注本；可补《命理约言》作者的观点"
+  },
+  {
+   "id": "xu_zpzq",
+   "title": "子平真诠评注",
+   "category": "八字",
+   "author": "民国·徐乐吾",
+   "type": "wikisource",
+   "pages": {
+    "search": "子平真诠评注"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-11）",
+   "check": "徐乐吾 1948 年前后去世；找到公有领域电子本再入；入库前核实版权已过期；维基文库、Kanseki、GitHub 都未见合法电子本；不用盗版"
+  },
+  {
+   "id": "xu_dts",
+   "title": "滴天髓补注",
+   "category": "八字",
+   "author": "民国·徐乐吾",
+   "type": "wikisource",
+   "pages": {
+    "search": "滴天髓补注"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-11）",
+   "check": "徐乐吾著作；入库前核实版权已过期；维基文库、Kanseki、GitHub 都未见合法电子本；不用盗版"
+  },
+  {
+   "id": "xu_qtbj",
+   "title": "穷通宝鉴评注",
+   "category": "八字",
+   "author": "民国·徐乐吾",
+   "type": "wikisource",
+   "pages": {
+    "search": "穷通宝鉴评注"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-11）",
+   "check": "徐乐吾著作；入库前核实版权已过期；维基文库、Kanseki、GitHub 都未见合法电子本；不用盗版"
+  },
+  {
+   "id": "xu_zpcy",
+   "title": "子平粹言",
+   "category": "八字",
+   "author": "民国·徐乐吾",
+   "type": "wikisource",
+   "pages": {
+    "search": "子平粹言"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-11）",
+   "check": "徐乐吾著作；入库前核实版权已过期；维基文库、Kanseki、GitHub 都未见合法电子本；不用盗版"
+  },
+  {
+   "id": "xu_mingjian",
+   "title": "古今名人命鉴",
+   "category": "八字",
+   "author": "民国·徐乐吾",
+   "type": "wikisource",
+   "pages": {
+    "search": "古今名人命鉴"
+   },
+   "license": "公有领域",
+   "status": "待找来源",
+   "found_by": "Claude（2026-12-11）",
+   "check": "名人命例，可扩充贵贱考题；入库前核实版权已过期；维基文库、Kanseki、GitHub 都未见合法电子本；不用盗版"
   }
  ],
  "last_requested": "2026-12-07 16:30",
