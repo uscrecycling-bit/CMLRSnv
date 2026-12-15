@@ -7,10 +7,6 @@ on:
   schedule:
     - cron: "17 7 * * 0"      # 每周日 UTC 07:17
   workflow_dispatch:
-  pull_request:               # 临时：PR 里验证一次真实数据，合并前删掉
-    paths:
-      - "yixue/model/exam_wikidata.py"
-      - ".github/workflows/cmlrs-wikidata-exam.yml"
 
 permissions:
   contents: read
