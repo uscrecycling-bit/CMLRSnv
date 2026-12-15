@@ -1,0 +1,75 @@
+# CMLRS 网上考试二：维基数据（CC0）名人结婚年。每周跑一次（2026-12-15 用户批准）。与 SQRC / 中医系统无关。
+# 数据运行时下载、不入仓库；只提交汇总成绩 docs/模型成绩单-维基数据.md（不含人名、生辰）。
+# 运行作业只读；提交作业有写权限，提交前跑全部测试。第三方动作固定到 commit SHA。
+name: CMLRS 维基数据考试
+
+on:
+  schedule:
+    - cron: "17 7 * * 0"      # 每周日 UTC 07:17
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cmlrs-write
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      changed: ${{ steps.diff.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0   # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 考试
+        env:
+          WIKIDATA_YEARS: ${{ github.event_name == 'pull_request' && '1950-1959' || '1920-1999' }}
+          WIKIDATA_PER_YEAR: ${{ github.event_name == 'pull_request' && '30' || '40' }}
+          WIKIDATA_SHUFFLES: ${{ github.event_name == 'pull_request' && '5' || '10' }}
+        run: |
+          python -m yixue.model.exam_wikidata
+          cat docs/模型成绩单-维基数据.md
+      - name: 打包改动
+        id: diff
+        run: |
+          git add -A docs/模型成绩单-维基数据.md
+          git diff --cached --binary > changes.patch
+          if [ -s changes.patch ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9   # v7.0.2
+        with:
+          name: cmlrs-wikidata-${{ github.run_id }}
+          path: changes.patch
+          retention-days: 30
+
+  commit:
+    needs: run
+    if: needs.run.outputs.changed == 'true' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0   # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333   # v8.0.2
+        with:
+          name: cmlrs-wikidata-${{ github.run_id }}
+      - name: 套用改动并测试
+        run: |
+          git apply --index changes.patch
+          python -m pytest -q
+      - name: 提交
+        run: |
+          git config user.name "CMLRS 维基数据考试"
+          git config user.email "cmlrs-bot@users.noreply.github.com"
+          git commit -m "维基数据考试 $(TZ=America/New_York date +%F)"
+          git pull --rebase -q && git push
