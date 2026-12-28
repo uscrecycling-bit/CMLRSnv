@@ -2220,5 +2220,205 @@
   "chars": 440939,
   "sha1": "a7eab3c374377fe7a6be52c148dc405517e46627",
   "added": "2026-12-21"
+ },
+ "童溪易傳": {
+  "file": "books/童溪易傳.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0047",
+  "chars": 221372,
+  "sha1": "3b4620e8b2209a53cbd38922e087948364122dec",
+  "added": "2026-12-28"
+ },
+ "易經存疑": {
+  "file": "books/易經存疑.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0095",
+  "chars": 237764,
+  "sha1": "2d0bad46492b8e9aa3d6d7dfd728b9f01e828820",
+  "added": "2026-12-28"
+ },
+ "葉八白易傳": {
+  "file": "books/葉八白易傳.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0102",
+  "chars": 183034,
+  "sha1": "55c6c0bddd9b4827928e68e51bd98911973a9e16",
+  "added": "2026-12-28"
+ },
+ "周易淺述": {
+  "file": "books/周易淺述.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0134",
+  "chars": 178234,
+  "sha1": "2f5e487b75c7b5c77cd3056b876369a5a3f7c7ba",
+  "added": "2026-12-28"
+ },
+ "丙子學易編": {
+  "file": "books/丙子學易編.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0050",
+  "chars": 10221,
+  "sha1": "4120ef0594a9a32d24bf8d623dba8b62dba330a3",
+  "added": "2026-12-28"
+ },
+ "周易赴爻經傳訓解": {
+  "file": "books/周易赴爻經傳訓解.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0052",
+  "chars": 46565,
+  "sha1": "1d23b34d83746daf18566aa4fc010c449d929615",
+  "added": "2026-12-28"
+ },
+ "周易傳義大全": {
+  "file": "books/周易傳義大全.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0091",
+  "chars": 637350,
+  "sha1": "c010b9548534c5a1a55c5ea33f06be36ba8d67eb",
+  "added": "2026-12-28"
+ },
+ "易經通注": {
+  "file": "books/易經通注.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0115",
+  "chars": 96946,
+  "sha1": "f169fc55495b388f6a0513c1328b19f6d80368e3",
+  "added": "2026-12-28"
+ },
+ "易緯辨終備": {
+  "file": "books/易緯辨終備.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0165",
+  "chars": 1270,
+  "sha1": "f6aff5e641df921c86a36097447675194c942598",
+  "added": "2026-12-28"
+ },
+ "大易擇言": {
+  "file": "books/大易擇言.md",
+  "category": "择日神煞",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0159",
+  "chars": 302185,
+  "sha1": "71397294b70c57011e609607b806fd8eda941a9b",
+  "added": "2026-12-28"
+ },
+ "易圖說": {
+  "file": "books/易圖說.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0042",
+  "chars": 9522,
+  "sha1": "b28b4688e881229e506566ee8f8468a33000cdcf",
+  "added": "2026-12-28"
+ },
+ "周易傳義附錄": {
+  "file": "books/周易傳義附錄.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0061",
+  "chars": 340553,
+  "sha1": "5f365741be79441b26c985feb30a6d9a7c946a29",
+  "added": "2026-12-28"
+ },
+ "易俟": {
+  "file": "books/易俟.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0130",
+  "chars": 134715,
+  "sha1": "44523d034be648bf2ece949f49d0ba6f7d6af3be",
+  "added": "2026-12-28"
+ },
+ "易緯稽覽圖": {
+  "file": "books/易緯稽覽圖.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0164",
+  "chars": 18225,
+  "sha1": "6565dc4ecb85dacbd4f2f867c5dcb4ecf75758d1",
+  "added": "2026-12-28"
+ },
+ "易纂言": {
+  "file": "books/易纂言.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0071",
+  "chars": 217304,
+  "sha1": "eb45cb97a837a62bca882df6846cc705a7551b58",
+  "added": "2026-12-28"
+ },
+ "讀易考原": {
+  "file": "books/讀易考原.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0083",
+  "chars": 14129,
+  "sha1": "0b18d4b3a4c4ddb90ee473298043254924e5d004",
+  "added": "2026-12-28"
+ },
+ "周易易簡說": {
+  "file": "books/周易易簡說.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0106",
+  "chars": 48075,
+  "sha1": "d57cce9c68a3fc9c2a33b967d4e3ea7bff17e2c5",
+  "added": "2026-12-28"
+ },
+ "易小傳": {
+  "file": "books/易小傳.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0023",
+  "chars": 111920,
+  "sha1": "18ca91aee42430b5e430900f9614901f5b0c60d0",
+  "added": "2026-12-28"
+ },
+ "周易稗疏": {
+  "file": "books/周易稗疏.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0120",
+  "chars": 17978,
+  "sha1": "67a08c5c78a90240c4fb6b4130fb81549f6227bb",
+  "added": "2026-12-28"
+ },
+ "易酌": {
+  "file": "books/易酌.md",
+  "category": "易经",
+  "author": "",
+  "license": "CC BY-SA 4.0",
+  "source": "Kanseki Repository github.com/kanripo/KR1a0121",
+  "chars": 244492,
+  "sha1": "49cadceebed535c0ed4f9ff4891698eb7cadbb6f",
+  "added": "2026-12-28"
  }
 }
